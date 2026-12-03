@@ -23,7 +23,7 @@ When the citation is complete:
 2. Open the **Workflow** button (shows current status, e.g. **DRAFT**).
 3. Choose **Mark as Issued** (wording may match your `_WFC` transition description).
 4. If you are the **citing officer**, confirm the certify / issue prompt.
-5. Status becomes **ISSUED**. The citation is largely read-only afterward.
+5. Status becomes **ISSUED**. The citation stays locked afterward, except the racial profiling questions. A user who can modify citations can still correct those questions. The person recorded at issue stays locked. The court copy of the citation stays read-only.
 
 ![Citation detail header after ISSUED](images/citation-detail-header-issued.png)
 

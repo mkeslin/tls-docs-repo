@@ -37,6 +37,9 @@ Unresolved or placeholder **BaseUrl** is treated as **not configured** (no call 
 ### Claims and support users
 
 - Claim keys: `Lets.Tlets.Query`, `Lets.Tlets.Chri`, `Lets.Tlets.DevicesApprove` (seeded).
+- `LE_TLETS_TAC` is the terminal agency coordinator role and holds `Lets.Tlets.DevicesApprove`. Migration `20261203195024_AddLetsTletsTacRole` moves an existing direct grant of that claim onto the role and removes the direct claim.
+- TAC grants and revokes only `Lets.Tlets.Query` and `Lets.Tlets.Chri` on **Admin → TLETS → Operators**, for a person already on that list. User admin cannot add or remove those two claims. A user-admin save leaves an existing grant in place. Access that comes only from a role stays when the operators-tab box is cleared. The operators grid hides criminal history until `showTletsChriInUi` is on.
+- The requesting-officer list on a direct query shows active officers only. The manual LETS log and the LETS search filter still include inactive officers.
 - **HasClaim** semantics: **ThinLine.Full.Support** passes user-claim checks for all TLETS claims; device verification and device claims still apply.
 
 ### Admin APIs and UI

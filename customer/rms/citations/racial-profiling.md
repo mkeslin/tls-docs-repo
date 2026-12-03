@@ -17,6 +17,8 @@ Many Texas agencies collect racial profiling data on traffic and related stops. 
 
 If your agency requires RP for the citation type, incomplete data can block issue (validation dialog) or appear in follow-up work.
 
+A user who can modify citations can still edit these questions after the citation is **ISSUED**. That save checks the questions and does not keep a change that fails the check. The person recorded at issue, and the rest of the citation, stay locked. The court copy of the citation stays read-only. A mobile citation that has not been synced stays locked.
+
 ## Tips
 
 - Complete RP data while the stop details are fresh — do not wait until after print if your agency requires RP for issued tickets.

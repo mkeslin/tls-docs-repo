@@ -52,7 +52,7 @@ Shared terminals may be enrolled without a single assigned user; policy still re
 |-------|--------|
 | **Driver / Vehicle** | Chooses which fields are on the form. Thin Line selects the Texas or out-of-state inquiry from those fields and the state |
 | **Query Reason** | Agency query-reason code list (clearable when optional) |
-| **Requesting Officer** | Use when the inquiry is on behalf of an officer; dispatchers may leave it blank |
+| **Requesting Officer** | Active officers only. Use when the inquiry is on behalf of an officer; dispatchers may leave it blank |
 | **Note** | Free text on the **LETS Query** page. The slideout does not collect a note |
 
 The signed-in user is always recorded as the operator running the query. A blank state uses your agency’s state. Required fields show **\***. **Run Query** applies the same required-field rules as the server. Enter a license number, or a last name and first name. **Middle Name** is optional. A Texas name search does not use it to narrow the results. Enter a plate, or a VIN.
@@ -90,6 +90,8 @@ The history grid lists date, type, reason, officer, note, and TLETS outcome colu
 ## DPS user id
 
 **Admin → TLETS → Operators** stores the **DPS user id** for each person at this agency. A direct query sends that id. Leave the field empty to remove it. A query cannot run until the signed-in user has an id stored for this agency.
+
+The terminal agency coordinator also grants and revokes **TLETS queries** on this tab, for a person already on the list. User admin cannot add or remove that permission, and saving a user leaves an existing grant in place. The list defaults to active users. Criminal history stays off this screen until it is turned on for the environment.
 
 ## TLETS mailbox
 
