@@ -18,7 +18,7 @@ Search-grid print is covered in [Search citations](search.md).
 
 ## Attachments
 
-Use the **Attachments** tab to add supporting files (scans, photos, related documents) allowed by your agency. Attachments stay with the citation record for later review and court packet support as configured. A deleted file leaves the tab and printed images.
+Use the **Attachments** tab to add supporting files (scans, photos, related documents) allowed by your agency. Attachments stay with the citation record for later review and court packet support as configured. A deleted file leaves the tab and printed images. Opening a photo shows a JPEG preview when the stored file is not already a JPEG, even when the name ends in `.jpg`. Download still returns the original file.
 
 ## History
 

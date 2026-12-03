@@ -58,7 +58,7 @@ tls-{AgencyName}-{Environment}
 | SQL **server** | Profile `sqlServerNameDefault` (e.g. prod `tls-db2`, test `tls-test`) |
 | Storage account | Profile `storageAccountNameDefault` |
 | Elastic pool | Profile `elasticPoolNameDefault` (empty = skip pool move) |
-| App Service Plan / RG | Profile `resourceGroup` (+ Bicep params) |
+| App Service Plan / RG | Profile `resourceGroup` (+ Bicep params). An agency with no signed contract uses `tls-app-service-plan-prod-2` (Basic B2). Signed production clients stay on `tls-app-service-plan-prod-1` (PremiumV3 P2v3). The production deploy dropdown only lists agencies named in that pipeline. Tulia ISD PD (`tuliaisdpd`) and Austin County Sheriff's Office (`austincountyso`) are the first two unsigned agencies. |
 | Application Gateway | Shared profile |
 
 If Bicep naming changes, update `TlsBicepResourceNames.ps1` in the **same** change.

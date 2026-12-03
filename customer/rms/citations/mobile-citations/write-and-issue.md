@@ -50,7 +50,7 @@ The mobile ticket is one scrollable form (not the desktop RMS tabs).
 
 ![Mobile citation — Violator section](../images/mobile-citation-violator.png)
 
-- **Scan Driver License** / **Select Person** / person lookup  
+- **Scan Driver License** / **Select Person** / person lookup. A scan reads the card's version from the issuer number and fills the person from that card. A 2020 card fills race. A 2025 card fills the commercial-driver flag and does not treat the old race field as race. Empty values such as NONE stay blank. Height and weight are inches and pounds.
 - Name, address, phone, DOB, sex, hair, eyes, height, weight, race, ethnicity  
 - DL number, state, class; **Is CDL/CMV**; SSN when CDL/CMV rules require it  
 

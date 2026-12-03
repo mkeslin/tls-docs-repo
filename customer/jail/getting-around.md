@@ -20,7 +20,7 @@ From the Command Center, **RMS Records** jumps to Booking Search when you need h
 | Destination | Purpose |
 |-------------|---------|
 | **Booking Search** | Find bookings by person, status, agency |
-| **Booking Add** | Create a booking (wizard) |
+| **Booking Add** | Create a booking (wizard). **Scan Driver License** reads the card the same way a mobile citation does: the version comes from the issuer number, and race or the commercial-driver flag follows the card year. |
 | **Pass History** | Search completed observation / cell-check passes |
 | **Medication Log** | Search medication administration history |
 | **Manage Locations** | Housing and movement locations — [Manage locations](manage-locations.md) |
