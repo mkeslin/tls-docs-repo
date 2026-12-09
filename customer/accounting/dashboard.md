@@ -23,7 +23,7 @@ Deposit batch cards show a **tender matrix** (cash, checks, money orders, and ot
 
 ## Deposit vs revenue mismatch
 
-When fee totals on the deposit do not match revenue allocation, the dashboard shows a **mismatch** alert (expected, actual, and difference). **Bond escrow** in the deposit is excluded from that fee comparison — if fees match but the deposit still includes bond money, you may see an informational bond-escrow note while Create & Post remains available. Treat bond deposits separately from fee/revenue close-out.
+When fee totals on the deposit do not match revenue allocation, the dashboard shows a **mismatch** alert (expected, actual, and difference). **Bond escrow** and an **overpayment held in Refunds Payable** are excluded from that fee comparison. If fees match after those amounts are set aside, you see an informational note and **Create & Post** stays available. The cash column still shows the full tender. A difference that remains after those exclusions still blocks posting. Pay the overpayment later from the refund list. Treat bond deposits separately from fee/revenue close-out.
 
 ## Related
 
