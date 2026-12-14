@@ -14,6 +14,12 @@ State filings (OCA, DPS conviction, State Quarterly) are separate — see [Repor
 
 Many work-queue print actions stay disabled until every row on the page has a show-cause date.
 
+## Printing from a case action
+
+On a court that has not turned on Court V2, a form the defendant signs (the plea, a time-payment application, or an extension request) can be printed before you save. It does not block Save. Every other form prints after the save succeeds. The dialog lists those forms as a document table and opens the PDF in the viewer. The same forms stay on the row print menu for the state the case is in. The by-mail plea form is not offered from these dialogs. It remains on Documents.
+
+The sworn complaint card opens the complaint in the viewer. When the court issues warrants, the officer's probable cause statement is stored as a PDF on the citation and on the case. Recording a sworn complaint with a PDF scan puts that scan on the timeline.
+
 ---
 
 ## Catalog

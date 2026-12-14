@@ -44,6 +44,12 @@ On **General**, a court agency sets **Fiscal Year Start Month** (1 through 12). 
 
 On **General**, court agencies can enable standing virtual-appearance details for setting notices (provider label such as ZOOM, join URL, meeting ID, dial-in) and set **continuance notice hours** (default 48). Leave the join URL as entered — it is case-sensitive. Print a setting notice or **Order Setting Pretrial Hearing** from a training case to confirm the block appears only when enabled.
 
+### Court issues warrants (court agencies)
+
+On **General**, under **Court Settings**, **Court issues warrants** starts off. Version 6.7.0 turns it off for every court.
+
+Turn it on only for a court that issues failure-to-appear and capias pro fine warrants. While it is on, a citation filed in that court needs the officer's complaint certification and a probable cause statement. While it is off, the officer certifies the citation without a probable cause statement, and the court does not offer new warrants. Warrants already issued can still be recalled, served, cleared, and resolved. The missed show-cause queues stay either way.
+
 **Show Cause Hearing Text** replaces the citation business-hours line on show-cause letters when it is filled in. Clear it to fall back to the citation hours. **Pretrial Hearing Text** is used on a pretrial order when the case has no time; a time on the case prints instead.
 
 ### Direct LETS

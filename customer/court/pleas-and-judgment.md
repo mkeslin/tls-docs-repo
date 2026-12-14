@@ -61,7 +61,9 @@ From post-plea, the court may instead **grant a court program** rather than ente
 | **Void citation** | Citation should not proceed as a live case |
 | **Warning** | Warning disposition path when used by your agency |
 
-These actions are only available in states where the product allows them. Always follow your court’s legal procedures; the software enforces process steps, not legal advice.
+These actions are only available in states where the product allows them. A case on the capias pro fine / failure to comply track is not dismissed in place. Clear the failure to comply first so the case is convicted again, then vacate the judgment or grant a new trial. Always follow your court’s legal procedures; the software enforces process steps, not legal advice.
+
+At trial, **Plead guilty**, **Plead no contest**, and **Change plea** to guilty or no contest ask the ability-to-pay question in the same dialog when the case does not already have an answer. Change plea to not guilty, and a change of plea before trial, do not ask. A guilty or no contest plea at trial is a conviction, and the dialog includes the judge-signed judgment. A change of plea before trial to guilty or no contest goes to post-plea and does not include that judgment.
 
 ## Reject or withdraw a plea
 

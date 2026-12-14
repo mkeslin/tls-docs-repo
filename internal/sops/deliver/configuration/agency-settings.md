@@ -108,6 +108,8 @@ Requires ThinLineCommon migration `20260915140332_AgencyVirtualAppearanceDocumen
 |-------|--------|
 | Enable VPTA Filing | Court filing option |
 | Import All Citation Warnings / Import Citation Warnings | Citation import behavior |
+| Automatically move new citations to Pre-Plea | Moves a new citation to Pre-Plea only when mapping, offense, DPS code, OCA type, date of birth, speed (speed offenses), and appearance date are present |
+| Court issues warrants | Off after the 6.7.0 migration for every court. On: this court issues FTA and CPF warrants, and a citation filed here needs an officer probable cause statement. Off: certify without that statement and hide new warrants. Recall, service, clear, and resolve still work. Missed show-cause queues stay |
 
 ### Program Default Due Date Days *(court programs)*
 
@@ -243,3 +245,4 @@ Full milestone checklist: [Agency Configuration Checklist](../../../checklists/a
 | Date | Change |
 |------|--------|
 | 2026-07-17 | v1 — inventory from Admin Agency & Module Settings |
+| 2026-12-14 | Court Settings: **Court issues warrants** (6.7.0 turns it off for every court) and automatic Pre-Plea |

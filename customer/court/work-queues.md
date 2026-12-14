@@ -17,11 +17,11 @@ In navigation you may see **Work Queues** (older builds may have said Court Proc
 For a typical clerk morning, clear in this order unless your court administrator sets a different priority:
 
 1. **Payment — accept new** — so receipts and deposits stay current
-2. **New case review** — activate today’s intake so cases hit the docket
+2. **New case review** — move today’s intake to Pre-plea so cases hit the docket
 3. **Complaint jurat needed** — execute court jurat on backfill cases already past New (when your court uses officer e-sign complaints)
-4. **FTA / show cause** — enforcement and bond work
-4. **Missed payment / compliance** — notices and show-cause
-5. Everything else (program queues, collections eligible, follow-ups)
+4. **FTA / show cause** — hearings, and warrants only when the court issues them
+5. **Missed payment / compliance** — notices and show-cause
+6. Everything else (program queues, collections eligible, follow-ups)
 
 ## Common queues
 
@@ -29,8 +29,8 @@ Names in your environment may vary slightly; these are the usual work areas:
 
 | Queue (typical) | What it usually means | Typical next step |
 |-----------------|----------------------|-------------------|
-| **New case review** | Newly created cases not yet activated | Set appearance; activate to Pre-plea; transfer/void if needed |
-| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant/bond path; record appearance |
+| **New case review** | Newly created cases not yet in Pre-plea | Set the appearance date on the case; fix a $0 fine or a speed that is not above the limit; **Proceed to Pre-Plea**; transfer/void if needed |
+| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant path only when **Court issues warrants** is on; record appearance. Clerks can work both missed show-cause queues |
 | **Program Failures — Show Cause Required** | Pre-judgment court program failed or past due (balance / unmet conditions) | Issue show cause before judgment; notice or fail/revoke per court order |
 | **Program Show Cause — Court Action Required** | Program show-cause hearing passed or unresolved | Record appearance or judicial disposition |
 | **Surety bond — show cause** | Bond-related show cause | Bond hearing / resolve bond actions |
@@ -47,7 +47,13 @@ Names in your environment may vary slightly; these are the usual work areas:
 1. Open **Work queues** from Court Violations.
 2. Select a queue and review the list.
 3. Open a case, take the appropriate action, and confirm it leaves the queue (or moves to the correct next queue).
-4. Use batch actions only when you understand the effect (for example batch activate, batch show-cause date, or batch print). Spot-check results.
+4. Use batch actions only when you understand the effect (for example batch **Proceed to Pre-Plea**, batch show-cause date, or batch print). A batch proceed skips a blocked row and lists it. Spot-check results.
+
+A work-area button that has already succeeded is gray. That includes complaint jurat, mark failure to comply, refer to collections, complete a court program, and mark a bond as batched. Print stays available.
+
+**Clear FTC** is clerk work. Waiving the fines or costs on that action is judge-only. The message is "Only a judge can waive fines or costs (CCP Art. 45A.257)."
+
+**Court issues warrants** is off for every court after the 6.7.0 update until an administrator turns it on. The missed show-cause queues stay either way. New warrants stay hidden while the switch is off. See [FTA, warrants, and bonds](fta-warrants-bonds.md).
 
 ### Batch print (when the queue supports it)
 

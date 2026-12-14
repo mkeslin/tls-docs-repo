@@ -19,11 +19,15 @@ From FTA, common next steps include issuing an **FTA warrant**, scheduling or up
 
 ## Warrants
 
-Court Violations coordinates with the **[Warrants](../rms/warrants/README.md)** module for FTA and related enforcement.
+**Court issues warrants** is on Agency settings → General → Court Settings. Version 6.7.0 turns it off for every court. Leave it off when this court does not issue warrants. Turn it on when this court issues failure-to-appear and capias pro fine warrants.
 
-Typical clerk path:
+While the switch is off, new warrant actions stay hidden. **FTA — Missed Show Cause** and **Compliance — Missed Show Cause** stay in navigation so clerks can still work the hearings. The queue titles do not say a warrant is required. A warrant that was already issued can still be recalled, served, cleared, and resolved.
 
-1. From the FTA case (often **FTA — Missed Show Cause**), use **Issue Warrants**. **Issue Warrants** is disabled when the defendant was under 17 at the offense (those cases also stay off the warrant-issuance work queues).
+While the switch is on, Court Violations coordinates with the **[Warrants](../rms/warrants/README.md)** module for FTA and related enforcement.
+
+Typical path when the court issues warrants:
+
+1. From the FTA case (often **FTA — Missed Show Cause**), use **Issue Warrants**. Issuing the warrant stays with the judge. **Issue Warrants** is disabled when the defendant was under 17 at the offense (those cases also stay off the warrant-issuance work queues). The judge confirms the case before save, including a case that already meets every other requirement.
 2. Confirm the warrant number and court-owned fields on the warrant record. An **e-signed arrest warrant PDF** is attached to the warrant automatically (CPF paths attach the **Capias Pro Fine** warrant PDF).
 3. Law enforcement works service from the Warrants module — see [Court-owned FTA and CPF](../rms/warrants/court-owned-fta-cpf.md).
 

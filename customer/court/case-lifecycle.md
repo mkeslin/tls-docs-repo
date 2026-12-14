@@ -17,7 +17,7 @@ Clerks mostly work from **actions** on the case. Choosing an action (Enter plea,
 
 | State | Plain-language meaning |
 |-------|------------------------|
-| **New** | Created; not yet activated into active court flow. A citation that creates a case lands here, including when it has an appearance date. Automatic move to Pre-Plea is off unless Thin Line Support turns it on for the agency, and that move still requires an appearance date |
+| **New** | Created; not yet moved into active court flow. A citation that creates a case lands here. **Proceed to Pre-Plea** needs an appearance date already saved on the case, and an effective fine above $0 (the filed complaint fine, otherwise the mapping, or the speeding band when both speeds are on the case). Automatic move to Pre-Plea is off unless an administrator turns on **Automatically move new citations to Pre-Plea**, and that move still requires the same checks |
 | **Pre-plea** | Awaiting plea / first appearance work |
 | **Post-plea, pre-judgment** | Plea recorded; judgment or court program not yet final |
 | **Pre-trial / Trial / Verdict returned** | Not-guilty track through trial |
@@ -39,7 +39,11 @@ Exact labels in your environment follow the product UI. Some actions are availab
 4. Complete any required dialog (plea, dates, notes, plan details).
 5. Confirm the new state and that calendar / queue expectations match the outcome.
 
-If an action is missing or disabled, a **guard** is usually blocking it (active bond rules, payment plan rules, missing show-cause date, juvenile rules, and similar). Fix the underlying condition rather than forcing a different path.
+If an action is missing or disabled, a **guard** is usually blocking it (active bond rules, payment plan rules, missing appearance date, a $0 fine, missing show-cause date, juvenile rules, and similar). The action stays in the menu so you can read why. Fix the underlying condition rather than forcing a different path.
+
+A work-area action that has already succeeded (complaint jurat, mark failure to comply, mark capias pro fine failure to comply, refer to collections, complete a court program, mark a bond as batched) is gray. Print stays available. Set Show Cause Date is gray once the case has left the state that action belongs to.
+
+The second line under the cited date follows the state: appearance on New and Pre-plea, pre-trial or trial date on those states, compliance on convicted, show cause on failure to appear and a failed program, the capias pro fine hearing on failure to comply, and the program due date on a court program. Warrant states and closed states leave that line blank. The case header still shows the appearance date for failure to appear.
 
 ## Typical happy paths (overview)
 

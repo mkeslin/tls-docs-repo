@@ -15,7 +15,7 @@ Typical offense fields include:
 | **Offense / statute** | What the person is cited for (agency offense codes) |
 | **Level** | Offense level when shown |
 | **Is Warning** | This line is a **warning**, not a charging citation line |
-| **Probable cause** | Narrative / PC text when required |
+| **Probable cause** | One statement per offense when the court issues warrants. The issue dialog prefills a Class C catalog statement. A court with **Court issues warrants** off certifies the citation without a probable cause statement |
 
 A citation can mix citation offenses and warning offenses depending on your agency practice. Search’s **Offense Type** filter helps find tickets with citation vs warning mixes.
 

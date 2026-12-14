@@ -4,7 +4,7 @@
 
 ## Goal
 
-Review a newly created court violation and activate it into **Pre-plea** with a first appearance date so it can appear on the docket.
+Review a newly created court violation and move it to **Pre-plea** with a first appearance date so it can appear on the docket.
 
 ## Prerequisites
 
@@ -18,11 +18,18 @@ Review a newly created court violation and activate it into **Pre-plea** with a 
 2. Open **Work queues** → **New case review**, or search for the violation number.
 3. Open the case.
 4. Confirm defendant name, offense, and citation link.
-5. Set or confirm the first **appearance** date (and time if your court uses it). Cases that leave **New** without an appearance date are flagged on Court Violation Health (warnings stay exempt). Converted cases may need the citation appearance or the agency appearance-day offset filled in.
-6. Choose **Activate** (or the equivalent enabled action) to move the case to **Pre-plea**.
-7. Confirm the case left New Case Review and appears on **Calendar** for the appearance date.
+5. Set the first **appearance** date on the case before you continue. **Proceed to Pre-Plea** stays blocked with "Appearance date is required" until that date is saved. The dialog can change a date that is already on the case. It does not collect the first one.
+6. Confirm the case can leave New. New Case Review marks each check on the row. **Proceed to Pre-Plea** stays blocked when:
+   - The effective fine is $0. The fine is the filed complaint amount when one is set, otherwise the offense mapping. The message names the offense and tells you to set the fine on the mapping. A speeding table that finds a band above $0 is not this block. Child-safety and other fee lines are not part of the fine.
+   - Both speeds are on a speeding case and no band matches (the alleged speed is not above the posted limit). The message names both speeds. Fix the speeds on the case. A missing speed is its own check, not the $0-fine check.
+7. Choose **Proceed to Pre-Plea**. A batch skips a blocked row and moves the others. The result lists each skipped case.
+8. Confirm the case left New Case Review and appears on **Calendar** for the appearance date.
 
 If the case should not proceed in your court, use **Transfer** or **Void** per agency policy instead of activating.
+
+## Speeds and stop facts
+
+Citation import copies alleged speed, posted limit, workers present, construction zone, and school zone onto the case once. After that, the case keeps its own copy. Correcting them on the case does not change the citation. Program eligibility, the speeding fine, and **Proceed to Pre-Plea** read the case.
 
 ## Expected result
 

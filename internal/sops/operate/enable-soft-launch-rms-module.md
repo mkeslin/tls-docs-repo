@@ -12,7 +12,9 @@
 
 Soft-launch RMS modules ship in the product build but stay **hidden from Admin → Modules** and **off for agencies** until a deliberate pilot. This SOP is the checklist to turn one on for a named agency without treating it as GA.
 
-## Modules in this posture (as of 6.4.9)
+## Modules in this posture (as of 6.7.0)
+
+6.7.0 deepens Criminal Trespass (notice lifecycle, paper and mobile numbering, mobile dashboard tab, signature on the notice, letter and thermal prints). It stays in this posture. Do not describe it as generally available in customer release notes or training. The mobile tab needs `Rms.CriminalTrespass.Modify` and Trespass - Mobile enabled. Access still opens the records module.
 
 | Module | Admin flag | Agency flag (typical) |
 |--------|------------|------------------------|

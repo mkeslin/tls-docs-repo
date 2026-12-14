@@ -45,7 +45,7 @@ A new case can't take outcomes or pair a tablet until the clerk finishes intake 
 | Requirement | What happens |
 |-------------|--------------|
 | **Date of birth** | Required before **Proceed to Pre-Plea**. If the citation has no date of birth, the person record's date of birth fills in. The message is *Date of birth is required before Proceed to Pre-Plea*. |
-| **Actual speed and posted limit** | Required on speeding offenses. Speed comes from the citation and can't be edited in the workspace. If either value is missing, a note says the citation must be corrected before the case can proceed. |
+| **Actual speed and posted limit** | Required on speeding offenses before **Proceed to Pre-Plea**. Citation import copies them onto the case once. After that, the case keeps its own copy. A clerk can set or correct the speeds, and workers present, construction zone, and school zone, on the case. That save does not change the citation. A missing speed is its own check. Both speeds present with no matching fine band blocks proceed because the alleged speed is not above the posted limit. |
 
 Other new-case actions are intake (offense, appearance date, fees, date of birth), **Transfer to another court**, **Void citation** and **Enter follow-up date**.
 

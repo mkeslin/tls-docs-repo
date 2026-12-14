@@ -16,7 +16,7 @@ For click-path training tasks, start with [How-tos](how-tos/README.md).
 
 | Area | What it is for |
 |------|----------------|
-| **Dashboard** | Today’s agenda and links into work areas / queues |
+| **Dashboard** | Work areas and links into queues. Cards use Title Case and can collapse. A judge sees **Work Areas - Judge**, then **Work Areas - Clerk** (the clerk card starts collapsed). A judge dashboard does not list today's hearings; those stay on the calendar. **Dashboard** and **Calendar** are not marked beta |
 | **Reporting Status** | Whether OCA, DPS conviction, State Quarterly, and Child Safety Seat and Seat Belt Fines periods are upcoming, due, past due, failed, or complete |
 | **Violation search** | Find cases by violation number, name, citation, filters |
 | **Citation search** | Find source citations when you need to create or locate related court work |
@@ -25,7 +25,7 @@ For click-path training tasks, start with [How-tos](how-tos/README.md).
 | **Work queues** | Exception-driven lists (missed appearance, pending payment acceptance, collections eligible, and more) |
 | **Reports** | Clerk operational rosters (**Open Violations**, **Appeals**, **Pre-Trials**, Court Programs, Disposed, Payment Summary, New Cases, Payment Plans, **Bonds**) plus **preview** cards for OCA, DPS, and State Quarterly. Official filings stay under [Import/Export](../import-export/README.md). Case PDFs are listed under [Documents and forms](documents.md). Report preview screens load OCA / DPS identifiers from **court report settings** without opening full agency admin. |
 
-Admin and setup areas (when your role includes them) may also include offense-to-fine mapping, speeding fine tables, OmniBase submissions, and health checks. A new mapping keeps the offense's existing DPS code. A retired mapping can still supply the fine for a citation that was already filed.
+Admin and setup areas (when your role includes them) may also include offense-to-fine mapping, speeding fine tables, OmniBase submissions, and health checks. A new mapping keeps the offense's existing DPS code. A retired mapping can still supply the fine for a citation that was already filed. Version 6.7.0 fills a global Class C mapping that is still $0, or still at the $200 default, with a Texas-trend base fine. A fine the court already changed, an agency-specific mapping, and speeding or weight mappings are left alone.
 
 ## Violation search results
 
@@ -43,7 +43,9 @@ Opening a court violation shows the case record. Common tabs and panels include:
 | **Attachments** | Documents and files |
 | **History** | Timeline of events and prior actions |
 
-Actions available on a case depend on its **current procedural state**. The action menu is grouped for readability (for example Scheduling, Plea & disposition, Compliance & financial, and Post-judgment & enforcement). Only enabled actions for that state appear.
+Actions available on a case depend on its **current procedural state**. The action menu is grouped for readability (for example Scheduling, Plea & disposition, Compliance & financial, and Post-judgment & enforcement). A blocked action stays in the menu so the reason is visible. Menu items and dialog titles are Title Case. A dialog for one case shows the court violation number under the title.
+
+The Judge role can open the clerk work areas, master records, collections, and court civil screens the clerk role already uses. The Clerk and Judge roles can open court reports (DPS, OCA, State Quarterly, and the seat belt fine report). The prosecutor role does not get that report claim. A judge-only user is still only the Judge role.
 
 ## Tips
 

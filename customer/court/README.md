@@ -21,6 +21,7 @@ Court Violations is not a general civil case-management system. It is built for 
 | Path | Use when |
 |------|----------|
 | [How-tos](how-tos/README.md) | Step-by-step clerk tasks (activate, docket day, plea, payment, FTA, queues) |
+| [Court V2](v2/README.md) | Outcome-based workspace, portal, and judge decisions. Off until an administrator turns on **Turn on Court V2 for this agency** |
 | [Court clerk workshop](../training/court-clerk-workshop.md) | Half-day training agenda that links these guides |
 | Topic pages below | Concepts, state rules, and reference tables |
 

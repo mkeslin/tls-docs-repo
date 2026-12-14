@@ -10,7 +10,9 @@ Step-by-step for a busy day: [Run a docket day](how-tos/run-a-docket-day.md).
 
 Open **Calendar** in Court Violations to see scheduled court activity. Use it to plan a docket day, confirm who is set to appear, and jump into individual cases.
 
-The **dashboard** also surfaces a day agenda so you can start from “today” without opening the full calendar first.
+A clerk can start from the dashboard work areas. A judge dashboard does not list today's hearings. Use the calendar for those. Date filters include **All** and **None**.
+
+Hearing attendance can be recorded as **IN PERSON**, **BY TELEPHONE**, or **BY VIDEOCONFERENCE**.
 
 ## Docket-day flow
 
