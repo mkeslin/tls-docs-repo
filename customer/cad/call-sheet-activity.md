@@ -25,6 +25,12 @@ Draft text may be retained in the browser session while the call stays open — 
 
 **Call notes** ≠ [Dispatcher notes](dispatcher-notes.md) (agency-wide floating notes).
 
+## Edit a note
+
+A note on the activity timeline has a green dot. The pencil on that row edits the note text. A note entered while creating the call from a template is the same kind of note and is edited the same way.
+
+The pencil on an orange call row (call created, call closed, and the other call events) edits the call date and time.
+
 ## Add a person, vehicle, or organization
 
 1. Use the matching quick field (**Add person…**, **Add vehicle…**, **Add organization…**).
