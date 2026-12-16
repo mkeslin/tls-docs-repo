@@ -17,7 +17,7 @@ See also [Court — FTA, warrants, and bonds](../../court/fta-warrants-bonds.md)
 
 Typical court path:
 
-1. Defendant misses appearance → court marks FTA (and sets show cause as required).
+1. Defendant misses appearance → court marks FTA (and sets show cause as required). **Changes in 6.7.0:** on FTA, the court sets the second appearance date instead of a show-cause date.
 2. Clerk/judge uses **Issue FTA warrant** (or equivalent) on the court violation.
 3. Thin Line creates a linked warrant (often type **AR** / arrest warrant style) and advances the court case toward an FTA warrant state.
 4. LE locates/serves and records service in WAR; court may **Mark warrant executed** or sync from completed service rules.

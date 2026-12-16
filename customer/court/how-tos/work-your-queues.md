@@ -20,7 +20,7 @@ Clear the highest-priority Court work queues in a sensible daily order so intake
 |------:|-----------------|------------|
 | 1 | **Payment — accept new** | Accept or correct pending payments — [Take and accept a payment](take-and-accept-a-payment.md) |
 | 2 | **New case review** | Activate or transfer/void — [Activate a new case](activate-a-new-case.md) |
-| 3 | **FTA / show cause** | Show cause, warrant, bond, or return — [Handle FTA and court warrant](handle-fta-and-court-warrant.md) |
+| 3 | **FTA / show cause** | Show cause, warrant, bond, or return — [Handle FTA and court warrant](handle-fta-and-court-warrant.md). **Changes in 6.7.0:** on FTA, set the second appearance date instead of a show-cause date |
 | 4 | **Missed payment / compliance** | Notices, show cause, accept payments |
 | 5 | Program / collections / follow-up | Per court priority |
 

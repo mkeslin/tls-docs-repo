@@ -6,6 +6,8 @@
 
 The violator failed to appear (FTA) or failed to pay (CPF), and the court is working the notice, show cause or warrant steps.
 
+**Changes in 6.7.0.** On FTA, the violator gets the **Initial Court Setting Notice** instead of an FTA show-cause notice, and the date on it is the **second appearance date**. CPF keeps its show-cause wording.
+
 ## What's the same on a Court V2 court
 
 FTA and CPF work the same as on any court. Use the existing work queues and screens:

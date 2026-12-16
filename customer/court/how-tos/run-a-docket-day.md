@@ -28,7 +28,7 @@ Work today’s scheduled cases from the calendar: open each case, record the cou
 
 - Outcomes are recorded on each called case.
 - Continuances show the next date on the calendar.
-- Missed appearances are on the FTA / show-cause path, not left as stale appearance dates.
+- Missed appearances are on the FTA / show-cause path, not left as stale appearance dates. **Changes in 6.7.0:** FTA uses the Initial Court Setting Notice and the second appearance date instead of show cause.
 
 ## Related
 

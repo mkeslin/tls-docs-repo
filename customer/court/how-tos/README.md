@@ -14,7 +14,7 @@ Step-by-step clerk tasks for day-one Court Violations work. Use these during onb
 | [Grant a court program](grant-a-court-program.md) | Grant deferred / diversion-style compliance |
 | [Take and accept a payment](take-and-accept-a-payment.md) | Apply a payment and accept it for final receipt |
 | [Set up a payment plan](set-up-a-payment-plan.md) | Create an installment plan and verify it on the case |
-| [Handle FTA and court warrant](handle-fta-and-court-warrant.md) | Mark FTA, set show cause, coordinate warrant / bond |
+| [Handle FTA and court warrant](handle-fta-and-court-warrant.md) | Mark FTA, set show cause, coordinate warrant / bond. In 6.7.0, FTA uses the second appearance date instead of show cause |
 | [Work your queues](work-your-queues.md) | Clear the highest-priority work queues in order |
 
 ## Suggested practice order

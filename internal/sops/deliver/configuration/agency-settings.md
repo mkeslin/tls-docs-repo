@@ -113,7 +113,7 @@ Requires ThinLineCommon migration `20260915140332_AgencyVirtualAppearanceDocumen
 
 ### Program Default Due Date Days *(court programs)*
 
-Default due-date offsets for programs such as chemical dependency treatment, tobacco awareness, DSC (incl. under 25), deferral, teen court, community service, default disposition, FTA show cause, etc. Set for programs the court uses.
+Default due-date offsets for programs such as chemical dependency treatment, tobacco awareness, DSC (incl. under 25), deferral, teen court, community service, default disposition, FTA show cause, etc. (coming in 6.7.0: on FTA this date is the second appearance date. <mark style="color:red;">**TODO:**</mark> Confirm whether this setting's label changes.) Set for programs the court uses.
 
 ### Credit Rates *(court, when applicable)*
 

@@ -30,7 +30,7 @@ Names in your environment may vary slightly; these are the usual work areas:
 | Queue (typical) | What it usually means | Typical next step |
 |-----------------|----------------------|-------------------|
 | **New case review** | Newly created cases not yet in Pre-plea | Set the appearance date on the case; fix a $0 fine or a speed that is not above the limit; **Proceed to Pre-Plea**; transfer/void if needed |
-| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant path only when **Court issues warrants** is on; record appearance. Clerks can work both missed show-cause queues |
+| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant path only when **Court issues warrants** is on; record appearance. Clerks can work both missed show-cause queues. **Changes in 6.7.0:** on FTA, set the second appearance date instead of a show-cause date |
 | **Program Failures — Show Cause Required** | Pre-judgment court program failed or past due (balance / unmet conditions) | Issue show cause before judgment; notice or fail/revoke per court order |
 | **Program Show Cause — Court Action Required** | Program show-cause hearing passed or unresolved | Record appearance or judicial disposition |
 | **Surety bond — show cause** | Bond-related show cause | Bond hearing / resolve bond actions |
@@ -62,7 +62,7 @@ From the batch actions menu you can print notices and related documents for the 
 | Queue | Batch print |
 |-------|-------------|
 | **New Case Review** | Envelopes, judgments, in-person plea form, citation details (full) |
-| **FTA — Missed Appearance** | Show Cause notice, address labels |
+| **FTA — Missed Appearance** | Show Cause notice, address labels. **Changes in 6.7.0:** the FTA show-cause notice is retired and replaced by the Initial Court Setting Notice. <mark style="color:red;">**TODO:**</mark> Confirm the batch print menu name. |
 | **Program Failures — Show Cause Required** (and related program missed-deadline queues) | Missed Deadline Show Cause (deferred, DSC, or generic program letter from past-due conditions), address labels |
 | **Compliance — Missed Deadline** | Show Cause Capias Pro Fine, address labels |
 | **Compliance — Missed Payment** | Show Cause Capias Pro Fine, late notice letter, address labels |
