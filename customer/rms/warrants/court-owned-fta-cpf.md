@@ -21,7 +21,7 @@ Typical court path:
 2. Clerk/judge uses **Issue FTA warrant** (or equivalent) on the court violation.
 3. Thin Line creates a linked warrant (often type **AR** / arrest warrant style) and advances the court case toward an FTA warrant state.
 4. LE locates/serves and records service in WAR; court may **Mark warrant executed** or sync from completed service rules.
-5. **Recall FTA warrant** returns the court case toward the FTA / show-cause track and updates warrant status (for example **REC**).
+5. **Recall FTA warrant** returns the court case toward the FTA / show-cause track and updates warrant status (for example **REC**). **Changes in 6.7.0:** on FTA, that track uses the second appearance date instead of a show-cause date.
 
 ## CPF (capias pro fine)
 

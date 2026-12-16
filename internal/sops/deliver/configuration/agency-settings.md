@@ -109,11 +109,11 @@ Requires ThinLineCommon migration `20260915140332_AgencyVirtualAppearanceDocumen
 | Enable VPTA Filing | Court filing option |
 | Import All Citation Warnings / Import Citation Warnings | Citation import behavior |
 | Automatically move new citations to Pre-Plea | Moves a new citation to Pre-Plea only when mapping, offense, DPS code, OCA type, date of birth, speed (speed offenses), and appearance date are present |
-| Court issues warrants | Off after the 6.7.0 migration for every court. On: this court issues FTA and CPF warrants, and a citation filed here needs an officer probable cause statement. Off: certify without that statement and hide new warrants. Recall, service, clear, and resolve still work. Missed show-cause queues stay |
+| Court issues warrants | Off after the 6.7.0 migration for every court. On: this court issues FTA and CPF warrants, and a citation filed here needs an officer probable cause statement. Off: certify without that statement and hide new warrants. Recall, service, clear, and resolve still work. Missed show-cause queues stay (in 6.7.0 the FTA queue is **FTA — Missed Second Appearance**) |
 
 ### Program Default Due Date Days *(court programs)*
 
-Default due-date offsets for programs such as chemical dependency treatment, tobacco awareness, DSC (incl. under 25), deferral, teen court, community service, default disposition, FTA show cause, etc. (coming in 6.7.0: on FTA this date is the second appearance date. <mark style="color:red;">**TODO:**</mark> Confirm whether this setting's label changes.) Set for programs the court uses.
+Default due-date offsets for programs such as chemical dependency treatment, tobacco awareness, DSC (incl. under 25), deferral, teen court, community service, default disposition, FTA show cause, etc. (Changes in 6.7.0: on FTA this offset gives the second appearance date. The settings **FTA Show Cause Days** and **FTA Show Cause Use Business Days** keep their names, because they are shared with CPF and Court Program.) Set for programs the court uses.
 
 ### Credit Rates *(court, when applicable)*
 

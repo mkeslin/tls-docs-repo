@@ -45,7 +45,7 @@ A work-area action that has already succeeded (complaint jurat, mark failure to 
 
 The second line under the cited date follows the state: appearance on New and Pre-plea, pre-trial or trial date on those states, compliance on convicted, show cause on failure to appear and a failed program, the capias pro fine hearing on failure to comply, and the program due date on a court program. Warrant states and closed states leave that line blank. The case header still shows the appearance date for failure to appear.
 
-**Changes in 6.7.0.** On FTA cases, the show-cause date is replaced by the second appearance date. <mark style="color:red;">**TODO:**</mark> Confirm which date the second line under the cited date shows for failure to appear in 6.7.0, and what its label is.
+**Changes in 6.7.0.** In search results, the second line under the cited date on an FTA case shows **Second appearance** and the date. An FTA Warrant case shows nothing there. The case header shows **Second appearance** with the date and time on FTA and FTA Warrant cases.
 
 ## Typical happy paths (overview)
 

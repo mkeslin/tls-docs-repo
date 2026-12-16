@@ -28,7 +28,7 @@ Hearing attendance can be recorded as **IN PERSON**, **BY TELEPHONE**, or **BY V
 |----------------|-------------|
 | **Appearance date** | First or continued appearance (especially Pre-plea) |
 | **Show-cause date** | Hearing after FTA or failed compliance / program |
-| **Second appearance date** (coming in 6.7.0) | FTA only: the date on the Initial Court Setting Notice, the defendant's last chance to appear before a warrant can be issued under Art. 45A.104(e), C.C.P. It replaces the show-cause date on FTA cases |
+| **Second appearance date** (changes in 6.7.0) | FTA only: the date on the Initial Court Setting Notice, the defendant's last chance to appear before a warrant can be issued under Art. 45A.104(e), C.C.P. It replaces the show-cause date on FTA cases |
 | **Pre-trial date** | Not-guilty track before trial |
 | **Trial date** | Bench or jury trial setting |
 | **Follow-up date** | Soft reminder / follow-up not always tied to a state change |
@@ -43,7 +43,7 @@ Exact fields appear in state actions and dialogs. **Enter follow-up date** is co
 Many states allow a “modify date only” action, for example:
 
 - **Modify appearance date** (stay in Pre-plea / **PRE-PLEA**)
-- Modify show-cause date (stay on FTA or FTC track). **Changes in 6.7.0:** on FTA and FTA Warrant, this action is **Change second appearance date**.
+- Modify show-cause date (stay on FTA or FTC track). **Changes in 6.7.0:** on FTA and FTA Warrant, this action is **Change second appearance date**. After you change the date while the case is in FTA, the **Initial Court Setting Notice** is offered.
 - Modify pre-trial or trial date
 - Modify compliance due date
 

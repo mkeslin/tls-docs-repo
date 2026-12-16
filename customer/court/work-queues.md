@@ -30,7 +30,7 @@ Names in your environment may vary slightly; these are the usual work areas:
 | Queue (typical) | What it usually means | Typical next step |
 |-----------------|----------------------|-------------------|
 | **New case review** | Newly created cases not yet in Pre-plea | Set the appearance date on the case; fix a $0 fine or a speed that is not above the limit; **Proceed to Pre-Plea**; transfer/void if needed |
-| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant path only when **Court issues warrants** is on; record appearance. Clerks can work both missed show-cause queues. **Changes in 6.7.0:** on FTA, set the second appearance date instead of a show-cause date |
+| **FTA — missed appearance / show cause** | Failure to appear work | Set show cause; warrant path only when **Court issues warrants** is on; record appearance. Clerks can work both missed show-cause queues. **Changes in 6.7.0:** **FTA — Missed Show Cause** is renamed **FTA — Missed Second Appearance**, and its info card and dashboard text say second appearance. On FTA, set the second appearance date instead of a show-cause date |
 | **Program Failures — Show Cause Required** | Pre-judgment court program failed or past due (balance / unmet conditions) | Issue show cause before judgment; notice or fail/revoke per court order |
 | **Program Show Cause — Court Action Required** | Program show-cause hearing passed or unresolved | Record appearance or judicial disposition |
 | **Surety bond — show cause** | Bond-related show cause | Bond hearing / resolve bond actions |
@@ -41,6 +41,8 @@ Names in your environment may vary slightly; these are the usual work areas:
 | **Collections — eligible** | Past the statutory collections window (appearance or compliance / paid-in-full due + 60 days) with a balance, not yet referred | Refer per agency process (see [Collections](../collections/README.md) / [Refer and recall](../collections/refer-and-recall.md)) |
 | **Complaint jurat needed** | Officer-signed complaint on file, case already past New, court jurat not yet executed | Batch **Execute Complaint Jurat** (does not change case state) |
 | **Payment — accept new** | Payments awaiting court acceptance | Accept (or correct) pending payments |
+
+**Changes in 6.7.0.** On the dashboard, FTA has its own section, **Missed second appearance**. CPF and Deferred stay under **Needs show cause**.
 
 ## How to work a queue
 
@@ -53,7 +55,7 @@ A work-area button that has already succeeded is gray. That includes complaint j
 
 **Clear FTC** is clerk work. Waiving the fines or costs on that action is judge-only. The message is "Only a judge can waive fines or costs (CCP Art. 45A.257)."
 
-**Court issues warrants** is off for every court after the 6.7.0 update until an administrator turns it on. The missed show-cause queues stay either way. New warrants stay hidden while the switch is off. See [FTA, warrants, and bonds](fta-warrants-bonds.md).
+**Court issues warrants** is off for every court after the 6.7.0 update until an administrator turns it on. The missed show-cause queues stay either way. In 6.7.0, the FTA queue is **FTA — Missed Second Appearance**; **Compliance — Missed Show Cause** keeps its name. New warrants stay hidden while the switch is off. See [FTA, warrants, and bonds](fta-warrants-bonds.md).
 
 ### Batch print (when the queue supports it)
 
@@ -62,11 +64,11 @@ From the batch actions menu you can print notices and related documents for the 
 | Queue | Batch print |
 |-------|-------------|
 | **New Case Review** | Envelopes, judgments, in-person plea form, citation details (full) |
-| **FTA — Missed Appearance** | Show Cause notice, address labels. **Changes in 6.7.0:** the FTA show-cause notice is retired and replaced by the Initial Court Setting Notice. <mark style="color:red;">**TODO:**</mark> Confirm the batch print menu name. |
+| **FTA — Missed Appearance** | Show Cause notice, address labels. **Changes in 6.7.0:** on **FTA — Missed Second Appearance**, the batch print is labeled **Print Initial Court Setting Notice**, which replaces the FTA show-cause notice. The dates must still be set first. |
 | **Program Failures — Show Cause Required** (and related program missed-deadline queues) | Missed Deadline Show Cause (deferred, DSC, or generic program letter from past-due conditions), address labels |
 | **Compliance — Missed Deadline** | Show Cause Capias Pro Fine, address labels |
 | **Compliance — Missed Payment** | Show Cause Capias Pro Fine, late notice letter, address labels |
-| **Surety Bond — Show Cause** | Bond company show cause, violator show cause |
+| **Surety Bond — Show Cause** | Bond company show cause, violator show cause. **Changes in 6.7.0:** only the **Bond Company Show Cause** letter to the surety; there is no violator letter anymore |
 
 FTA / CPF **show-cause** queues issue **electronic warrants** instead of batch-printing warrant paper. The warrant PDF attaches on the warrant when you **Issue Warrants**. Cases where the defendant was **under 17 at the offense** (or is flagged juvenile) do not appear in those warrant-issuance queues, and **Issue Warrants** is disabled.
 

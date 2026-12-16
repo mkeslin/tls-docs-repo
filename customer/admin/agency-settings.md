@@ -48,9 +48,9 @@ On **General**, court agencies can enable standing virtual-appearance details fo
 
 On **General**, under **Court Settings**, **Court issues warrants** starts off. Version 6.7.0 turns it off for every court.
 
-Turn it on only for a court that issues failure-to-appear and capias pro fine warrants. While it is on, a citation filed in that court needs the officer's complaint certification and a probable cause statement. While it is off, the officer certifies the citation without a probable cause statement, and the court does not offer new warrants. Warrants already issued can still be recalled, served, cleared, and resolved. The missed show-cause queues stay either way.
+Turn it on only for a court that issues failure-to-appear and capias pro fine warrants. While it is on, a citation filed in that court needs the officer's complaint certification and a probable cause statement. While it is off, the officer certifies the citation without a probable cause statement, and the court does not offer new warrants. Warrants already issued can still be recalled, served, cleared, and resolved. The missed show-cause queues stay either way. **Changes in 6.7.0:** the FTA queue is **FTA — Missed Second Appearance**. **Compliance — Missed Show Cause** keeps its name.
 
-**Show Cause Hearing Text** replaces the citation business-hours line on show-cause letters when it is filled in. Clear it to fall back to the citation hours. **Pretrial Hearing Text** is used on a pretrial order when the case has no time; a time on the case prints instead.
+**Show Cause Hearing Text** replaces the citation business-hours line on show-cause letters when it is filled in. **Changes in 6.7.0:** it does not feed the **Initial Court Setting Notice**. Clear it to fall back to the citation hours. **Pretrial Hearing Text** is used on a pretrial order when the case has no time; a time on the case prints instead.
 
 ### Direct LETS
 
