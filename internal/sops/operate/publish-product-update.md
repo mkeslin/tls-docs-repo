@@ -149,11 +149,12 @@ User-visible change shipped?
 
 1. **Prioritize** — Keslin: balance fire vs module theme; write the outcome in the work item.  
 2. **Build & verify** — Engineering; smoke check affected modules.  
-3. **Deploy** — Production per current pipeline practice.  
-4. **In-app New features** — Replace ticket-speak with short benefit bullets (what / why it matters).  
-5. **Email decision** — Use [Customer release email](../../templates/customer-release-email.md) checklist; send only if warranted.  
-6. **Support brief** — Tell Gibson (and Fugate if hypercare agencies affected) what customers might ask.  
-7. **Watch** — First hours/day: watch Quo/email for fallout; hot-fix if needed.
+3. **Product decisions** — Before packaging the release, sync the internal [product decisions summary](../../product/decisions/README.md) with the release branch: diff the `DECISIONS.md` files since the last-synced commit recorded there, fold in new or changed big-picture product decisions (skip pure engineering setup and security internals), update the last-synced branch and commit, and push `tls-docs-repo` `main`. See [Finalize a release](../../documentation/README.md#finalize-a-release).  
+4. **Deploy** — Production per current pipeline practice.  
+5. **In-app New features** — Replace ticket-speak with short benefit bullets (what / why it matters).  
+6. **Email decision** — Use [Customer release email](../../templates/customer-release-email.md) checklist; send only if warranted.  
+7. **Support brief** — Tell Gibson (and Fugate if hypercare agencies affected) what customers might ask.  
+8. **Watch** — First hours/day: watch Quo/email for fallout; hot-fix if needed.
 
 ## 17. Verification
 
@@ -161,6 +162,7 @@ User-visible change shipped?
 - [ ] In-app updated when user-visible  
 - [ ] Email sent **or** explicit “in-app only / silent” decision  
 - [ ] Support aware  
+- [ ] Product decisions summary synced with the release branch, and its last-synced stamp updated  
 
 ## 18. Failure and escalation
 

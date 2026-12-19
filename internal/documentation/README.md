@@ -24,6 +24,14 @@ How this repository is organized and maintained.
 
 When preparing a product release, the Cursor rule [`.cursor/rules/finalize-release.mdc`](../../.cursor/rules/finalize-release.mdc) applies. Customer release notes (`release-notes/` + `release-notes.json`) and relevant `customer/` / `internal/` updates are **required gates**. Full checklist (tests, version bump): product monorepo `Docs/RELEASE-FINALIZATION.md`.
 
+### Sync product decisions
+
+Before the release is packaged, bring the [product decisions summary](../product/decisions/README.md) up to date with the release branch:
+
+1. In the product repo, on the release branch being packaged, diff the `DECISIONS.md` files since the last-synced commit recorded at the top of [Product decisions overview](../product/decisions/README.md): `git diff <last-synced-commit>..HEAD -- "**/DECISIONS.md" "DECISIONS.md"`.
+2. Fold any new or changed big-picture product decisions into the matching page under `internal/product/decisions/`. Skip pure engineering setup and security internals.
+3. Update the last-synced branch, commit, and date on [Product decisions overview](../product/decisions/README.md), then commit and push `tls-docs-repo` `main`.
+
 ## Document types
 
 | Type | Meaning |

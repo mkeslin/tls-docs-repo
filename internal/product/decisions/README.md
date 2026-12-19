@@ -2,7 +2,13 @@
 
 **Document type:** Reference
 **Audience:** Internal — support, implementation, sales, product, and engineering
-**Last audited:** 2026-12-19, against the product repo (`TLS-App`) decision notes on `release/6.7.0`
+**Last synced:** `release/6.7.0` at `91f41bf797` (full hash `91f41bf797d1ac3be86280c2460c61a0b2c4f970`), synced 2026-12-19
+
+To see which decision notes changed since the last sync, run this in the product repo on the current release branch:
+
+```bash
+git diff 91f41bf797..HEAD -- "**/DECISIONS.md" "DECISIONS.md"
+```
 
 This section summarizes the big-picture product decisions recorded in the product repo's `DECISIONS.md` files. It is a summary, not a copy: the decision notes next to the code stay the detailed record, and they win if anything here disagrees with them. Each page names the decision notes it draws on.
 
@@ -31,4 +37,4 @@ Some decision notes are engineering or process rules rather than product behavio
 
 ## Keeping this current
 
-When a product decision note changes the behavior described here, update the matching page and the date above. Do not paste decision entries in full.
+This section is checked at each release. When packaging a release, diff the `DECISIONS.md` files on the release branch since the last-synced commit above, fold any new or changed big-picture product decisions into the matching page, and update the last-synced branch, commit, and date. See [Finalize a release](../../documentation/README.md#finalize-a-release). Do not paste decision entries in full.
