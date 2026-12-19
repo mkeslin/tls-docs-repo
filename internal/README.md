@@ -19,6 +19,7 @@ These pages capture those standards so new work compounds instead of reinventing
 | [SOPs](sops/README.md) | Step-by-step procedures tied to each value-stream phase |
 | [Assessments](assessments/README.md) | Decision documents before major Deliver work (e.g. migration assessment → Approved Conversion Plan) |
 | [Backlog & design](backlog/README.md) | Product work items (`BL-###`), implementation plans, design docs, and field feedback (CAD, Jail, Court, and all modules) |
+| Product decisions | [Product decisions overview](product/decisions/README.md) — big-picture summary of the decisions in the product repo's DECISIONS.md files |
 | Playbooks and references | Implementation, customer success, product, technical, policies, checklists, and templates (see sidebar) |
 | [Documentation meta](documentation/README.md) | How this repository is organized and maintained |
 

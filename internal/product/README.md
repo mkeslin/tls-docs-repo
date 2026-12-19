@@ -15,6 +15,17 @@ Canonical product backlog, implementation plans, and design documents live under
 - [Design documents](../backlog/design/README.md) — longer-lived design / ADR-style docs
 - [How we capture work](../backlog/how-we-capture-work.md) — CSV dumps and agent workflow
 
+## Product decisions
+
+Big-picture summaries of the product decisions recorded in the product repo's DECISIONS.md files:
+
+- [Product decisions overview](decisions/README.md) — what these pages cover and where decisions are recorded
+- [Court decisions](decisions/court.md) — Court V1.5 in 6.7.0: failure to appear, notices and forms, warrants, new cases, clerk and judge work, reporting
+- [Criminal trespass decisions](decisions/criminal-trespass.md) — notice lifecycle, serving, copies and prints, wording, mobile
+- [Citations, reports, and platform decisions](decisions/platform.md) — probable cause, report engine, CAD, accounting, TLETS roles, catalog and mapping rules, demo data
+
+Court V2 decisions: [Court V2 decisions log](../court/v2/decisions-log.md).
+
 ## Contents (module ownership)
 
 <mark style="color:red;">**TODO:**</mark>

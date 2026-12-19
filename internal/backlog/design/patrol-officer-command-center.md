@@ -152,6 +152,8 @@ Outcome → `_DSD` disposition mappings per use-case kind, including Close call�
 
 ## 5. Criminal trespass use case
 
+> **Later decisions:** The criminal trespass module changed after this design was written. Notices are now served rather than issued, and the server renders and stores the official 4-inch notice when the notice is served. See [Criminal trespass decisions](../../product/decisions/criminal-trespass.md).
+
 **Spine:** Intel (person + organization) → **Create Trespass** (immediate `POST /criminal-trespasses` as **Draft**) → Notice editor + client PDF preview → **Mark as Issued** → rail outcomes.
 
 | Surface | Behavior |

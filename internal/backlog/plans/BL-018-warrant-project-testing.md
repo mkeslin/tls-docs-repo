@@ -5,6 +5,9 @@ created: 2026-03-30
 client: internal
 ---
 
+> **Later decisions:** In 6.7.0, FTA cases use a second appearance date instead of the show cause date, and an FTA warrant cannot issue until that date is set and has passed. See [Court decisions](../../product/decisions/court.md#failure-to-appear-second-appearance-date-and-initial-court-setting-notice).
+
+
 # Plan: BL-018 — Warrant project (manual test plan)
 
 ## Goal

@@ -1,9 +1,12 @@
-﻿---
+---
 backlog: "BL-014 · Person · Criminal trespass"
 status: in-progress
 created: 2026-05-12
 updated: 2026-05-12
 ---
+
+> **Later decisions:** For the trespass behavior decided after this plan (serving instead of issuing, Pending status, stored notice copies, Person Warned wording, and mobile trespass), see [Criminal trespass decisions](../../product/decisions/criminal-trespass.md).
+
 
 > **Implementation status (2026-05-12):** Backend module landed end-to-end —
 > entity (`CriminalTrespass`), search object, EF context registration, data
