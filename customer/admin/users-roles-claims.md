@@ -41,6 +41,8 @@ Temporary passwords shown at invite time are often **not viewable again** — ca
 
 Least privilege: grant only what the role needs for production work.
 
+**Direct LETS / TLETS query permissions:** When Direct LETS is enabled for your agency, only the **Terminal Agency Coordinator (TAC)** can grant or remove the two TLETS query permissions (on **Admin → TLETS → Operators**) and approve devices. Standard user administrators cannot add or remove those two permissions.
+
 ## Common account actions
 
 | Action | When to use it |

@@ -1,6 +1,6 @@
 # Court documents and forms
 
-Court Violations generates Texas municipal-court style PDFs from the case. Templates can vary by agency letterhead, seal, and judge signature images.
+Court Violations generates Texas municipal-court PDFs from the case, following the recodified **Chapter 45A** articles and TMCEC 2026 Forms Book models. Templates can vary by agency letterhead, seal, and judge signature images. **Document Court Hours** is required for a court agency in [Agency settings](../admin/agency-settings.md); any notice that prints court hours will not print until it is set.
 
 State filings (OCA, DPS conviction, State Quarterly) are separate — see [Reports](reports.md).
 
@@ -16,7 +16,7 @@ Many work-queue print actions stay disabled until every row on the page has a sh
 
 ## Printing from a case action
 
-On a court that has not turned on Court V2, a form the defendant signs (the plea, a time-payment application, or an extension request) can be printed before you save. It does not block Save. Every other form prints after the save succeeds. The dialog lists those forms as a document table and opens the PDF in the viewer. The same forms stay on the row print menu for the state the case is in. The by-mail plea form is not offered from these dialogs. It remains on Documents.
+On a court that has not turned on Court V2, a form the defendant signs (the plea, a time-payment application, or an extension request) can be printed before you save. It does not block Save. Every other form prints after the save succeeds. The dialog lists those forms as a document table and opens the PDF in the viewer. The same forms stay on the row print menu for the state the case is in. A single **Plea Form** replaces the older by-mail and in-person plea forms everywhere. Retired forms remain attached to older records for history, but they no longer appear in print menus, dialogs, Documents, or sample forms.
 
 The sworn complaint card opens the complaint in the viewer. When the court issues warrants, the officer's probable cause statement is stored as a PDF on the citation and on the case. Recording a sworn complaint with a PDF scan puts that scan on the timeline.
 
@@ -37,13 +37,12 @@ The sworn complaint card opens the complaint in the viewer. When the court issue
 | **Initial Court Setting Notice** | Yes | Clerk prints the first-appearance / setting letter. When the court enables **virtual appearance** in Agency settings, the notice can include join URL / meeting ID / dial-in. | Documents; Sample court forms. |
 | **Order Setting Pretrial Hearing** | Yes | Clerk prints the order that sets the pre-trial hearing after a not-guilty / pre-trial path. Can include the same virtual-appearance block when enabled. When the case has no time, the order uses **Pretrial Hearing Text** from Agency settings; a time on the case prints instead. Replaces the older Pre-Trial Setting Notice title in the clerk list. | Documents (not-guilty / pre-trial path); Sample court forms. |
 | **Summons for Defendant** | Yes | Clerk prints a defendant summons filled from the case: defendant, address, appearance date, court hours, court address, offense, and the person who swore to the complaint. The signature block is the court seal and the judge's name. Blank fields stay blank. The officer's return is left blank for the officer who serves it. | Documents; Sample court forms. |
-| **Jury Summons** | Yes | Clerk prints a jury summons. | Documents; Sample court forms. |
+| **Jury Summons** | Yes | Clerk prints a jury summons using the official TMCEC 2026 model. | Documents; Sample court forms. |
 | **School/Work Excuse** | Yes | Clerk prints an excuse letter for school or work from a court setting. | Documents; Sample court forms. |
-| **FTA 10 Day Notice** | Yes | Clerk prints a ten-day FTA notice (separate from the FTA show-cause letter used in the missed-appearance queue). | Documents; Sample court forms. |
-| **Late Notice Letter** | Yes | Clerk prints a late / missed-payment notice; also batched for the missed-payment queue. | Documents; **Compliance — Missed Payment** → Batch Print → Late Notice Letter; Sample court forms. |
+| **FTA 10 Day Notice** | No | Retired. Kept on older records only. | Not offered in the clerk UI. |
+| **Late Notice Letter** | No | Retired. Kept on older records only. | Not offered in the clerk UI. |
 | **Notice Following Plea by Mail** | Yes | Clerk prints the follow-up notice after a mailed plea. | Documents; Sample court forms. |
-| **Plea Form (By Mail)** | Yes | Clerk prints the mail plea form; can be included in a kiosk signing packet. | Documents; kiosk document signing (from the case); Sample court forms. |
-| **Plea Form (In Person)** | Yes | Clerk prints the in-person plea form; batch-prints for new cases; kiosk: defendant chooses plea, signs, and the signed PDF attaches to the case. | Documents; **New Case Review** → Batch Print → Plea - In Person; kiosk document signing; Sample court forms. |
+| **Plea Form** | Yes | Single plea form replacing the retired **Plea Form (By Mail)** and **Plea Form (In Person)** everywhere. Prints for individual cases, batches on new cases, and supports kiosk signing (defendant chooses plea, signs, and the signed PDF attaches to the case). | Documents; **New Case Review** → Batch Print → Plea Form; kiosk document signing; Sample court forms. |
 | **Plea / no contest at payment** | Yes (automatic) | System attaches the plea PDF when payment records a no-contest (or equivalent) plea. Clerks do not pick this from Documents. | Attachments tab after online or window payment on that path. **Not** on Documents. |
 | **Judgment** | Yes | Clerk prints the judgment; also batched for new-case review. The citation fine stays on the judgment after the case is paid. The e-sign judgment shows assessed fine and costs, and the remaining balance is what is still owed. | Documents; **New Case Review** → Batch Print → Judgments; Sample court forms. |
 | **Judgment Not Guilty (Adult and Juvenile)** | Yes | Clerk prints the not-guilty / acquittal judgment. | Documents; Sample court forms. |
@@ -75,16 +74,15 @@ The sworn complaint card opens the complaint in the viewer. When the court issue
 | **Installment Agreement Order** | Yes | Clerk prints the installment-plan order. | Documents; Sample court forms. |
 | **Community Service Order** | Yes | Clerk prints the 2026 community-service order (Article 45A.254). The defendant, fine and costs, judgment date, hours, and due date come from the case when they exist. The eight-hour credit is the court's hourly rate times eight, and it is never less than $150. Choices the case does not store stay blank. | Documents; Sample court forms. |
 | **Show Cause** | Yes | Clerk prints the FTA / general show-cause notice; also batched as the FTA missed-appearance notice and as the violator letter on the surety queue. When Agency settings **Show Cause Hearing Text** is set, the letter uses that phrase; otherwise it keeps the citation business-hours line. | Documents; **FTA — Missed Appearance** → Batch Print → Show Cause Notice; **Surety Bond — Show Cause** → Batch Print → Violator Show Cause; Sample court forms. See [FTA, warrants, and bonds](fta-warrants-bonds.md). |
-| **Show Cause Capias Pro Fine** | Yes | Clerk prints the CPF show-cause notice; also batched on compliance queues. Hidden if under 17 at offense. | Documents (adult only); **Compliance — Missed Deadline** and **Compliance — Missed Payment** → Batch Print → Show Cause Capias Pro Fine; Sample court forms. |
+| **Show Cause Capias Pro Fine** | Yes | Clerk prints the CPF show-cause notice; also batched on compliance queues. Hidden if under 17 at offense. Not offered on the New and Pre-Plea print menus. | Documents (adult only); **Compliance — Missed Deadline** and **Compliance — Missed Payment** → Batch Print → Show Cause Capias Pro Fine; Sample court forms. |
 | **Bond Company Show Cause** | Yes | Clerk prints the surety / bond-company show-cause letter; also batched on the surety queue. | Documents; **Surety Bond — Show Cause** → Batch Print → Bond Company Show Cause; Sample court forms. |
 | **Arrest Warrant** | Yes | Clerk can print from the case (adult). **Issuance** is electronic: Issue Warrants attaches an **e-signed** PDF to the **warrant** (not batch-printed as blank paper). Empty / filled / e-signed layouts exist. Hidden if under 17 at offense. | Documents (adult only); **FTA — Missed Show Cause** → **Issue Warrants** (e-signed PDF on the warrant); Sample court forms. |
 | **Warrant: Capias Pro Fine** | Yes | Same pattern as arrest warrant, for post-judgment CPF. Hidden if under 17 at offense. | Documents (adult only); **Compliance — Missed Show Cause** → **Issue Warrants** (e-signed PDF on the warrant); Sample court forms. |
-| **Affidavit for Probable Cause for Failure to Appear** | Yes | Clerk prints the court FTA probable-cause affidavit. | Documents; Sample court forms. |
-| **Affidavit for Probable Cause for Failure to Appear (Citation)** | Yes | Clerk prints the citation-based FTA probable-cause affidavit. | Documents; Sample court forms. |
-| **Clerk’s Affidavit for Capias Pro Fine** | Yes | Clerk prints the clerk CPF affidavit. Hidden if under 17 at offense. | Documents (adult only); Sample court forms. |
+| **Findings and Order for Arrest Warrant** | Yes | Replaces the older FTA probable-cause affidavits. The judge e-signs this order when issuing an FTA arrest warrant. Hidden if under 17 at offense. | Attached at FTA warrant issuance; Documents (adult only); Sample court forms. |
+| **Findings and Order for Capias Pro Fine** | Yes | Replaces the older **Clerk’s Affidavit for Capias Pro Fine**. The judge selects the finding when issuing a CPF warrant. Hidden if under 17 at offense. | Attached at CPF warrant issuance; Documents (adult only); Sample court forms. |
 | **Violation of Promise to Appear** | Yes | Clerk prints the violation-of-promise-to-appear form. | Documents; Sample court forms. |
 | **Warrant: Capias** (Chapter 23) | No | Retired. FTA uses **Arrest Warrant**. | Not offered in the clerk UI. |
-| **Affidavit for Probable Cause** (generic) | No | Not offered. Use the FTA affidavits above. | Not offered in the clerk UI. |
+| **Affidavit for Probable Cause** (generic) | No | Not offered. FTA warrants use **Findings and Order for Arrest Warrant** above. | Not offered in the clerk UI. |
 | **Deferred Disposition Final Judgment** | Yes | Clerk prints the deferred-disposition final judgment. | Documents; Sample court forms. See [Court programs](court-programs.md). |
 
 ---

@@ -49,7 +49,7 @@ Names in your environment may vary slightly; these are the usual work areas:
 3. Open a case, take the appropriate action, and confirm it leaves the queue (or moves to the correct next queue).
 4. Use batch actions only when you understand the effect (for example batch **Proceed to Pre-Plea**, batch show-cause date, or batch print). A batch proceed skips a blocked row and lists it. Spot-check results.
 
-A work-area button that has already succeeded is gray. That includes complaint jurat, mark failure to comply, refer to collections, complete a court program, and mark a bond as batched. Print stays available.
+A row stays in its work area until you choose **Finish and clear**. A work-area button that has already succeeded turns gray (including complaint jurat, mark failure to comply, refer to collections, complete a court program, and mark a bond as batched), while print stays available. Messages use the same wording for one row and a batch.
 
 **Clear FTC** is clerk work. Waiving the fines or costs on that action is judge-only. The message is "Only a judge can waive fines or costs (CCP Art. 45A.257)."
 
@@ -61,11 +61,11 @@ From the batch actions menu you can print notices and related documents for the 
 
 | Queue | Batch print |
 |-------|-------------|
-| **New Case Review** | Envelopes, judgments, in-person plea form, citation details (full) |
+| **New Case Review** | Envelopes, judgments, **Plea Form**, citation details (full) |
 | **FTA — Missed Appearance** | Show Cause notice, address labels |
 | **Program Failures — Show Cause Required** (and related program missed-deadline queues) | Missed Deadline Show Cause (deferred, DSC, or generic program letter from past-due conditions), address labels |
 | **Compliance — Missed Deadline** | Show Cause Capias Pro Fine, address labels |
-| **Compliance — Missed Payment** | Show Cause Capias Pro Fine, late notice letter, address labels |
+| **Compliance — Missed Payment** | Show Cause Capias Pro Fine, address labels |
 | **Surety Bond — Show Cause** | Bond company show cause, violator show cause |
 
 FTA / CPF **show-cause** queues issue **electronic warrants** instead of batch-printing warrant paper. The warrant PDF attaches on the warrant when you **Issue Warrants**. Cases where the defendant was **under 17 at the offense** (or is flagged juvenile) do not appear in those warrant-issuance queues, and **Issue Warrants** is disabled.

@@ -88,19 +88,19 @@ For motor vehicle–style tickets, complete Stop Information (race/ethnicity kno
 
 This is the mobile equivalent of the RMS [Racial Profiling](../racial-profiling.md) tab.
 
-### Court note, signature, certification
+### Court note and signature
 
 ![Mobile citation — Signature, certification, Issue](../images/mobile-citation-certify-issue.png)
 
 - **Court Note** — appears on court-facing copies  
 - **Signature** — **Edit Signature** → pad → **Accept** / **Cancel**  
-- **Officer Certification** checkbox: *“I swear or affirm that the facts stated above are true and correct to the best of my knowledge and belief.”* — required to Issue  
+
+Mobile citations do not show a separate **Officer Certification** heading on the form. When the court has **Court issues warrants** turned on, swearing happens in the **probable cause** dialog (one sworn affidavit per offense, prefilled from the Class C catalog, using the standard officer oath). When the court does not issue warrants, the officer certifies the complaint at issue without a probable cause statement.
 
 ## Issue
 
 1. Complete required sections for the citation **Type**.  
-2. Check **Officer Certification**.  
-3. Choose **Issue**.  
+2. Choose **Issue** and complete the certification / probable cause prompt for the court.  
 4. Fix any items listed under **Errors** if validation fails (*Correct errors and try again*).  
 5. Watch the progress overlay (number → PDF → person/vehicle → sync → attach PDF → cleanup).  
 6. Complete the system print dialog when it appears.  

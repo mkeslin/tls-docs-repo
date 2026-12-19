@@ -11,6 +11,10 @@ Search historical CAD call sheets.
 3. Enter call number, dates, location, or other criteria.
 4. Open a result to review the historical call sheet.
 
+## Public vs. full call sheet
+
+When printing a call sheet for a public records request, the **public call sheet** print leaves off the call phone number. The full call sheet and dispatch notes still include it.
+
 ## Tips
 
 - Use this for records requests and follow-up — not for managing active units.

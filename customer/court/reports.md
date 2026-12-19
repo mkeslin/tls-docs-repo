@@ -37,7 +37,7 @@ Print from the roster grid when you need a paper list. These reports are operati
 Clerks print case documents from the **case utility drawer**, **work-queue batch print**, or automatic attachments. Common groups:
 
 - Court violation overview / statement
-- Notices (initial setting, pre-trial, show cause, late notice, missed-deadline show cause)
+- Notices (initial setting, pre-trial, show cause, missed-deadline show cause)
 - Deferred disposition / court program, teen court, DSC, and installment agreement documents
 - Receipts (final receipts after payment acceptance) — see [Payments](payments.md)
 - Citation copies from a court violation (including **batch** citation detail prints from New Case Review)

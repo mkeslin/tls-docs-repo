@@ -26,7 +26,7 @@ From **Pre-plea** (and related points where plea change is allowed):
 | **Guilty** or **No contest** | Post-plea, pre-judgment |
 | **Not guilty** | Pre-trial |
 
-Appearance and scheduling dates may be required or updated as part of the action, depending on your court’s practice and the dialog.
+Appearance and scheduling dates may be required or updated as part of the action, depending on your court’s practice and the dialog. On a court without Court V2, entering a **Not guilty** plea does not require a tablet or paper signature.
 
 ## Enter judgment
 

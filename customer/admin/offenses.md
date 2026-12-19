@@ -32,6 +32,8 @@ Exact tab labels follow your build. City ordinances are usually where agencies a
 
 - Coordinate offense text with your prosecutor / municipal attorney before go-live.
 - Prefer one offense row per real charge; duplicates confuse officers and court import.
+- Retire an unused offense by setting an **inactive date** rather than deleting it, so past citations and court cases keep their references.
+- Statute abbreviations distinguish **EDC** (Education Code) from **EC** (Election Code).
 - Offense Search in the header (when available) is a quick lookup — it does not replace Admin maintenance.
 
 ## Related

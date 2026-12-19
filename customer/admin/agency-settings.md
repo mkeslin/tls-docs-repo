@@ -15,7 +15,7 @@ Requires the agency-administration claim.
 
 | Tab | What agencies typically change |
 |-----|--------------------------------|
-| **General** | Agency display name and related identity; court / import options your claim allows, including **virtual appearance** join details, **continuance notice hours**, **Show Cause Hearing Text**, and **Pretrial Hearing Text** for court setting notices |
+| **General** | Agency display name and related identity; court / import options your claim allows, including **Document Court Hours** (required for court agencies), **virtual appearance** join details, **continuance notice hours**, **Show Cause Hearing Text**, and **Pretrial Hearing Text** for court setting notices |
 | **Modules** | View which modules are enabled and numbering patterns — **usually view-only**; contact Thin Line Support to change enablement |
 | **Notifications & Workflow** | Dashboard / task-board notification preferences |
 | **Reports** | Names and addresses that appear on report output |
@@ -43,6 +43,10 @@ On **General**, a court agency sets **Fiscal Year Start Month** (1 through 12). 
 ### Court virtual appearance (court agencies)
 
 On **General**, court agencies can enable standing virtual-appearance details for setting notices (provider label such as ZOOM, join URL, meeting ID, dial-in) and set **continuance notice hours** (default 48). Leave the join URL as entered — it is case-sensitive. Print a setting notice or **Order Setting Pretrial Hearing** from a training case to confirm the block appears only when enabled.
+
+### Document court hours (court agencies)
+
+On **General**, **Document Court Hours** is required for a court agency. Any court notice that prints court hours will not print until this field is set.
 
 ### Court issues warrants (court agencies)
 

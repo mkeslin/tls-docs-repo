@@ -26,7 +26,7 @@ There is no separate “Photos” product name — use **Attachments**. The firs
 
 ## Tags and cues
 
-Person cards may show tags (for example an active **warrant** cue) via master tagging. Treat tags as alerts to investigate — open [Warrants](../../rms/warrants/README.md) or Records for detail.
+Person cards may show tags — such as an active **warrant** cue or, when [Criminal Trespass](../../rms/criminal-trespass/README.md) is enabled for your agency, a red **TRESPASSED** badge (hover or open it to see the premises and served date). Treat tags as alerts to investigate — open [Warrants](../../rms/warrants/README.md), [Criminal Trespass](../../rms/criminal-trespass/README.md), or **Records** for detail.
 
 ## Tips
 

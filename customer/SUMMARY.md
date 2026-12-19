@@ -134,6 +134,7 @@
   * [Code Enforcement](rms/code-enforcement/README.md)
     * [Search and add](rms/code-enforcement/search-and-add.md)
     * [Working a case](rms/code-enforcement/working-a-case.md)
+  * [Criminal Trespass](rms/criminal-trespass/README.md)
 * [Analytics](analytics/README.md)
   * [Opening Analytics](analytics/opening-analytics.md)
   * [Charts](analytics/charts.md)

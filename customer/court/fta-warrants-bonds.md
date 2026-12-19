@@ -35,6 +35,13 @@ FTA **show-cause notices** and **address labels** print from **FTA — Missed Ap
 
 Post-judgment non-compliance may follow a **CPF** (capias pro fine) track, including CPF warrant and CPF failed-to-comply states. Treat those as enforcement paths after conviction / compliance failure, not as a first-appearance FTA.
 
+### Probable cause, sworn complaints, and warrant review
+
+- **FTA warrants need a sworn probable cause statement.** The judge cannot issue an FTA warrant unless the officer's probable cause statement is sworn (the jurat copy is on file) or recorded as sworn on paper.
+- **CPF warrants** never require the officer's probable cause statement, and issuing a CPF warrant is not blocked by the sworn complaint check.
+- **Warrant review.** The judge must check every case before saving. When items are missing or unverified, checking the box acts as an acknowledgment override, except a missing sworn complaint still blocks an FTA warrant. A single-case warrant opens with **Add Warrant Fee** on.
+- **Findings and orders.** **Findings and Order for Arrest Warrant** (e-signed by the judge at issue) and **Findings and Order for Capias Pro Fine** (judge picks the finding at issue) replace the older FTA and clerk CPF affidavits.
+
 Cross-agency handoff: [Journey — Court warrant to LE service](../getting-started/journeys/court-warrant-to-le-service.md).
 
 ## Bonds

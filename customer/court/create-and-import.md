@@ -25,9 +25,12 @@ New cases often appear in a **New Case Review** work queue (and as **New** on se
 Use that queue to:
 
 1. Open the case and confirm defendant, offense, and citation link.
-2. Set or confirm the first **appearance** date (and time if your court uses it).
-3. Run **Activate** (or the equivalent) to move the case to **Pre-plea**.
-4. Transfer or void when the case should not proceed in your court.
+2. Set or confirm the first **appearance** date (and time if your court uses it). An appearance date is required before **Proceed to Pre-Plea** can start.
+3. Clear any readiness blocks flagged on New Case Review: a **$0 fine** blocks **Proceed to Pre-Plea**, and a missing or invalid speed on a speeding offense is flagged as its own check.
+4. Run **Proceed to Pre-Plea** to move the case to **Pre-plea**.
+5. Transfer or void when the case should not proceed in your court.
+
+**Stop facts stay on the case:** Citation import copies alleged speed, posted limit, workers present, construction zone, and school zone onto the case once. Clerks can correct those facts on the case without changing what the officer issued on the citation. Fines, program eligibility, and court documents read the case.
 
 Do not leave large backlogs in New without a plan — activated cases are what appear on the active docket and calendar workflows.
 

@@ -15,8 +15,9 @@ Customer guides for Thin Line **Records Management** modules — day-to-day reco
 | [Close Patrol](close-patrol/README.md) | Property checks / vacation watches |
 | [Notepad](notepad/README.md) | Field contacts; Lost & Found |
 | [Code Enforcement](code-enforcement/README.md) | Ordinance / code cases |
+| [Criminal Trespass](criminal-trespass/README.md) | Trespass notices and mobile trespass (optional / pilot module) |
 
-Fire Incidents may be enabled for some agencies; a dedicated customer guide is not published yet. Soft-launch modules (Criminal Trespass, Equipment, Fleet, Vehicle Custody, Civil Process, Court Civil, Cases, and K9) are intentionally omitted from customer guides until product enablement.
+Fire Incidents may be enabled for some agencies; a dedicated customer guide is not published yet. Other soft-launch modules (Equipment, Fleet, Vehicle Custody, Civil Process, Court Civil, Cases, and K9) are intentionally omitted from customer guides until product enablement.
 
 ## Related platform areas
 
