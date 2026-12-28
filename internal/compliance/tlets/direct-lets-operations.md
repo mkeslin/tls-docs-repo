@@ -1,6 +1,6 @@
 # Direct LETS — operations and enforcement (internal)
 
-Product behavior shipped on the **release/6.5.0** line for **direct LETS** queries, device authorization, and agency controls. Customer-facing steps: [Direct LETS queries](../../customer/cad/direct-lets-queries.md).
+Product behavior shipped on the **release/6.5.0** line for **direct LETS** queries, device authorization, and agency controls. Customer-facing steps: [Direct LETS queries](../../customer/tlets/direct-lets-queries.md).
 
 ## Agency switch
 

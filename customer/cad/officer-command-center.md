@@ -15,5 +15,5 @@ A supervisor with the patrol supervisor claim, and full support, can open **Patr
 ## Related
 
 - [Self-dispatch](self-dispatch.md)
-- [Direct LETS queries](direct-lets-queries.md)
+- [Direct LETS queries](../tlets/direct-lets-queries.md)
 - [Citations](../rms/citations/README.md)

@@ -2,7 +2,7 @@
 
 **Status:** <mark style="color:red;">Not published — internal-first</mark>  
 **Intended audience (later):** Agency CJISO / coordinator / IT  
-**Intended location:** `customer/implementation/tlets-interface-application.md` (and `customer/SUMMARY.md`)
+**Intended location:** `customer/tlets/onboarding.md` (and `customer/SUMMARY.md`)
 
 ---
 
@@ -48,4 +48,4 @@ Do **not** expand the customer page beyond the stub until:
 
 - Customer implementation pack (current): [`../../../customer/implementation/README.md`](../../../customer/implementation/README.md)
 - Internal TLETS home: [README.md](README.md)
-- Customer stub: [`../../../customer/implementation/tlets-interface-application.md`](../../../customer/implementation/tlets-interface-application.md)
+- Customer stub: [`../../../customer/tlets/onboarding.md`](../../../customer/tlets/onboarding.md)

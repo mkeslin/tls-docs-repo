@@ -59,7 +59,7 @@ The call sheet also hosts **Related Incidents & Citations** — see [Related inc
 ## Tips
 
 - Prefer master links over free-text-only parties so the later incident inherits clean data.
-- LETS and impound actions are claim- and agency-gated — follow CJIS policy; history also appears under [CAD Records — Impound and LETS](records/impound-and-lets.md).
+- LETS and impound actions are claim- and agency-gated — follow CJIS policy; history also appears under [CAD Records — Impound Logs](records/impounds.md) and [LETS Queries](records/lets-queries.md).
 - Closed-call maintenance options (for example adjusting note/unit times) appear under More Options when the call is closed — use only with supervisor guidance.
 
 ## Related

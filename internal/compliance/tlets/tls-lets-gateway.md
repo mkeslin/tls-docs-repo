@@ -3,7 +3,7 @@
 **Status:** Working draft — **internal only**  
 **Scope:** Thin Line **tls-lets** (`ThinLine.LETS.*`) — the Law Enforcement Message Switch **gateway** that sits between Thin Line RMS/CAD and state message switches (Texas DPS TLETS first).
 
-Customer-facing query steps stay in [Direct LETS queries](../../customer/cad/direct-lets-queries.md). Thin Line API device enforcement: [Direct LETS operations](direct-lets-operations.md).
+Customer-facing query steps stay in [Direct LETS queries](../../customer/tlets/direct-lets-queries.md). Thin Line API device enforcement: [Direct LETS operations](direct-lets-operations.md).
 
 ---
 

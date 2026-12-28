@@ -17,3 +17,6 @@ redirects:
   getting-started/master-records/vehicles: getting-started/master-records/record-types.md
   getting-started/master-records/property: getting-started/master-records/record-types.md
   getting-started/master-records/locations: getting-started/master-records/record-types.md
+  cad/direct-lets-queries: tlets/direct-lets-queries.md
+  implementation/tlets-interface-application: tlets/onboarding.md
+  cad/records/impound-and-lets: cad/records/impounds.md

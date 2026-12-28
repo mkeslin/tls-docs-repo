@@ -2,7 +2,7 @@
 
 **Status:** Working draft — **internal only**
 
-This page traces a **direct LETS** query from the signed-in user in Thin Line through the gateway to Texas DPS and back to **History** in the LETS Query UI. Public steps: [Direct LETS queries](../../customer/cad/direct-lets-queries.md).
+This page traces a **direct LETS** query from the signed-in user in Thin Line through the gateway to Texas DPS and back to **History** in the LETS Query UI. Public steps: [Direct LETS queries](../../customer/tlets/direct-lets-queries.md).
 
 ---
 

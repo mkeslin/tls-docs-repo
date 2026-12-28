@@ -40,7 +40,7 @@ Customer guides for Thin Line **CAD** — the live dispatch console — plus **s
 | [Self-dispatch](self-dispatch.md) | Dashboard officer path |
 | [Dispatcher notes](dispatcher-notes.md) | Agency-wide notes (not call notes) |
 | [Officer Command Center](officer-command-center.md) | Header **PATROL** for Thin Line full support |
-| [Direct LETS queries](direct-lets-queries.md) | Driver and registration inquiries |
+| [TLETS](../tlets/README.md) | Direct driver and vehicle queries, TAC administration, and manual LETS logging |
 | [CAD Records](records/README.md) | Historical search after the call is over |
 
 ## Journeys and agency context

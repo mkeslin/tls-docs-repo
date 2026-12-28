@@ -17,6 +17,7 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 | Product | What it covers |
 |---------|----------------|
 | [CAD](cad/README.md) | Live dispatch, self-dispatch, officer check-ups, impounds, and [CAD Records](cad/records/README.md) |
+| [TLETS](tlets/README.md) | Direct driver and vehicle queries, TAC device and operator administration, manual LETS logging, and agency onboarding |
 | [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, and Code Enforcement |
 | [Court](court/README.md) | Citations, dockets, pleas, payments, warrants, and statutory reporting |
 | [Jail](jail/README.md) | Jail Intake and Command Center |

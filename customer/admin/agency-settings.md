@@ -62,7 +62,7 @@ Turn it on only for a court that issues failure-to-appear and capias pro fine wa
 
 ### Direct LETS
 
-**Enable Direct LETS Queries** stays off unless Thin Line Support has configured a gateway and ORI for that agency. Agency admins see the switch as read-only. **Admin → TLETS** appears when that switch is on for the environment and for this agency. **Operators** is where each person gets the **DPS user id** this agency sends on a query. Steps for running a query and approving devices are in [Direct LETS queries](../cad/direct-lets-queries.md).
+**Enable Direct LETS Queries** stays off unless Thin Line Support has configured a gateway and ORI for that agency. Agency admins see the switch as read-only. **Admin → TLETS** appears when that switch is on for the environment and for this agency. **Operators** is where each person gets the **DPS user id** this agency sends on a query. Steps for running a query and approving devices are in [TLETS](../tlets/README.md).
 
 ### Adjust notifications
 

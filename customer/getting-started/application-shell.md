@@ -89,7 +89,7 @@ Labels match the product UI. Abbreviations in parentheses are short codes used i
 | **Jail Intake** | JLI | [Jail](../jail/README.md) |
 | **Accounting** | ACC | [Accounting](../accounting/README.md) (court agencies) |
 | **Evidence** | EVI | [Evidence](../rms/evidence/README.md) |
-| **TLETS** | — | [Direct LETS queries](../cad/direct-lets-queries.md) (agencies configured for direct LETS) |
+| **TLETS** | — | [TLETS](../tlets/README.md) (agencies configured for direct TLETS queries) |
 | **Admin** (header) | — | [Admin](../admin/README.md) |
 
 ### CAD and JAIL vs CAD Records
