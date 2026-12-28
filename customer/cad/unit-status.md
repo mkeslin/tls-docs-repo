@@ -99,7 +99,26 @@ Check-up countdowns and the check-up, pause, and resume controls are for dispatc
 
 ### Check-up history
 
-Every check-up, reset, pause, and overdue event is recorded so it can be reviewed later in CAD Records.
+Every check-up, timer reset, pause, resume, and overdue event is recorded for a unit on a call, so dispatchers and records staff can review it later.
+
+Open the **Check-up history** dialog in either of these places:
+
+- **On a call sheet:** expand **Details** on the unit's card, then select the **Check-up history** icon. The same call sheet opens from **CAD Records → Call Sheets** with **Open Call in Dialog**, so you can review history for closed calls too.
+- **On live CAD:** open the unit's menu on the call row and select the **Check-up history** icon next to **Officer check-up**.
+
+The dialog shows the check-up interval, the last timer reset, the unit's current check-up status, and a **Check-up timeline**. Timeline entries include:
+
+- **MANUAL CHECK-UP RECORDED** when a dispatcher records a check-up
+- **TIMER RESET (UNIT-TAGGED NOTE)** when a note tagged to the unit restarts the countdown
+- **TIMER RESET (STATUS CHANGE)** when the unit's status on the call changes, including when the unit is cleared
+- **CHECK-UP TIMER PAUSED** and **CHECK-UP TIMER RESUMED**
+- **CHECK-UP OVERDUE** when the interval elapses without dispatcher interaction
+
+![Check-up history for MC-11 showing manual check-ups, pause, resume, and overdue events](../.gitbook/assets/cad-checkup-history-manual-pause-resume-overdue.png)
+
+The history stays available after a unit is cleared. For a cleared unit, the status reads **Unit cleared (check-up ended)**.
+
+![Check-up history for cleared MC-1 showing a unit-tagged note reset and the cleared status change](../.gitbook/assets/cad-checkup-history-unit-tagged-note-and-cleared.png)
 
 ## Related
 

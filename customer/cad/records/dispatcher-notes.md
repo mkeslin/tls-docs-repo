@@ -1,19 +1,22 @@
 # Search dispatcher notes
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+Use **CAD Records → Dispatcher Notes** to find past dispatcher notes for review or research.
 
-![Dispatcher notes search](images/cad-dispatcher-notes.png)
+1. Open **CAD Records** from the left rail.
+2. Select **Dispatcher Notes**.
+3. Expand the search panel and filter by:
+   - **Note**: text to find in the note
+   - **Include Unit Notes**: also show notes tagged to a unit
+   - **Created Date**: **ALL**, **TODAY**, **WEEK**, **MONTH**, **YEAR**, or a **From** and **To** date range
+4. Review **Created On**, **Created By**, **Unit #**, and **Note**.
 
-1. Open **CAD Records** → **Dispatcher Notes**.
-2. Search by date, call, or text criteria shown.
-3. Open a note to review context.
+![CAD Records, Dispatcher Notes search](images/cad-dispatcher-notes.png)
 
-Use for QA and historical research. Live **agency-wide** note entry is [Dispatcher notes](../dispatcher-notes.md) on the console; **call** notes are on the call sheet ([Handle a call](../handle-a-call.md)).
+Notes entered on a call stay with that call, so you can also review them on the call sheet in [Search and print call sheets](call-sheets.md). To add notes on live CAD, see [Dispatcher notes](../dispatcher-notes.md).
 
 ## Related
 
-- [Call sheets](call-sheets.md)
+- [CAD Records](README.md)
 - [Dispatcher notes (live)](../dispatcher-notes.md)
+- [Search and print call sheets](call-sheets.md)
 - [Live CAD overview](../live-cad-overview.md)
