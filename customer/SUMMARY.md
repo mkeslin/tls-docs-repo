@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Customer documentation](README.md)
+* [Welcome](README.md)
 
 ## Start here
 

@@ -37,7 +37,3 @@ After you know the shell, walk a [journey](journeys/README.md) or open a module 
 - [Implementation](../implementation/README.md) — kickoff and workbooks
 - [Support](../support/README.md) — how to get help
 - [Training](../training/README.md) — curricula and workshops
-
-## Existing in-app Help
-
-The product also loads older User Guide topics from `/guide/` (including Getting Started and Navigating the Application). Prefer this **customer/** set for new training; do not reorganize `/guide/` without a product release.
