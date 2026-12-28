@@ -6,39 +6,38 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Admin offenses](images/admin-offenses.png)
 
-Maintain the offense / ordinance catalog used on citations, incidents, warrants, and court cases.
+Maintain the offense and ordinance catalog used on citations, incidents, warrants, and court cases.
 
 ## Open Offenses
 
 1. Open **Admin**.
 2. Choose **Offenses**.
 
-Requires the offenses-administration claim.
+You need the offenses-administration claim.
 
-## Tabs (typical)
+## Tabs
 
 | Tab | Contents |
 |-----|----------|
-| **All** | Combined offense view |
-| **DPS Violations** | State / DPS-style catalog entries your tenant uses |
+| **All Offenses** | Combined list of offenses, including class, subclass, description, statute, citation, level, and active and inactive dates |
+| **DPS Violations** | State DPS violation catalog; search by **DPS Code** or use **3XXX Only** to narrow the list |
 | **City Ordinances** | Local ordinance offenses your agency maintains |
 
-Exact tab labels follow your build. City ordinances are usually where agencies add local-only charges.
+## Add or edit a city ordinance
 
-## Typical workflow
+1. Search **All Offenses** and **City Ordinances** to make sure the offense does not already exist.
+2. On **City Ordinances**, choose **Add City Ordinance**, or choose **Edit** on an existing ordinance.
+3. Enter or update the **Description**, **Citation**, **Active Date**, and other fields shown. Add or change local charges only after your agency's legal process has approved the text.
+4. Choose **Save**, then check the offense picker on a citation or incident.
 
-1. Search for an existing offense before adding a duplicate.
-2. Open an offense to review statute / ordinance identifiers and descriptions.
-3. Add or edit city ordinances when your agency’s legal process has approved the text.
-4. Save, then test from a citation or incident offense picker.
+To retire an unused city ordinance, set its **Inactive Date** rather than deleting it, so past citations and court cases keep their references.
 
 ## Tips
 
-- Coordinate offense text with your prosecutor / municipal attorney before go-live.
-- Prefer one offense row per real charge; duplicates confuse officers and court import.
-- Retire an unused offense by setting an **inactive date** rather than deleting it, so past citations and court cases keep their references.
+- Coordinate offense text with your prosecutor or municipal attorney before go-live.
+- Keep one offense per charge; duplicates confuse officers and court imports.
 - Statute abbreviations distinguish **EDC** (Education Code) from **EC** (Election Code).
-- Offense Search in the header (when available) is a quick lookup — it does not replace Admin maintenance.
+- Offense Search in the header, when available, is a quick lookup. Maintain offenses here in Admin.
 
 ## Related
 

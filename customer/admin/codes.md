@@ -6,38 +6,45 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Codes](images/admin-codes.png)
 
-Maintain agency **code lists** (dropdown values) used across Thin Line.
+Maintain the **code lists** used in dropdowns across Thin Line.
 
 ## Open Codes
 
 1. Open **Admin**.
 2. Choose **Codes**.
 
-Requires the codes-administration claim.
+You need the codes-administration claim.
 
-## How Codes works
+## Code groups
 
-1. Search or expand the **code type** tree (for example status lists, payment methods, or other agency types your tenant uses).
-2. Select a type to see its codes.
-3. **Add Code** when the type allows it, or open an existing code to edit.
-4. Set the **description** and whether the code is **active**.
-5. Save.
+Code types are organized into three groups. Use **Search Code Types** to find a type, or **Expand All** and **Collapse All** to browse the tree.
 
-Inactive codes typically stop appearing for new work while historical records keep their stored values.
+| Group | Contents |
+|-------|----------|
+| **NIBRS** | National Incident-Based Reporting System code lists |
+| **NCIC** | National Crime Information Center code lists |
+| **Thin Line** | Thin Line code lists, such as statuses and payment methods |
 
-## Descriptions
+## Add or edit a code
 
-Code descriptions shown in dropdowns should be **ALL UPPERCASE** (for example `NOT COMPLETED`, `SERVED`). Match your agency’s existing wording when migrating from a legacy system, but keep the uppercase convention for new values.
+1. Select a code type to see its codes.
+2. Search the existing values before adding a new one. Reactivate or edit an existing code rather than creating a near-duplicate.
+3. To add a code, choose **Add Code**. Enter a **Description** and set **Is Active**. Thin Line assigns the **Code** automatically.
+4. To edit a code, choose **Edit** on its row and change the description or active status.
+5. Choose **Save**.
+
+Use **ALL UPPERCASE** for descriptions, for example `NOT COMPLETED` or `SERVED`. Match your agency's existing wording when migrating from a legacy system, and keep new values uppercase.
+
+Inactive codes typically stop appearing for new work, while historical records keep their stored values.
 
 ## Locked types and codes
 
-Some lists are **system-locked** (often tied to state or federal reporting). You cannot add or edit those rows. If a required value is missing from a locked list, contact Thin Line Support — do not invent a parallel local code for the same meaning.
+Some code types and individual codes are locked, often because they are used for state or federal reporting. **Add Code** does not appear for a locked type, and a locked code shows a lock icon instead of **Edit**. If a required value is missing, contact Thin Line Support. Do not create a parallel local code with the same meaning.
 
 ## Tips
 
-- Prefer activating or editing an existing code over creating near-duplicates.
-- After adding a code, open a module screen that uses that list and confirm the new option appears.
-- Document who may approve new codes for Court, Jail, and RMS so lists stay consistent.
+- After adding a code, open a screen that uses the list and confirm the new option appears.
+- Decide who approves new codes for Court, Jail, and RMS so lists stay consistent.
 
 ## Related
 

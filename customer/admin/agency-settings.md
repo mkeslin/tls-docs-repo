@@ -1,4 +1,4 @@
-# Agency settings
+# Agency & Module Settings
 
 {% hint style="info" %}
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
@@ -6,81 +6,63 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Agency settings](images/admin-agency.png)
 
-Configure agency identity, notifications, and print headers under **Agency & Module Settings**.
+Configure your agency's identity, notifications, and printed headers.
 
-## Open Agency settings
+## Open Agency & Module Settings
 
 1. Open **Admin**.
 2. Choose **Agency & Module Settings**.
 
-Requires the agency-administration claim.
+You need the agency-administration claim. To change settings, choose **Edit** on the tab, make your changes, and save.
 
-## Tabs
+## General
 
-| Tab | What agencies typically change |
-|-----|--------------------------------|
-| **General** | Agency display name and related identity; court / import options your claim allows, including **Document Court Hours** (required for court agencies), **virtual appearance** join details, **continuance notice hours**, **Show Cause Hearing Text**, and **Pretrial Hearing Text** for court setting notices |
-| **Modules** | View which modules are enabled and numbering patterns — **usually view-only**; contact Thin Line Support to change enablement |
-| **Notifications & Workflow** | Dashboard / task-board notification preferences |
-| **Reports** | Names and addresses that appear on report output |
-| **Documents** | Header information for printed documents |
+The **General** tab contains your agency's identity and other agency-wide settings. The settings shown depend on your agency type.
 
-Some fields on **General** are maintained by Thin Line Support only. If a control is disabled, request the change through Support rather than inventing a workaround.
+| Setting | What you can change |
+|---------|---------------------|
+| **Agency Details** | **Name**, **Abbreviation**, **Latitude**, **Longitude**, and **County Name**. **Type** and **State** are set by Thin Line Software support. |
+| **Agency images** | Upload or clear the **Agency Image**, **Code Enforcement Letter Head Image**, **Agency Seal**, and **Agency Signature** |
+| **Agency Theme** | Choose a color palette or set custom primary and accent colors. Color changes apply to all users in the agency. |
+| **Fiscal Year** (court agencies) | Set **Fiscal Year Start Month** from 1 through 12. October (10) is the default. Comptroller form 40-138 uses this year; see [Child Safety Seat and Seat Belt Fines](../import-export/seat-belt-fine-report.md). |
 
-## Typical workflows
+### Settings configured by Thin Line Software support
 
-### Update report / document headers
+Thin Line Software support configures specialized court, payment, and state-interface settings. These include default courts, court notices and virtual appearances, court workflow, payments, and state reporting. To request a change, open a [support request](../support/support-request.md).
 
-1. Open **Reports** or **Documents**.
-2. Edit agency name, address, or other header fields shown.
-3. Save.
-4. Run a sample report or print from a training record to verify layout.
+For how court notice settings appear on printed notices, see [Documents and forms](../court/documents.md). For warrant settings, see [FTA, warrants, and bonds](../court/fta-warrants-bonds.md).
 
-### Default court (code enforcement)
+### Product-specific settings
 
-Code enforcement agencies show **Default Court** on **General**. Thin Line full support sets it. New citations from that agency copy that court. Law enforcement agencies still set Default Court on the law enforcement card.
+- **Officer check-up reminders:** See [CAD](../cad/README.md) for CAD and officer check-ups.
+- **Direct LETS:** See [TAC administration](../tlets/tac-admin.md) for managing TLETS operators and devices.
 
-### Fiscal year (court agencies)
+## Modules
 
-On **General**, a court agency sets **Fiscal Year Start Month** (1 through 12). October (10) is the default. Comptroller form 40-138 uses that year. See [Child Safety Seat and Seat Belt Fines](../import-export/seat-belt-fine-report.md).
+The **Modules** tab is view-only for agency administrators. It shows which modules are enabled for your agency and their numbering patterns. If a module is missing or numbering is wrong, open a [support request](../support/support-request.md).
 
-### Court virtual appearance (court agencies)
+## Notifications & Workflow
 
-On **General**, court agencies can enable standing virtual-appearance details for setting notices (provider label such as ZOOM, join URL, meeting ID, dial-in) and set **continuance notice hours** (default 48). Leave the join URL as entered — it is case-sensitive. Print a setting notice or **Order Setting Pretrial Hearing** from a training case to confirm the block appears only when enabled.
+1. Open **Notifications & Workflow** and choose **Edit**.
+2. Under **Dashboard Notifications**, turn notifications on or off to match your agency's workflow.
+3. Under **Workflow Validation**, set **Validate on Submit** and **Validate on Approve** as needed.
+4. Save, and confirm with a user who should receive the notifications.
 
-### Document court hours (court agencies)
+See [Dashboard](../getting-started/dashboard.md) for how notifications appear to users.
 
-On **General**, **Document Court Hours** is required for a court agency. Any court notice that prints court hours will not print until this field is set.
+## Reports
 
-### Court issues warrants (court agencies)
+1. Open **Reports** and choose **Edit**.
+2. Under **Report Header Info**, update the agency name, address, and contact information that appear on reports.
+3. Save, then run a sample report from a training record to check the layout.
 
-On **General**, under **Court Settings**, **Court issues warrants** starts off. Version 6.7.0 turns it off for every court.
+## Documents
 
-Turn it on only for a court that issues failure-to-appear and capias pro fine warrants. While it is on, a citation filed in that court needs the officer's complaint certification and a probable cause statement. While it is off, the officer certifies the citation without a probable cause statement, and the court does not offer new warrants. Warrants already issued can still be recalled, served, cleared, and resolved. The missed show-cause queues stay either way.
+1. Open **Documents** and choose **Edit**.
+2. Under **Document Information**, update the agency name, physical and mailing addresses, and contact information printed on documents.
+3. Save, then print a document from a training record to check the layout.
 
-**Show Cause Hearing Text** replaces the citation business-hours line on show-cause letters when it is filled in. Clear it to fall back to the citation hours. **Pretrial Hearing Text** is used on a pretrial order when the case has no time; a time on the case prints instead.
-
-### Direct LETS
-
-**Enable Direct LETS Queries** stays off unless Thin Line Support has configured a gateway and ORI for that agency. Agency admins see the switch as read-only. **Admin → TLETS** appears when that switch is on for the environment and for this agency. **Operators** is where each person gets the **DPS user id** this agency sends on a query. Steps for running a query and approving devices are in [TLETS](../tlets/README.md).
-
-### Adjust notifications
-
-1. Open **Notifications & Workflow**.
-2. Enable or disable dashboard / task notifications that match your staffing.
-3. Save and confirm with a user who should receive those notices.
-
-### Review modules
-
-1. Open **Modules**.
-2. Confirm purchased products appear as expected.
-3. If a module is missing or numbering is wrong, open a [support request](../support/support-request.md) — do not expect self-service toggles for every setting.
-
-## Tips
-
-- Keep printed headers aligned with letterhead and court stationery.
-- After changing General court/import options, validate with a citation → court path in a training tenant first.
-- Multi-agency or record-sharing options, when present, are Thin Line Support territory for most customers.
+Keep printed headers aligned with your agency's letterhead and court stationery.
 
 ## Related
 

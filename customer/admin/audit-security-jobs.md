@@ -6,38 +6,28 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Audit history](images/admin-audit-history.png)
 
-Optional Admin screens for compliance review and operations. Most agencies use these less often than Users, Codes, or Agency settings.
+These Admin screens are for compliance review and operations. Most agencies use them less often than Users, Codes, or Agency & Module Settings.
 
 ## Audit History
 
-**Admin → Audit History** (requires audit access).
+Open **Admin → Audit History** (requires audit access).
 
-Search the RMS audit trail for who changed what and when. Use for investigations, QA, or answering “who updated this record?”
+Search the RMS audit trail to see who changed what and when, for example when investigating a change or answering who updated a record.
 
 ## Security Log
 
-**Admin → Security Log** (same audit-access claim family).
+Open **Admin → Security Log** (requires audit access).
 
-Search security-related events (sign-in / access patterns your build records). Use with your agency’s CJIS and internal security procedures.
+Search security-related events, such as sign-in and access activity. Use this log with your agency's CJIS and security procedures.
 
 ## Scheduler & Jobs
 
-**Admin → Scheduler & Jobs** (requires scheduler admin).
+Open **Admin → Scheduler & Jobs** (requires scheduler administration access).
 
-View or administer background jobs and history. Typical day-to-day clerks do not need this screen. Escalate recurring job failures to Thin Line Support with the job name and time.
-
-## CAD Admin (when enabled)
-
-**Admin → CAD** appears when CAD is enabled for your agency and you hold CAD admin rights.
-
-Use it for CAD agency / unit administration your deployment expects. Full CAD operator training lives under [CAD](../cad/README.md) (guide expanding).
-
-## Evidence Admin
-
-An Evidence Admin route may exist as a **placeholder** (“utilities coming soon”). Property-room work uses the [Evidence](../rms/evidence/README.md) module and incident property flows — not this Admin screen.
+View background jobs and their history. Report recurring job failures to Thin Line Support with the job name and time.
 
 ## Related
 
 - [Admin](README.md)
+- [CAD](../cad/README.md) — for CAD setup and unit administration
 - [Support](../support/README.md)
-- [Evidence — Permissions](../rms/evidence/permissions.md)
