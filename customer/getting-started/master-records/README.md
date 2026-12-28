@@ -6,7 +6,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Module shell (masters on right rail)](images/getting-started-modules-rail.png)
 
-Shared **Persons**, **Organizations**, **Vehicles**, **Property**, and **Locations** used across Thin Line modules.
+Shared **Persons**, **Organizations**, **Vehicles**, **Property**, and **Locations** used across Thin Line modules, and how to search for them and add new ones without creating duplicates.
 
 ## What master records are
 
@@ -14,11 +14,11 @@ Master records are the agency’s shared indexes. Modules (incidents, citations,
 
 | Master type | Typical use |
 |-------------|-------------|
-| **Persons** | People on incidents, citations, court cases, bookings, warrants |
-| **Organizations** | Businesses and other organizations |
-| **Vehicles** | Vehicles on stops, incidents, and related records |
-| **Property** | Property items (distinct from day-to-day Evidence room custody — see [Evidence](../../rms/evidence/README.md)) |
-| **Locations** | Addresses and places on calls and reports |
+| [**Persons**](record-types.md#persons) | People on incidents, citations, court cases, bookings, warrants |
+| [**Organizations**](record-types.md#organizations) | Businesses and other organizations |
+| [**Vehicles**](record-types.md#vehicles) | Vehicles on stops, incidents, and related records |
+| [**Property**](record-types.md#property) | Property items (distinct from day-to-day Evidence room custody — see [Evidence](../../rms/evidence/README.md)) |
+| [**Locations**](record-types.md#locations) | Addresses and places on calls and reports |
 
 ## Where to find them
 
@@ -26,21 +26,55 @@ Icons on the **far-right rail** in the RMS shell open a slide-out for that maste
 
 The lower right rail also includes **Feedback** (product comments) — see [Support — Feedback](../../support/feedback.md).
 
+## Search for a master record
+
+1. Click a master type on the right rail (for example **Persons**).
+2. A slide-out opens titled for that type.
+3. Enter search criteria (basic and advanced fields as shown).
+4. Choose **Search** to refresh results.
+
+Results appear as cards (or the current list UI). Open a result to view or edit the live master (when you have rights).
+
+## Search before you add
+
+When you choose **Add**:
+
+1. The system typically **re-searches** with your criteria.
+2. If a likely match exists, you are prompted to **Use Existing** / **View Existing** instead of creating a duplicate.
+3. If many matches appear, pick the correct existing record (or refine criteria).
+4. Only choose **Add Record** / **Add as New** when you are sure no suitable master exists.
+
+This habit is the single best way to keep people, vehicles, and property clean across Incidents, Citations, Warrants, Jail, and Court.
+
+## Print results
+
+**Print Results** (when available) prints the current search result set for offline review.
+
+## Permissions
+
+| Action | Needs |
+|--------|--------|
+| See the rail icon / search | Search rights for that master type |
+| Add | Modify rights for that master type |
+| Merge | Merge rights (separate from ordinary modify) |
+
+If an icon is missing, ask your administrator — see [Support — FAQ](../../support/faq.md).
+
+## Tips
+
+- Enter enough identifying fields (name + DOB, plate + state, serial #) before Add.
+- Do not create a new person because the first search was too vague — refine and search again.
+- When linking from a module field (lookup mode), the same search-before-add rules apply.
+
 ## Topics in this guide
 
 | Topic | When to use it |
 |-------|----------------|
-| [Search and add](search-and-add.md) | Search-before-add; Use Existing vs Add Record |
-| [Persons](persons.md) | People, SMTs, associations, attachments |
-| [Organizations](organizations.md) | Businesses and groups |
-| [Vehicles](vehicles.md) | Plate, VIN, make/model |
-| [Property](property.md) | Property masters and Evidence tab |
-| [Locations](locations.md) | Addresses; Quick Locations |
-| [Linking and snapshots](linking-and-snapshots.md) | Module links vs live master |
-| [Duplicates and merge](duplicates-and-merge.md) | Merge from search; Admin Master Merge |
+| [Record types](record-types.md) | Tabs and tips for Persons, Organizations, Vehicles, Property, and Locations |
+| [Linking records and saved copies](linking-and-snapshots.md) | Module links vs the live master |
+| [Duplicates and merge](duplicates-and-merge.md) | Merge duplicate masters from search |
 
 ## Related
 
-- [Application shell](../application-shell.md)
-- [Modules and navigation](../modules-and-navigation.md)
+- [Navigating Thin Line](../application-shell.md)
 - [Evidence — Master property](../../rms/evidence/master-property-and-evidence.md)

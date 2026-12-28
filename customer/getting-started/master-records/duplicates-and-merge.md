@@ -10,7 +10,7 @@ Cleaning up duplicate master records.
 
 ## Prevent first
 
-Use [Search and add](search-and-add.md) — **Use Existing** whenever the person, plate, or serial already exists. Prevention is cheaper than merge.
+Search before you add — **Use Existing** whenever the person, plate, or serial already exists (see [Master records](README.md)). Prevention is cheaper than merge.
 
 ## Merge from master search (day-to-day)
 
@@ -32,24 +32,18 @@ You generally **cannot merge** two property masters that are tied to the **same 
 
 ## Who can merge
 
-| Path | Who |
-|------|-----|
-| Merge from right-rail Masters search | Users with the appropriate **Master … Merge** claims |
-| Bulk / scored duplicate tools inside Thin Line Admin | Thin Line Support only — not an agency Admin menu item |
+Users with the appropriate **Master … Merge** claims can merge duplicates from the right-rail master search. If you lack merge rights, report duplicates to your administrator — do not keep using both files.
 
-Agency administrators do **not** rely on **Admin → Master Merge** for day-to-day cleanup. That bulk tool is for Thin Line staff (including **Exact Duplicates** merge and exclusions). On the scored list, a collapsed row shows a name, address, or other label for that cluster, and **Merge** is on the row. **Safe to merge** shows clusters that only fill blank fields, so support does not have to choose between two values. Your path is Masters search → select duplicates → **Merge**.
+For large duplicate cleanups, such as after a data conversion, contact Thin Line Software support.
 
 ## Tips
 
 - Agree which record is primary before merging (best identifiers, most attachments, correct DOB).
 - The merge dialog shows a location category by its name. When a code has no description, it shows the stored code. A difference that is only spaces or letter case is not a conflict.
-- After merge, spot-check a few [Records](persons.md) links and open a recent incident/citation.
-- If you lack merge rights, report duplicates to your administrator — do not keep using both files.
-- Large conversion cleanup may be coordinated with Thin Line Support during implementation.
+- After merge, spot-check a few [Records](record-types.md#persons) links and open a recent incident/citation.
 
 ## Related
 
-- [Search and add](search-and-add.md)
-- [Property](property.md)
-- [Admin](../../admin/README.md)
+- [Master records](README.md)
+- [Record types — Property](record-types.md#property)
 - [Support](../../support/README.md)
