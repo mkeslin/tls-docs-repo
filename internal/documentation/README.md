@@ -32,6 +32,14 @@ Before the release is packaged, bring the [product decisions summary](../product
 2. Fold any new or changed big-picture product decisions into the matching page under `internal/product/decisions/`. Skip pure engineering setup and security internals.
 3. Update the last-synced branch, commit, and date on [Product decisions overview](../product/decisions/README.md), then commit and push `tls-docs-repo` `main`.
 
+### Pull in new screen walks
+
+Before packaging a release, check `C:\TLS2\_ScreenWalks\INDEX.md` for any new or updated **Current** walks (and their matching checklists in the product repo under `Docs/qa/screen-walks/`):
+
+1. Update the matching `customer/` pages so step-by-step instructions and labels match the verified walk.
+2. Copy curated screenshots from the active `screenshots\` folder into the matching `customer/.../images/` directory (keep internal-only details out; blur only real people/place names if any appear).
+3. Commit and push `tls-docs-repo` `main`.
+
 ## Document types
 
 | Type | Meaning |

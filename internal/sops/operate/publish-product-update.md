@@ -149,7 +149,7 @@ User-visible change shipped?
 
 1. **Prioritize** — Keslin: balance fire vs module theme; write the outcome in the work item.  
 2. **Build & verify** — Engineering; smoke check affected modules.  
-3. **Product decisions** — Before packaging the release, sync the internal [product decisions summary](../../product/decisions/README.md) with the release branch: diff the `DECISIONS.md` files since the last-synced commit recorded there, fold in new or changed big-picture product decisions (skip pure engineering setup and security internals), update the last-synced branch and commit, and push `tls-docs-repo` `main`. See [Finalize a release](../../documentation/README.md#finalize-a-release).  
+3. **Product decisions & screen walks** — Before packaging the release, sync the internal [product decisions summary](../../product/decisions/README.md) with the release branch (diff `DECISIONS.md` since the last-synced commit, fold in big-picture product decisions, update the stamp) and check `C:\TLS2\_ScreenWalks\INDEX.md` for new **Current** walks to pull verified steps and screenshots into `customer/`, then push `tls-docs-repo` `main`. See [Finalize a release](../../documentation/README.md#finalize-a-release).  
 4. **Deploy** — Production per current pipeline practice.  
 5. **In-app New features** — Replace ticket-speak with short benefit bullets (what / why it matters).  
 6. **Email decision** — Use [Customer release email](../../templates/customer-release-email.md) checklist; send only if warranted.  
@@ -163,6 +163,7 @@ User-visible change shipped?
 - [ ] Email sent **or** explicit “in-app only / silent” decision  
 - [ ] Support aware  
 - [ ] Product decisions summary synced with the release branch, and its last-synced stamp updated  
+- [ ] New **Current** screen walks from `C:\TLS2\_ScreenWalks\INDEX.md` reflected in `customer/` docs and images  
 
 ## 18. Failure and escalation
 
