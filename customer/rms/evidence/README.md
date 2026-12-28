@@ -1,5 +1,9 @@
 # Evidence
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Evidence detail](images/rms-evidence-detail.png)
 
 Customer guides for the **Evidence (EVI)** module and incident-based evidence custody in Thin Line RMS.

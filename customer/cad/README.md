@@ -1,5 +1,9 @@
 # CAD
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Customer guides for Thin Line **CAD** — the live dispatch console — plus **self-dispatch** and **CAD Records** for historical search.
 
 ![Live CAD console — Units, Calls, Call Sheet](images/cad-live-console.png)

@@ -1,5 +1,9 @@
 # Add a citation
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Create a new citation from the desktop Citations module.
 
 ![Add Citation — create form](images/citation-add.png)

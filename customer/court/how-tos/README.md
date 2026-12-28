@@ -1,5 +1,9 @@
 # Court how-tos
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Court dashboard](../images/court-dashboard.png)
 
 Step-by-step clerk tasks for day-one Court Violations work. Use these during onboarding and the [Court clerk workshop](../../training/court-clerk-workshop.md). For concepts and state rules, use the [Court topic guides](../README.md).

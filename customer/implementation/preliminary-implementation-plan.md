@@ -1,5 +1,9 @@
 # Preliminary implementation plan
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Your agency’s project team · Thin Line implementation team  
 **Purpose:** Share a working plan **after discovery** and **before** all technical assessments are complete  
 **Reusable template:** Replace header fields and section values for each engagement. Do not invent firm dates or commitments where assessment is still required.

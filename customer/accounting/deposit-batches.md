@@ -1,5 +1,9 @@
 # Deposit batches
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Deposit batches](images/accounting-deposit-batches.png)
 
 Group accepted payment transaction sets for bank deposit and post them.

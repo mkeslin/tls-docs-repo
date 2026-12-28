@@ -1,5 +1,9 @@
 # Citations
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Customer guides for the **Citations (CIT)** module — issuing and managing law-enforcement citations in Thin Line RMS, including mobile sync and handoff to Court.
 
 ![Citations search — find and open tickets](images/citation-search.png)

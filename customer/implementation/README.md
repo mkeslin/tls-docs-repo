@@ -1,5 +1,9 @@
 # Implementation
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Working materials Thin Line and your agency use together while moving onto the Thin Line Platform.
 
 These pages are **customer-safe**. They do not include Thin Line internal engineering procedures. Fill templates with agreed facts only — prefer “TBD” or “Pending assessment” over invented dates.

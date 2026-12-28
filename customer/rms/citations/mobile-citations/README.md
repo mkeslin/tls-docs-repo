@@ -1,5 +1,9 @@
 # Mobile citations
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Mobile Citations** is Thin Line’s officer-facing ticket product: write and **Issue** a citation from Dashboard or patrol, sync it to RMS, then (when needed) finish **Mobile Citation Import** so masters and court handoff are clean.
 
 This is a different path from desktop [Add a citation](../add.md). Mobile drafts live on the device/browser until Issue succeeds; RMS then receives a **SYNCED** (or fully issued) citation for records follow-up.

@@ -1,5 +1,9 @@
 # Data quality checklist
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Import/Export](images/import-export-ibrs.png)
 
 Fix source records **before** Create / Rebuild / Download. Exports do not invent missing facts.

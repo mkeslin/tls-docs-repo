@@ -1,5 +1,9 @@
 # Admin workshop
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Agency administrators, IT liaisons, and supervisors who will maintain users and codes  
 **Goal:** Open Admin safely, manage a user, maintain a code, and know what to escalate to Thin Line  
 **Typical length:** ~2 hours  

@@ -1,5 +1,9 @@
 # Journey: CAD call to incident
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Live CAD](images/cad-live-console.png)
 
 From a live call for service through unit response and into an RMS incident report.

@@ -1,5 +1,9 @@
 # Search and add
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Application shell — open masters from the right rail](images/getting-started-modules-rail.png)
 
 Finding an existing master record before creating a new one.

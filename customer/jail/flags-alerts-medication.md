@@ -1,5 +1,9 @@
 # Flags, alerts, and medication
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Jail Command Center](images/jail-command-center.png)
 
 Critical attention flags, operational alerts, and medication administration.

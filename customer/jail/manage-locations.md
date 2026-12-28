@@ -1,5 +1,9 @@
 # Manage locations
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Jail locations](images/jail-locations.png)
 
 Configure housing and movement locations for the Jail Command Center.

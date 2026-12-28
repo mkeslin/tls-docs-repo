@@ -1,5 +1,9 @@
 # Court documents and forms
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Court Violations generates Texas municipal-court PDFs from the case, following the recodified **Chapter 45A** articles and TMCEC 2026 Forms Book models. Templates can vary by agency letterhead, seal, and judge signature images. **Document Court Hours** is required for a court agency in [Agency settings](../admin/agency-settings.md); any notice that prints court hours will not print until it is set.
 
 State filings (OCA, DPS conviction, State Quarterly) are separate — see [Reports](reports.md).

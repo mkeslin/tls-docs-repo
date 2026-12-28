@@ -1,5 +1,9 @@
 # Configuration discovery workbook
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Customer project team · Thin Line implementation  
 **Purpose:** Collect and approve the customer-specific decisions needed to configure Thin Line products.  
 

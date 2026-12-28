@@ -1,5 +1,9 @@
 # Child Safety Seat and Seat Belt Fines
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Comptroller form **40-138**. Half of the base fines collected on child safety seat and child seat belt cases is due to the state.
 
 ## What the report includes

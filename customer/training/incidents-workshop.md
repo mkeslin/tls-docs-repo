@@ -1,5 +1,9 @@
 # Incidents workshop
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Officers, records staff, and supervisors who write or approve incident reports  
 **Goal:** Create or open an incident, complete core tabs, understand workflow/supplements, and validate for IBRS  
 **Typical length:** ~3 hours  

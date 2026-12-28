@@ -1,5 +1,9 @@
 # Users, roles, and claims
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Users roles claims](images/admin-users.png)
 
 Create and maintain Thin Line accounts and permissions.

@@ -1,5 +1,9 @@
 # From Court payments
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Accounting transactions](images/accounting-transactions.png)
 
 How money on a court case becomes work in Accounting.

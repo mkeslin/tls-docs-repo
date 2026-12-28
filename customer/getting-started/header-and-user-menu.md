@@ -1,5 +1,9 @@
 # Header and user menu
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Agency context, Help, Admin, and account actions in the top header bar.
 
 ![User menu — agency, theme, Profile & Settings, and Log Out](images/header-user-menu.png)

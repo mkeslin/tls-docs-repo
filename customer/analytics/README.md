@@ -1,5 +1,9 @@
 # Analytics
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Analytics reports](images/analytics-reports.png)
 
 Customer guides for **Analytics** — charts and analytics reports across CAD, RMS, code enforcement, and court (when licensed and permitted).

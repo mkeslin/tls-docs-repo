@@ -1,5 +1,9 @@
 # Go-live and hypercare brief
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Your agency’s project team, supervisors, and staff who will use Thin Line on day one  
 **Purpose:** Clear notice of what happens at go-live and during the short hypercare period afterward  
 **Reusable template:** Thin Line completes this with your project lead and shares it before cutover. Do not invent dates—fill only what is agreed.

@@ -1,5 +1,9 @@
 # Draft to Issued
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Citation workflow status and how a ticket becomes official.
 
 ![Citation Workflow menu (DRAFT)](images/citation-workflow-menu.png)

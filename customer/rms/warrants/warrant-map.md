@@ -1,5 +1,9 @@
 # Warrant Map
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Align court-owned and law-enforcement warrant records when ownership or linkage needs to be corrected.
 
 ## Open Warrant Map

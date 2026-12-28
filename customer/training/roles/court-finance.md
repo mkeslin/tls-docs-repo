@@ -1,5 +1,9 @@
 # Role plan: Court finance / collections
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Staff who post deposit/revenue batches, reconcile card payouts, and/or run collections remittance  
 **Typical length:** Court clerk basics (if new) + [Court finance workshop](../court-finance-workshop.md)
 

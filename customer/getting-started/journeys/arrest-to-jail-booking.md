@@ -1,5 +1,9 @@
 # Journey: Arrest to jail booking
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Jail intake](images/jail-intake-add.png)
 
 From an RMS arrest on an incident through jail intake and **Accept into Custody**.

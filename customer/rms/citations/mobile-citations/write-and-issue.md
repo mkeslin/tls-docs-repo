@@ -1,5 +1,9 @@
 # Write and issue (mobile)
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Create and issue a citation from **Dashboard → Mobile Citations** (same form is used from patrol **Citations** / Traffic Stop shortcuts when enabled).
 
 ![Mobile citation form — header and violator](../images/mobile-citation-header-violator.png)

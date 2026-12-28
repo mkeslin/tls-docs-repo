@@ -1,5 +1,9 @@
 # Master property and evidence
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Evidence](images/rms-evidence-detail.png)
 
 How evidence links to **master property** records.

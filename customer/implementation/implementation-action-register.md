@@ -1,5 +1,9 @@
 # Implementation action register
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Your agency’s project team · Thin Line implementation team  
 **Purpose:** Single shared list of actions, decisions, risks, and gaps during implementation  
 **Reusable template:** Copy this page (or its table) into the engagement workspace; keep one living register per customer.

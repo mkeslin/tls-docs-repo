@@ -1,5 +1,9 @@
 # Audit, security, and jobs
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Audit history](images/admin-audit-history.png)
 
 Optional Admin screens for compliance review and operations. Most agencies use these less often than Users, Codes, or Agency settings.

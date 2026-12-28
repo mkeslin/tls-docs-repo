@@ -1,5 +1,9 @@
 # List, sync, and offline
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 How Mobile Citations stores drafts on the device/browser, what the list shows, and how to recover when sync fails.
 
 ![Mobile Citations list](../images/mobile-citations-list.png)

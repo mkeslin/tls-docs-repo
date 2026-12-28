@@ -1,5 +1,9 @@
 # Criminal Trespass
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 > **Optional / pilot module:** Criminal Trespass is enabled per agency. If it does not appear in your RMS rail or Dashboard, contact Thin Line Support.
 
 Record, serve, print, and track criminal trespass notices (and, where enabled by the agency, school refusal-of-entry or ejection notices) from desktop RMS or Mobile Trespass.

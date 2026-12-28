@@ -1,5 +1,9 @@
 # FAQ
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Common questions. Answers often depend on local permissions, codes, and agency type — ask your administrator when unsure.
 
 ## Access and login

@@ -1,5 +1,9 @@
 # Journeys
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Modules](images/getting-started-modules-rail.png)
 
 Cross-module (and often cross-agency) paths that show how everyday work moves through Thin Line. Use these after [Dashboard](../dashboard.md), [Modules and navigation](../modules-and-navigation.md), and [Working across agencies](../working-across-agencies.md); open the linked module guides for screen-level detail.

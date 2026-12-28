@@ -1,5 +1,9 @@
 # Multi-agency CAD and related records
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Call sheet related records](images/cad-call-sheet.png)
 
 How live CAD behaves when more than one agency’s units share a board, and how Create / Link incident work stays agency-scoped.

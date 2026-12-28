@@ -1,5 +1,9 @@
 # Working across agencies
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Modules and agency context](images/getting-started-modules-rail.png)
 
 How **agency context** differs from **product mode** (RMS / CAD / JAIL), when to switch agencies, and how to recover when lists look empty or actions are missing.

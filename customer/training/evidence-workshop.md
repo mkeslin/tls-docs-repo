@@ -1,5 +1,9 @@
 # Evidence workshop
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Property room / evidence staff and officers who book evidence from incidents  
 **Goal:** Take property into custody from an incident, record IN/OUT/TR history, and use Search / Inventory / Audit  
 **Typical length:** ~2 hours  

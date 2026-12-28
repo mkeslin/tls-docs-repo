@@ -1,5 +1,9 @@
 # Add an incident
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Add incident](images/rms-incident-add.png)
 
 Create a new incident from RMS or from CAD.

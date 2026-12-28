@@ -1,5 +1,9 @@
 # Admin
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Admin agency](images/admin-agency.png)
 
 Agency administration for Thin Line: users and permissions, officers, codes, offenses, and agency settings.

@@ -1,5 +1,9 @@
 # Call sheet activity
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Notes, people, vehicles, and organizations on the live call sheet.
 
 ![Call sheet — header, quick entry, activity](images/cad-call-sheet.png)

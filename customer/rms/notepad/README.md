@@ -1,5 +1,9 @@
 # Notepad
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Notepad search](images/rms-notepad-search.png)
 
 Customer guides for the **Notepad (PAD)** module — field contacts / notepad records and **Lost & Found** search.

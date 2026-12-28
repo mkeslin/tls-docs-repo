@@ -1,5 +1,9 @@
 # Modules and navigation
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Module rail](images/getting-started-modules-rail.png)
 
 How to open modules from the left rail and use each module’s menu.

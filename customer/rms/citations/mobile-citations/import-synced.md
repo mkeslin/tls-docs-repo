@@ -1,5 +1,9 @@
 # Import SYNCED into RMS
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 After a mobile citation syncs to the server, records staff often must complete **Mobile Citation Import** so person, vehicle, and location masters are verified.
 
 ![Mobile Citation Import stepper](../images/citation-synced-import.png)

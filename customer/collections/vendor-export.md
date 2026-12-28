@@ -1,5 +1,9 @@
 # Vendor export
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Preview and download files sent to (or archived from) the collections vendor.
 
 ## When to use it

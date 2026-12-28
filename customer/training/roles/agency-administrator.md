@@ -1,5 +1,9 @@
 # Role plan: Agency administrator
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Agency admins / IT liaisons who maintain users, codes, and settings  
 **Typical length:** Orientation + Admin workshop (+ module overviews as needed)
 

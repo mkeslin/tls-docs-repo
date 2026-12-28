@@ -1,5 +1,9 @@
 # Working a close patrol
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Close Patrol](images/rms-close-patrol-search.png)
 
 Day-to-day work on an open close-patrol detail.

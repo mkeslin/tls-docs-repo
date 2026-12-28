@@ -1,5 +1,9 @@
 # Getting around
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Court violation search](images/court-violation-search.png)
 
 How to navigate Court Violations day to day.

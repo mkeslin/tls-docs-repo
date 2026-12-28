@@ -1,5 +1,9 @@
 # Create and update a call
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Create a call for service and keep the header fields accurate.
 
 ![Add Call — new call on the board](images/cad-add-call.png)

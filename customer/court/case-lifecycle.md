@@ -1,5 +1,9 @@
 # Case lifecycle
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Judgment / convicted case](images/court-judgment.png)
 
 How a court violation moves from intake through disposition and compliance.

@@ -1,5 +1,9 @@
 # Custody episode charges and property
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 After **Accept into Custody**, a **custody episode** ties together bookings, charges, property, and other intake work. This page covers episode-level **Charges** and property patterns that extend booking intake.
 
 ## Open a custody episode

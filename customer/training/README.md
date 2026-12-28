@@ -1,5 +1,9 @@
 # Training
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Structured curricula for go-live and ongoing adoption. Prefer **[Training by role](roles/README.md)** to pick a path; workshop outlines below are the detailed session scripts.
 
 ## Start with role

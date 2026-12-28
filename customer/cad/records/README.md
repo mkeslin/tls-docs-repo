@@ -1,5 +1,9 @@
 # CAD Records
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![CAD Records](images/cad-records-call-sheets.png)
 
 Historical CAD search inside the RMS shell (left-rail **CAD Records**).

@@ -1,5 +1,9 @@
 # Accept into Custody
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Booking / accept path](images/jail-intake-add.png)
 
 Move a completed booking from intake into live custody on the Command Center.

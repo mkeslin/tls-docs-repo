@@ -1,5 +1,9 @@
 # Organizations
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Masters — organizations](images/getting-started-modules-rail.png)
 
 The shared **Organizations** master for businesses and other organizations.

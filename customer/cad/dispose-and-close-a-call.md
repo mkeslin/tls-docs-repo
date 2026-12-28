@@ -1,5 +1,9 @@
 # Dispose and close a call
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Call sheet](images/cad-call-sheet.png)
 
 Finish the call when units are clear and a disposition is set.

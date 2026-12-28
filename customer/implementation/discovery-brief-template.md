@@ -1,5 +1,9 @@
 # Discovery brief template
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Customer project team · Thin Line implementation / sales handoff  
 **Purpose:** One- or two-page **agency-specific** pre-read sent before a discovery or kickoff working session  
 **Rule:** This template is blank on purpose. Copy it into the **engagement workspace**, rename it for the agency, and fill **only what you already know** from sales and research. Do not ship a generic empty form to the customer. Do not store filled agency briefs under `customer/` in GitBook.

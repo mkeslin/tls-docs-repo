@@ -1,5 +1,9 @@
 # Role plan: Jail floor / Command Center
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Floor officers and supervisors on the Jail Command Center  
 **Typical length:** Orientation + Jail workshop Session B (or combined half day)
 

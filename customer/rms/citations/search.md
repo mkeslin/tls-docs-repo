@@ -1,5 +1,9 @@
 # Search citations
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Find and open citation records from the Citations module.
 
 ![Citations Search — filters and results](images/citation-search.png)

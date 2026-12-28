@@ -1,5 +1,9 @@
 # Dispatcher notes
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Dispatcher notes](images/cad-dispatcher-notes.png)
 
 Agency-wide notes on the live CAD console — separate from notes on a single call sheet.

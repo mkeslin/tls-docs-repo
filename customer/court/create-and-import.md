@@ -1,5 +1,9 @@
 # Create and import cases
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 How court violations enter the system and become active court work.
 
 ![Court citation search](images/court-citation-search.png)

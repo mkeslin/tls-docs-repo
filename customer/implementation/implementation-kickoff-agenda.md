@@ -1,5 +1,9 @@
 # Implementation kickoff agenda
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 **Audience:** Your agency’s project team · Thin Line implementation team  
 **Purpose:** Shared agenda for the first formal implementation kickoff (60–90 minutes)  
 **Reusable template:** Replace the header fields below for each engagement.

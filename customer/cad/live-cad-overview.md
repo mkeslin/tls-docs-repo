@@ -1,5 +1,9 @@
 # Live CAD overview
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 Open the full dispatch console and understand the three panels.
 
 ![Live CAD console — Units, Calls, Call Sheet](images/cad-live-console.png)

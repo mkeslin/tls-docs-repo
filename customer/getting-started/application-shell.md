@@ -1,5 +1,9 @@
 # Application shell
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 How the Thin Line window is laid out, and what **RMS**, **CAD**, and **JAIL** mean in the header.
 
 ![Application shell — header, left rail, module menu, main content, and master records rail](images/application-shell.png)

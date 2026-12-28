@@ -1,5 +1,9 @@
 # Collections
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Collections referred portfolio](images/collections-portfolio.png)
 
 Customer guides for the **Collections (COL)** module — referring court cases, remitting vendor payments, and disbursing the vendor share.

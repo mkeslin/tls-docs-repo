@@ -1,5 +1,9 @@
 # Getting started
 
+{% hint style="info" %}
+We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
+{% endhint %}
+
 ![Thin Line modules](images/getting-started-modules-rail.png)
 
 Orientation for new Thin Line users: how the application shell works, where modules live, and how to move around day to day.
