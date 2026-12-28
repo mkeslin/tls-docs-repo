@@ -4,26 +4,29 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
-![Thin Line modules](images/getting-started-modules-rail.png)
+Orientation for new Thin Line users: how to sign in, find your way around the application, and get to the guides for your role.
 
-Orientation for new Thin Line users: how the application shell works, where modules live, and how to move around day to day.
+## Your first session
 
-## Start here
+1. [Sign in and sign out](logging-in.md) — first-time login, everyday sign-in, your profile and password, and signing out.
+2. [Navigating Thin Line](application-shell.md) — screen layout, product modes (RMS / CAD / JAIL), modules, and the header and user menu.
+3. [Dashboard](dashboard.md) — your tasks, What’s New, mobile shortcuts, and report history.
+4. [Working across agencies](working-across-agencies.md) — confirm the agency in the header, and switch agencies when your login can open more than one.
+5. [Master records](master-records/README.md) — shared Persons, Organizations, Vehicles, Property, and Locations.
+6. [Common workflows](journeys/README.md) — how everyday work moves across modules and agencies.
 
-| Topic | When to use it |
-|-------|----------------|
-| [Logging in](logging-in.md) | First login, everyday login, passwords, sign out |
-| [Application shell](application-shell.md) | Top bar, left nav, content area, product modes (RMS / CAD / JAIL) |
-| [Dashboard](dashboard.md) | Tasks, What’s New, self-dispatch, mobile citations, profile, report history |
-| [Modules and navigation](modules-and-navigation.md) | Left module rail, Search / Add menus, module abbreviations |
-| [Journeys](journeys/README.md) | Cross-module paths (stop→report, CAD→incident, arrest→jail, court warrant→LE, payment→accounting) |
-| [Working across agencies](working-across-agencies.md) | Agency vs product mode; LE / court / jail facility; wrong-agency symptoms |
-| [Master records](master-records/README.md) | Shared Persons, Organizations, Vehicles, Property, Locations — search, link, snapshots, merge |
-| [Header and user menu](header-and-user-menu.md) | Agency context, Help, Admin, notifications, profile, sign out |
+## Find your workflow
+
+| If you… | Start with |
+|---------|------------|
+| Patrol or work records | [Law enforcement: stop to report](journeys/law-enforcement-stop-to-report.md) · [RMS](../rms/README.md) |
+| Dispatch calls | [CAD call to incident](journeys/cad-call-to-incident.md) · [CAD](../cad/README.md) |
+| Work court cases or take payments | [Court payment to accounting](journeys/court-payment-to-accounting.md) · [Court](../court/README.md) |
+| Book or house inmates | [Arrest to jail booking](journeys/arrest-to-jail-booking.md) · [Jail](../jail/README.md) |
+| Serve court warrants | [Court warrant to LE service](journeys/court-warrant-to-le-service.md) · [Warrants](../rms/warrants/README.md) |
+| Administer users, codes, and agency settings | [Admin](../admin/README.md) |
 
 ## Product guides
-
-After you know the shell, walk a [journey](journeys/README.md) or open a module guide:
 
 - [RMS](../rms/README.md)
 - [CAD](../cad/README.md)

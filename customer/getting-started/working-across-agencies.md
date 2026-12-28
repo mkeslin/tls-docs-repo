@@ -6,42 +6,31 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Modules and agency context](images/getting-started-modules-rail.png)
 
-How **agency context** differs from **product mode** (RMS / CAD / JAIL), when to switch agencies, and how to recover when lists look empty or actions are missing.
+How **agency context** differs from **product mode** (RMS / CAD / JAIL), how to switch agencies, and how to recover when lists look empty or actions are missing.
 
-Use this page if your login can open more than one agency (PD + court, shared dispatch, jail facility, multi-city CAD, and similar). Single-agency users can skim the checklist and skip the rest.
+Use this page if your login can open more than one agency (for example a police department and its court, shared dispatch, or a jail facility). If you work in only one agency, the header always shows that agency and you can skip the rest.
 
 ## Agency vs product mode
 
 | Concept | Where it lives | What it controls |
 |---------|----------------|------------------|
-| **Agency** | Header name / logo; **Agency** in the [user menu](header-and-user-menu.md) | Which agency’s records, codes, and queues you create and search in |
+| **Agency** | Header name / logo; **Agency** in the user menu | Which agency’s records, codes, and queues you create and search in |
 | **Product mode** | Header **RMS** / **CAD** / **JAIL** | Which shell and tools you see (records vs live dispatch vs Command Center) |
 
 Switching to **CAD** does **not** change your agency. Switching agency does **not** open Jail for you if that agency is not a jail facility.
 
 Always confirm **both** the mode and the agency name before you create a record.
 
-## Agency types you will meet
+## Switch agency
 
-Exact labels vary by implementation. Conceptually:
-
-| Kind of agency | Typical work | Common gates |
-|----------------|--------------|--------------|
-| **Law enforcement (RMS)** | Incidents, citations, warrants, evidence, CAD Records | Module claims; LE numbering |
-| **Court** | Court Violations, payments, FTA/CPF warrants | Court module; [Accounting](../accounting/README.md) only on court agencies |
-| **Jail facility** | Command Center, intake, Accept into Custody | Must be on the **facility** agency — not only the arresting PD |
-| **Shared / multi-agency CAD** | Live board with units from more than one agency | Units and Create Incident are agency-scoped — see [Multi-agency CAD](../cad/multi-agency-and-related-records.md) |
-
-Your administrator and Thin Line implementation team decide which agencies your user can open. Multi-agency **record sharing** (seeing another agency’s masters or modules without switching) is Support-configured — see [Agency settings](../admin/agency-settings.md).
-
-## Before you create or search
-
-1. Read the **agency name** in the header.  
-2. Confirm **RMS / CAD / JAIL** mode matches the task.  
-3. Switch agency from the user menu if needed; wait for the header to update.  
+1. Open the **user menu** (your avatar, upper right).
+2. Use the **Agency** selector and choose the agency you need.
+3. Wait for the agency name in the header to update.
 4. Then open Search, Add, Accept, Accounting, or the live CAD board.
 
-### Quick checklist by task
+Your administrator and Thin Line implementation team decide which agencies your user can open. Seeing another agency’s records or master records without switching is set up by Thin Line Support — see [Agency settings](../admin/agency-settings.md).
+
+## Which agency for which task
 
 | Task | Agency you usually need |
 |------|-------------------------|
@@ -67,14 +56,14 @@ If you already **created** a record under the wrong agency, do **not** create a 
 
 ## Opening or linking another agency’s record
 
-- **CAD → Link Existing** — choose agency + incident/citation number ([Related incidents and citations](../cad/related-incidents-and-citations.md)).  
-- **Module Search** — only returns what your current agency context (and sharing rules) allow.  
-- **Deep links / Tasks** — opening a task may land you in the owning module; still confirm the header agency matches the record.  
+- **CAD → Link Existing** — choose agency + incident/citation number ([Related incidents and citations](../cad/related-incidents-and-citations.md)).
+- **Module Search** — only returns what your current agency context (and sharing rules) allow.
+- **Deep links / Tasks** — opening a task may land you in the owning module; still confirm the header agency matches the record.
 - **Masters** — treated as that agency’s indexes unless Support configured sharing ([Master records](master-records/README.md)). Prefer search-before-add in the agency you are working.
 
-## Journeys that cross agencies or modules
+## Workflows that cross agencies or modules
 
-| Journey | Why agency matters |
+| Workflow | Why agency matters |
 |---------|-------------------|
 | [CAD call to incident](journeys/cad-call-to-incident.md) | Units and Create Incident are per agency on the call |
 | [Arrest to jail booking](journeys/arrest-to-jail-booking.md) | PD incident vs jail **facility** agency for Accept |
@@ -86,17 +75,17 @@ If you already **created** a record under the wrong agency, do **not** create a 
 
 Ask Thin Line Support (via your admin) for:
 
-- Which agencies a user may access  
-- Shared masters or cross-agency record visibility  
-- Multi-agency CAD board design  
-- Moving or correcting a record created under the wrong agency  
+- Which agencies a user may access
+- Shared masters or cross-agency record visibility
+- Multi-agency CAD board design
+- Moving or correcting a record created under the wrong agency
 
 Day-to-day users should **switch agency and re-search** before assuming the system is broken.
 
 ## Related
 
-- [Header and user menu](header-and-user-menu.md)
+- [Navigating Thin Line](application-shell.md)
 - [Dashboard](dashboard.md)
 - [Multi-agency CAD and related records](../cad/multi-agency-and-related-records.md)
 - [Troubleshooting — Wrong agency or empty lists](../support/troubleshooting.md#wrong-agency-or-empty-lists)
-- [Journeys](journeys/README.md)
+- [Common workflows](journeys/README.md)

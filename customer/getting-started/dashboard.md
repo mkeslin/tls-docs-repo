@@ -4,7 +4,7 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
-Your home base after login: tasks, optional self-dispatch and mobile citations, profile, and report history.
+Your home base after login: tasks, optional self-dispatch and mobile citations, and report history.
 
 ![Dashboard Tasks — home base after login](images/dashboard-tasks.png)
 
@@ -60,7 +60,7 @@ Common task themes (labels vary by agency): incident / report approval, court re
 2. Read the release notes for the version shown.
 3. You can **hide** What’s New until the next version — it returns after the next upgrade.
 
-Also available from header **Help** → Release Notes in many builds.
+Release notes are also available from **Help** → **Release Notes** in the header.
 
 ## Self-Dispatch and Mobile Citations
 
@@ -73,10 +73,7 @@ These appear as Dashboard menu items and as tabs on the Dashboard home when enab
 
 ## Profile & Settings
 
-1. Open **Dashboard** → **Profile & Settings** (also reachable from the user avatar menu in many builds).
-2. Review your display name and username.
-3. Change password when your agency policy requires it.
-4. Update photo / preferences only if your build offers those controls.
+Use **Profile & Settings** to review your display name and username and to change your password. See [Sign in and sign out — Profile and password](logging-in.md#profile-and-password).
 
 Agency-wide settings live under [Admin](../admin/README.md), not Profile.
 
@@ -99,12 +96,11 @@ For new statutory / transmission exports, start in [Import/Export](../import-exp
 | Left-rail **Dashboard** (this page) | Personal tasks, profile, report history, mobile shortcuts |
 | **Court** module dashboard | Court clerk work-by-area / agenda — see [Court — Getting around](../court/getting-around.md) |
 | **Accounting** dashboard | Finance close-out — see [Accounting](../accounting/README.md) |
-| Support-only command centers | Not agency training topics |
 
 ## Related
 
-- [Application shell](application-shell.md)
+- [Navigating Thin Line](application-shell.md)
 - [Working across agencies](working-across-agencies.md)
-- [Journeys](journeys/README.md)
+- [Common workflows](journeys/README.md)
 - [CAD — Self-dispatch](../cad/self-dispatch.md)
 - [Support — FAQ](../support/faq.md)

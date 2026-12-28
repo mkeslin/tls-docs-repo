@@ -1,4 +1,4 @@
-# Logging in
+# Sign in and sign out
 
 {% hint style="info" %}
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
@@ -6,7 +6,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Application after login](images/getting-started-application-shell.png)
 
-First-time and everyday access to Thin Line, passwords, and signing out.
+First-time and everyday access to Thin Line, your profile and password, and signing out.
 
 ## What you need
 
@@ -43,14 +43,23 @@ Contact your **agency administrator**. They can reset you to a temporary passwor
 
 Thin Line support does not reset passwords for end users when your agency owns local administration — see [Support](../support/README.md).
 
-## Log out
+## Profile and password
+
+1. Open **Profile & Settings** from the **Dashboard** menu, or from the user menu (your avatar in the upper-right header).
+2. Review your display name and username.
+3. Change your password when your agency policy requires it.
+4. Update your photo or preferences if those options are available to you.
+
+Agency-wide settings live under [Admin](../admin/README.md), not in your profile.
+
+## Sign out
 
 1. Click your **avatar** in the upper-right header.
-2. Choose **Log Out** / **Sign Out** (use the label shown in your build).
-3. On shared computers, **close the browser window** after sign-out.
+2. Choose **Log Out**.
+3. On shared computers, **close the browser window** after signing out.
 
 ## Related
 
-- [Application shell](application-shell.md)
-- [Header and user menu](header-and-user-menu.md)
+- [Navigating Thin Line](application-shell.md)
+- [Dashboard](dashboard.md)
 - [Troubleshooting](../support/troubleshooting.md)
