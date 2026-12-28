@@ -18,9 +18,9 @@ Requires CAD Records access (LETS Queries also needs LETS query access).
 
 | Topic | Menu label |
 |-------|------------|
-| [Call sheets](call-sheets.md) | Call Sheets |
-| [Unit status and logs](unit-status-and-logs.md) | Unit Status & Duty Logs · Unit Logs |
-| [Dispatcher notes](dispatcher-notes.md) | Dispatcher Notes |
+| [Search and print call sheets](call-sheets.md) | Call Sheets |
+| [Search unit status and logs](unit-status-and-logs.md) | Unit Status & Duty Logs · Unit Logs |
+| [Search dispatcher notes](dispatcher-notes.md) | Dispatcher Notes |
 | [Impound Logs](impounds.md) | Impound Logs |
 | [LETS Queries](lets-queries.md) | LETS Queries (history search) |
 | [Direct LETS queries](../../tlets/direct-lets-queries.md) | TLETS slideout (Query · Devices · History) |

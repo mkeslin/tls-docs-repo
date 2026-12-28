@@ -22,3 +22,9 @@ redirects:
   cad/records/impound-and-lets: cad/records/impounds.md
   admin/opening-admin: admin/README.md
   admin/officers: admin/users-roles-claims.md
+  cad/create-and-update-a-call: cad/handle-a-call.md
+  cad/assign-and-clear-units: cad/handle-a-call.md
+  cad/call-sheet-activity: cad/handle-a-call.md
+  cad/dispose-and-close-a-call: cad/handle-a-call.md
+  cad/multi-agency-and-related-records: cad/related-incidents-and-citations.md
+  cad/officer-command-center: cad/self-dispatch.md

@@ -64,7 +64,7 @@ Assign a unit from that agency onto the call first — [Related incidents and ci
 
 ### Disposition does not appear.
 
-Clear **all** units from the call first — [Dispose and close a call](../cad/dispose-and-close-a-call.md).
+Clear **all** units from the call first — [Handle a call](../cad/handle-a-call.md).
 
 ### Self-Dispatch says I am not assigned to a unit.
 

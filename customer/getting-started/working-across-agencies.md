@@ -86,6 +86,6 @@ Day-to-day users should **switch agency and re-search** before assuming the syst
 
 - [Navigating Thin Line](application-shell.md)
 - [Dashboard](dashboard.md)
-- [Multi-agency CAD and related records](../cad/multi-agency-and-related-records.md)
+- [Related incidents, citations, and multi-agency calls](../cad/related-incidents-and-citations.md)
 - [Troubleshooting — Wrong agency or empty lists](../support/troubleshooting.md#wrong-agency-or-empty-lists)
 - [Common workflows](journeys/README.md)

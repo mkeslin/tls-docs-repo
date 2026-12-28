@@ -31,11 +31,11 @@ flowchart LR
 
 ### 1. Work the live call
 
-1. Switch header mode to **CAD** ([Live CAD overview](../../cad/live-cad-overview.md)). Confirm the correct agency if you work a shared board ([Multi-agency CAD](../../cad/multi-agency-and-related-records.md)).
-2. **Add Call** or open an existing call ([Create and update a call](../../cad/create-and-update-a-call.md)).
+1. Switch header mode to **CAD** ([Live CAD overview](../../cad/live-cad-overview.md)). Confirm the correct agency if you work a shared board ([Multi-agency calls](../../cad/related-incidents-and-citations.md)).
+2. **Add Call** or open an existing call ([Handle a call](../../cad/handle-a-call.md)).
 3. Set **Call Type**, **Priority**, **How Reported**, and **Location**.
-4. Assign units; update En Route / Arrived / Clear as your agency enables ([Assign and clear units](../../cad/assign-and-clear-units.md)).
-5. Add notes, persons, and vehicles on the call sheet ([Call sheet activity](../../cad/call-sheet-activity.md)).
+4. Assign units; update En Route / Arrived / Clear as your agency enables ([Handle a call](../../cad/handle-a-call.md)).
+5. Add notes, persons, and vehicles on the call sheet ([Handle a call](../../cad/handle-a-call.md)).
 
 ### 2. Officer self-dispatch (alternate start)
 
@@ -57,7 +57,7 @@ Follow your agency’s reportable-event rules. Not every cleared call needs an i
 ### 5. Dispose the call
 
 1. Clear all units.
-2. Set **Disposition** ([Dispose and close a call](../../cad/dispose-and-close-a-call.md)).
+2. Set **Disposition** ([Handle a call](../../cad/handle-a-call.md)).
 
 ### 6. Research later
 

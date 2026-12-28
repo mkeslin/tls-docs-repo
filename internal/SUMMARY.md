@@ -253,6 +253,7 @@
     * [Court decisions](product/decisions/court.md)
     * [Criminal trespass decisions](product/decisions/criminal-trespass.md)
     * [Citations, reports, and platform decisions](product/decisions/platform.md)
+  * [Officer Command Center](product/officer-command-center.md)
 * [Technical](technical.md)
   * [Codebase size by release](technical/codebase-size-by-release.md)
 * [Policies](policies.md)

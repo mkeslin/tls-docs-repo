@@ -1,4 +1,4 @@
-# Call sheets
+# Search and print call sheets
 
 {% hint style="info" %}
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
@@ -26,5 +26,5 @@ When printing a call sheet for a public records request, the **public call sheet
 
 ## Related
 
-- [Unit status and logs](unit-status-and-logs.md)
+- [Search unit status and logs](unit-status-and-logs.md)
 - [Live CAD overview](../live-cad-overview.md)

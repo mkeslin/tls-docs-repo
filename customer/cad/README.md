@@ -1,62 +1,44 @@
 # CAD
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+Thin Line **CAD** (computer-aided dispatch) is the real-time console for calls for service, unit status, and officer check-ups. This guide is organized by role so you can go straight to the pages you need.
 
-Customer guides for Thin Line **CAD** — the live dispatch console — plus **self-dispatch** and **CAD Records** for historical search.
+![Live CAD board with units, calls, and the call sheet panel](../.gitbook/assets/cad-live-board.png)
 
-![Live CAD console — Units, Calls, Call Sheet](images/cad-live-console.png)
+## Dispatchers
 
-## What CAD is
+Open live CAD from the header **CAD** product mode.
 
-**CAD** (computer-aided dispatch) is the real-time console for calls for service and unit status. Open it from the header **CAD** product mode (not from the left-rail module list).
+| Page | Use it to |
+|------|-----------|
+| [Live CAD overview](live-cad-overview.md) | Learn the board layout, call cards, sorting, notification sounds, and keyboard shortcuts |
+| [Handle a call](handle-a-call.md) | Create a call (blank, from a template, from a unit, or scheduled), fill in call details, assign and clear units, and close the call with a disposition |
+| [Unit status and officer check-up timers](unit-status.md) | Update unit statuses and use officer check-up countdowns, check-ups, and pause/resume |
+| [Dispatcher notes](dispatcher-notes.md) | Add notes on a call, tag a note to a unit, and work with template notes |
+| [Related incidents, citations, and multi-agency calls](related-incidents-and-citations.md) | Create or link incidents and citations from the call sheet, including calls shared by more than one agency |
 
-| Destination | Purpose |
-|-------------|---------|
-| Header **CAD** | Live three-panel console — Units, Calls, Call Sheet |
-| [Dashboard](../getting-started/dashboard.md) → **Self-Dispatch** | Officers assign themselves and update their own unit |
-| Left-rail **CAD Records** | Historical call sheets, unit logs, dispatcher notes (not live dispatch) |
+## Officers / Self-Dispatch
 
-## Who this guide is for
+| Page | Use it to |
+|------|-----------|
+| [Self-dispatch](self-dispatch.md) | Work your own unit from the Dashboard on desktop or mobile: add a call, assign yourself, and clear from the call |
 
-- Dispatchers and call-takers on the full console
-- Officers using self-dispatch
-- Records staff searching historical CAD data
-- Trainers running CAD go-live sessions
+## CAD supervisors and administrators
 
-## Topics in this guide
+| Page | Use it to |
+|------|-----------|
+| [Unit status and officer check-up timers — Agency setup](unit-status.md#agency-setup-officer-check-up-reminders) | Turn officer check-up reminders on for an agency and set the check-up interval |
+| [Unit status — Manage Units](unit-status.md#manage-units) | Maintain the unit roster |
+| [Admin](../admin/README.md) | Manage users, roles, and agency settings |
 
-| Topic | When to use it |
-|-------|----------------|
-| [Live CAD overview](live-cad-overview.md) | Open CAD, three panels, permissions |
-| [Create and update a call](create-and-update-a-call.md) | Add Call, call type, priority, location, how reported |
-| [Assign and clear units](assign-and-clear-units.md) | Drag-assign, en route / arrived / clear |
-| [Unit status](unit-status.md) | Available, inactive, standby, out of vehicle |
-| [Call sheet activity](call-sheet-activity.md) | Notes, persons, vehicles, organizations, timeline |
-| [Dispose and close a call](dispose-and-close-a-call.md) | Clear all units → Disposition |
-| [Related incidents and citations](related-incidents-and-citations.md) | Create Incident, link existing records |
-| [Multi-agency CAD and related records](multi-agency-and-related-records.md) | Shared boards, units by agency, Create/Link rules |
-| [Self-dispatch](self-dispatch.md) | Dashboard officer path |
-| [Dispatcher notes](dispatcher-notes.md) | Agency-wide notes (not call notes) |
-| [Officer Command Center](officer-command-center.md) | Header **PATROL** for Thin Line full support |
-| [TLETS](../tlets/README.md) | Direct driver and vehicle queries, TAC administration, and manual LETS logging |
-| [CAD Records](records/README.md) | Historical search after the call is over |
+## Records and reporting
 
-## Journeys and agency context
-
-- [CAD call to incident](../getting-started/journeys/cad-call-to-incident.md)
-- [Working across agencies](../getting-started/working-across-agencies.md)
-- [Multi-agency CAD and related records](multi-agency-and-related-records.md)
-
-## Existing in-app Help
-
-Older CAD User Guide topics may still load from `/guide/` (`cad_*`). Prefer this **customer/** set for new training; do not reorganize `/guide/` without a product release.
+| Page | Use it to |
+|------|-----------|
+| [CAD Records](records/README.md) | Search historical call sheets, unit status and logs, dispatcher notes, impound logs, and LETS queries |
+| [TLETS](../tlets/README.md) | Run direct driver and vehicle queries, manage TAC administration, and log manual LETS queries |
 
 ## Related
 
-- [Dashboard](../getting-started/dashboard.md)
-- [Incidents](../rms/incidents/README.md)
-- [Master records](../getting-started/master-records/README.md)
-- [Analytics — Call Analytics](../analytics/charts.md)
+- [CAD call to incident](../getting-started/journeys/cad-call-to-incident.md)
+- [Working across agencies](../getting-started/working-across-agencies.md)
 - [CAD workshop](../training/cad-workshop.md)

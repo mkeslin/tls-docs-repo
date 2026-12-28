@@ -21,10 +21,10 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 | Block | Minutes | Guide | Exercise |
 |-------|--------:|-------|----------|
 | Open console | 15 | [Live CAD overview](../cad/live-cad-overview.md) | Point to Units / Calls / Call Sheet |
-| Create call | 25 | [Create and update a call](../cad/create-and-update-a-call.md) | Add Call; set type, priority, location |
-| Units | 30 | [Assign and clear units](../cad/assign-and-clear-units.md) · [Unit status](../cad/unit-status.md) | Drag-assign; En Route/Arrived/Clear (as enabled) |
-| Call sheet | 25 | [Call sheet activity](../cad/call-sheet-activity.md) | Add note + person + vehicle |
-| Dispose | 15 | [Dispose and close a call](../cad/dispose-and-close-a-call.md) | Clear all units; set Disposition |
+| Create call | 25 | [Handle a call](../cad/handle-a-call.md) | Add Call; set type, priority, location |
+| Units | 30 | [Handle a call](../cad/handle-a-call.md) · [Unit status](../cad/unit-status.md) | Drag-assign; En Route/Arrived/Clear (as enabled) |
+| Call sheet | 25 | [Handle a call](../cad/handle-a-call.md) | Add note + person + vehicle |
+| Dispose | 15 | [Handle a call](../cad/handle-a-call.md) | Clear all units; set Disposition |
 | Incident | 25 | [Related incidents and citations](../cad/related-incidents-and-citations.md) | Create Incident; open in RMS |
 | Self-dispatch | 25 | [Self-dispatch](../cad/self-dispatch.md) | Officer assigns self; clears from call |
 | Dispatcher notes & records | 15 | [Dispatcher notes](../cad/dispatcher-notes.md) · [CAD Records](../cad/records/README.md) | Add board note; find call in Call Sheets |

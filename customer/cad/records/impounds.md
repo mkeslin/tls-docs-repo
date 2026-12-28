@@ -25,6 +25,6 @@ Logging an impound does not run a LETS inquiry and does not fill the form from a
 ## Related
 
 - [LETS Queries](lets-queries.md)
-- [Call sheet activity](../call-sheet-activity.md)
+- [Handle a call](../handle-a-call.md)
 - [CAD Records](README.md)
 - [Support](../../support/README.md)

@@ -34,7 +34,7 @@ For how court notice settings appear on printed notices, see [Documents and form
 
 ### Product-specific settings
 
-- **Officer check-up reminders:** See [CAD](../cad/README.md) for CAD and officer check-ups.
+- **Officer check-up reminders:** See [Unit status and officer check-up timers](../cad/unit-status.md#agency-setup-officer-check-up-reminders) for CAD officer check-ups.
 - **Direct LETS:** See [TAC administration](../tlets/tac-admin.md) for managing TLETS operators and devices.
 
 ## Modules
