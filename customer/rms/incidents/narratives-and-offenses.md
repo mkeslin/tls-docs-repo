@@ -32,7 +32,7 @@ If you delete an offense while a person, vehicle, or property form is still open
 
 ## Tips
 
-- Search [Offense Search](../../getting-started/header-and-user-menu.md) from the header if you need to look up codes outside the tab.
+- Search [Offense Search](../../getting-started/application-shell.md) from the header if you need to look up codes outside the tab.
 - “Report to IBRS” vs local-only offenses is an agency policy decision — ask records if unsure.
 - After offenses change, re-run **Validate** before transmit — see [Print, attachments, history, and IBRS](print-attachments-history-ibrs.md).
 

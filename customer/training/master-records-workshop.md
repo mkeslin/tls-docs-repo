@@ -18,10 +18,10 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 | Block | Minutes | Guide | Exercise |
 |-------|--------:|-------|----------|
 | Overview | 10 | [Master records](../getting-started/master-records/README.md) | Open each rail icon |
-| Search before add | 20 | [Search and add](../getting-started/master-records/search-and-add.md) | Find a person; attempt Add and use existing |
-| Persons & vehicles | 20 | [Persons](../getting-started/master-records/persons.md) · [Vehicles](../getting-started/master-records/vehicles.md) | Edit a field; view Records / Associations |
-| Property & locations | 15 | [Property](../getting-started/master-records/property.md) · [Locations](../getting-started/master-records/locations.md) | Property vs Evidence; Quick Locations if available |
-| Snapshots | 15 | [Linking and snapshots](../getting-started/master-records/linking-and-snapshots.md) | Link a person from a sample citation or incident |
+| Search before add | 20 | [Search and add](../getting-started/master-records/README.md) | Find a person; attempt Add and use existing |
+| Persons & vehicles | 20 | [Persons](../getting-started/master-records/record-types.md#persons) · [Vehicles](../getting-started/master-records/record-types.md#vehicles) | Edit a field; view Records / Associations |
+| Property & locations | 15 | [Property](../getting-started/master-records/record-types.md#property) · [Locations](../getting-started/master-records/record-types.md#locations) | Property vs Evidence; Quick Locations if available |
+| Snapshots | 15 | [Linking records and saved copies](../getting-started/master-records/linking-and-snapshots.md) | Link a person from a sample citation or incident |
 | Duplicates | 10 | [Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) | Discuss merge rights; demo if permitted |
 | Wrap | 5 | — | Questions |
 

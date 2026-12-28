@@ -99,4 +99,4 @@ On a normal **DRAFT** / **ISSUED** citation (not **SYNCED**), detail uses these 
 - [Journey: Law enforcement — stop to report](../../getting-started/journeys/law-enforcement-stop-to-report.md)
 - [Court](../../court/README.md)
 - [Master records](../../getting-started/master-records/README.md)
-- [Modules and navigation](../../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../../getting-started/application-shell.md)

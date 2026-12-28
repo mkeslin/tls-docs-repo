@@ -41,6 +41,6 @@ Staff delivery process: internal Deliver training SOP (Thin Line staff only).
 
 ## Related
 
-- [Getting started](../getting-started/README.md) · [Journeys](../getting-started/journeys/README.md)
+- [Getting started](../getting-started/README.md) · [Common workflows](../getting-started/journeys/README.md)
 - [Jail](../jail/README.md) · [Court](../court/README.md) · [CAD](../cad/README.md)
 - [Support — FAQ](../support/faq.md) · [Troubleshooting](../support/troubleshooting.md)

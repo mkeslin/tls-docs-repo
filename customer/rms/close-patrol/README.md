@@ -38,4 +38,4 @@ Nav abbreviation is **CLO** (module key may show as **CPT**).
 - [Notepad](../notepad/README.md)
 - [Incidents](../incidents/README.md)
 - [Master records](../../getting-started/master-records/README.md)
-- [Modules and navigation](../../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../../getting-started/application-shell.md)

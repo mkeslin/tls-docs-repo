@@ -31,7 +31,7 @@ flowchart LR
 ### 1. Identify people, vehicle, and location
 
 1. Open [Master records](../master-records/README.md) from the right rail (or from the module lookup).
-2. **Search before add** for the person and vehicle ([Search and add](../master-records/search-and-add.md)).
+2. **Search before add** for the person and vehicle ([Master records](../master-records/README.md#search-before-you-add)).
 3. Confirm the location master when the stop has a fixed address.
 
 ### 2A. Issue a citation (ticket path)

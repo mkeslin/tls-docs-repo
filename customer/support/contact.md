@@ -38,4 +38,4 @@ If you already work with a named Thin Line contact from your project, you may co
 
 - [What to include in a support request](support-request.md)
 - [Remote assistance](remote-assistance.md)
-- [Logging in](../getting-started/logging-in.md)
+- [Sign in and sign out](../getting-started/logging-in.md)

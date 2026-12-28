@@ -15,7 +15,7 @@ Common questions. Answers often depend on local permissions, codes, and agency t
 ### Why am I not seeing a module that others see?
 
 - **Claims** and agency licenses control the left rail — see [Admin](../admin/README.md).
-- Confirm the **agency** in the header ([Header and user menu](../getting-started/header-and-user-menu.md)).
+- Confirm the **agency** in the header ([Navigating Thin Line](../getting-started/application-shell.md)).
 - Some tools appear only for **court** agencies (Accounting) or **jail facility** agencies (Accept into Custody).
 
 ### Why don’t some dropdowns have the values I need?
@@ -36,11 +36,11 @@ On the [Dashboard](../getting-started/dashboard.md) when CAD mobile / citation m
 
 ### Someone created a duplicate person / plate. What now?
 
-Prefer [search before add](../getting-started/master-records/search-and-add.md). Merge from Masters search when you have merge rights — [Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md). Admin bulk Master Merge is Thin Line Support only.
+Prefer [search before add](../getting-started/master-records/README.md). Merge from Masters search when you have merge rights — [Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md). Admin bulk Master Merge is Thin Line Support only.
 
 ### Why does an incident show old person data?
 
-You may be viewing a **module snapshot**. Open the live master from the notice — [Linking and snapshots](../getting-started/master-records/linking-and-snapshots.md).
+You may be viewing a **module snapshot**. Open the live master from the notice — [Linking records and saved copies](../getting-started/master-records/linking-and-snapshots.md).
 
 ## Court and finance
 
@@ -94,4 +94,4 @@ Fix incident errors, then **Rebuild & Validate** until clean — [IBRS](../impor
 
 - [Troubleshooting](troubleshooting.md)
 - [Training by role](../training/roles/README.md)
-- [Journeys](../getting-started/journeys/README.md)
+- [Common workflows](../getting-started/journeys/README.md)

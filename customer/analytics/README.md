@@ -28,6 +28,6 @@ Analytics is a **read-only insight** area. It does not replace entering incident
 
 ## Related
 
-- [Modules and navigation](../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../getting-started/application-shell.md)
 - [Import/Export](../import-export/README.md) (state/federal file exports — different from Analytics)
 - [CAD Records](../cad/records/README.md)

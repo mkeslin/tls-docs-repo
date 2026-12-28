@@ -23,4 +23,4 @@ Feedback is not a substitute for emergency or access issues — use [Contact Thi
 ## Related
 
 - [Contact Thin Line](contact.md)
-- [Header and user menu](../getting-started/header-and-user-menu.md)
+- [Navigating Thin Line](../getting-started/application-shell.md)

@@ -50,7 +50,7 @@ Agency administration for Thin Line: users and permissions, officers, codes, off
 
 ## Related
 
-- [Header and user menu](../getting-started/header-and-user-menu.md)
+- [Navigating Thin Line](../getting-started/application-shell.md)
 - [Master records](../getting-started/master-records/README.md)
 - [Implementation](../implementation/README.md)
 - [Admin workshop](../training/admin-workshop.md)

@@ -7,3 +7,13 @@ root: ./
 structure:
   readme: README.md
   summary: SUMMARY.md
+
+redirects:
+  getting-started/modules-and-navigation: getting-started/application-shell.md
+  getting-started/header-and-user-menu: getting-started/application-shell.md
+  getting-started/master-records/search-and-add: getting-started/master-records/README.md
+  getting-started/master-records/persons: getting-started/master-records/record-types.md
+  getting-started/master-records/organizations: getting-started/master-records/record-types.md
+  getting-started/master-records/vehicles: getting-started/master-records/record-types.md
+  getting-started/master-records/property: getting-started/master-records/record-types.md
+  getting-started/master-records/locations: getting-started/master-records/record-types.md

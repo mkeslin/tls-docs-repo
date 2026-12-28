@@ -38,7 +38,7 @@ The pencil on an orange call row (call created, call closed, and the other call 
 ## Add a person, vehicle, or organization
 
 1. Use the matching quick field (**Add person…**, **Add vehicle…**, **Add organization…**).
-2. **Search** masters first — [search before add](../getting-started/master-records/search-and-add.md).
+2. **Search** masters first — [search before add](../getting-started/master-records/README.md).
 3. **Associate** the selected master to the call.
 4. On the entity card, set type / details as shown (for example person type).
 

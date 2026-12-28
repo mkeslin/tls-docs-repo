@@ -56,4 +56,4 @@ Your agency decides who holds these claims. Prefer a small set of trained admini
 
 - [Users, roles, and claims](users-roles-claims.md)
 - [Agency settings](agency-settings.md)
-- [Header and user menu](../getting-started/header-and-user-menu.md)
+- [Navigating Thin Line](../getting-started/application-shell.md)

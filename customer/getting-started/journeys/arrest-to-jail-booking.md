@@ -31,7 +31,7 @@ flowchart LR
 ### 1. Complete the arrest on the incident (LE agency)
 
 1. Confirm the header agency is the **arresting / records PD** ([Working across agencies](../working-across-agencies.md)).  
-2. Open the incident → involved **Arrestee** (or equivalent).  
+2. Open the incident → involved **Arrestee**.  
 3. Complete arrest fields ([Arrests and affidavit](../../rms/incidents/arrests-and-affidavit.md)).  
 4. Use **Booked in Jail** (when shown) only as a case indicator — it does **not** replace Jail Intake.  
 5. Link warrants or related records when policy requires ([Related records](../../rms/incidents/related-records.md)).
@@ -48,7 +48,7 @@ flowchart LR
 
 ### 3. Complete intake
 
-1. Work required [intake steps](../../jail/intake-steps.md) until status is **Ready for Acceptance** (or your agency’s equivalent).  
+1. Work required [intake steps](../../jail/intake-steps.md) until status is **Ready for Acceptance**.  
 2. Keep person / property / medical data consistent with masters and the incident.  
 3. Do **not** Accept from the wrong facility agency — Accept will fail or be missing ([Accept into Custody](../../jail/accept-into-custody.md)).
 
@@ -62,14 +62,6 @@ flowchart LR
 
 - Active warrants may need service / recall coordination with Court and WAR — see [Court warrant to LE service](court-warrant-to-le-service.md).  
 - Court cases for the same person are separate records; jail does not replace Court Violations.
-
-## Agency reminder
-
-| Step | Typical agency |
-|------|----------------|
-| Incident / arrest fields | LE (PD) |
-| Create booking / intake / Accept | **Jail facility** |
-| Court FTA / payments | Court |
 
 ## Tips
 

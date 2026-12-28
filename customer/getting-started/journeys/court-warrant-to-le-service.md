@@ -60,14 +60,6 @@ Clerks do **not** invent a second LE-only warrant to “help” service — that
 
 Exact status codes are ALL CAPS descriptions in your agency lists (`ACT`, `CLR`, `REC`, and related).
 
-## Who does what
-
-| Role | Agency context | Actions |
-|------|----------------|---------|
-| Court clerk / judge tools | Court | Issue, recall, mark executed |
-| Warrant / patrol LE | LE (PD) | Search, service attempts, prints |
-| Supervisor | Either | Policy on duplicates, wrong-agency creates |
-
 ## Tips
 
 - Wrong agency is the #1 reason a clerk “can’t see” a warrant the PD just served — [Working across agencies](../working-across-agencies.md).  

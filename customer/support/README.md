@@ -27,4 +27,4 @@ How to get help with Thin Line Software products.
 
 - [Getting started](../getting-started/README.md)
 - [Training by role](../training/roles/README.md)
-- [Logging in](../getting-started/logging-in.md)
+- [Sign in and sign out](../getting-started/logging-in.md)

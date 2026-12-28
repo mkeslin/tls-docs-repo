@@ -45,4 +45,4 @@ Nav abbreviation is **EVI** (module code may show as EVC in technical contexts).
 
 - [Incidents — Property and evidence](../incidents/property-and-evidence.md)
 - [Master records](../../getting-started/master-records/README.md)
-- [Modules and navigation](../../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../../getting-started/application-shell.md)

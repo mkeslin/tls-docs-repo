@@ -22,4 +22,4 @@ Continue on [Working a close patrol](working-a-close-patrol.md): notes, emergenc
 ## Related
 
 - [Search close patrols](search.md)
-- [Master records — Locations](../../getting-started/master-records/locations.md)
+- [Master records — Locations](../../getting-started/master-records/record-types.md#locations)

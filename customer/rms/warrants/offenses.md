@@ -18,7 +18,7 @@ A warrant may have zero or many offense lines depending on how your agency enter
 
 ## Tips
 
-- Use [Offense Search](../../getting-started/header-and-user-menu.md) from the header when looking up codes.
+- Use [Offense Search](../../getting-started/application-shell.md) from the header when looking up codes.
 - For court-owned FTA/CPF warrants, prefer correcting charges through the **court violation** / court process when the warrant is court-controlled.
 - Offense lines support service and print clarity — keep them complete before printing packets for other agencies.
 

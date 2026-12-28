@@ -17,7 +17,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 1. Choose **Add** (requires notepad modify rights).
 2. Complete required general fields.
-3. Link masters (person, vehicle, location, property) with [search before add](../../getting-started/master-records/search-and-add.md).
+3. Link masters (person, vehicle, location, property) with [search before add](../../getting-started/master-records/README.md).
 4. Save, then complete [Working a notepad](working-a-notepad.md) tabs.
 
 ## Tips

@@ -39,7 +39,7 @@ Fire Incidents may be enabled for some agencies; a dedicated customer guide is n
 ## Related
 
 - [Getting started](../getting-started/README.md) — shell and module rail
-- [Modules and navigation](../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../getting-started/application-shell.md)
 - [Training](../training/README.md)
 
 ## Existing in-app Help

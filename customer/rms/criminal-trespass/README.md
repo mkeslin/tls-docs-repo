@@ -60,5 +60,5 @@ Officers can create, serve, and collect on-device signatures from **Dashboard �
 ## Related
 
 - [RMS overview](../README.md)
-- [Master records — Persons](../../getting-started/master-records/persons.md)
+- [Master records — Persons](../../getting-started/master-records/record-types.md#persons)
 - [Mobile citations](../citations/mobile-citations/README.md)

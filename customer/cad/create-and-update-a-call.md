@@ -48,7 +48,7 @@ Expand **Closed Calls** under the open list to see calls that changed to closed 
 
 ## Tips
 
-- Prefer an existing [master location](../getting-started/master-records/locations.md) so later incidents and search stay consistent.
+- Prefer an existing [master location](../getting-started/master-records/record-types.md#locations) so later incidents and search stay consistent.
 - Do not create a second call for the same event if the first is still open — update the existing sheet.
 - Officers on [self-dispatch](self-dispatch.md) can also add calls when Available and not already on a call.
 

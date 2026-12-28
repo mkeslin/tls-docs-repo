@@ -47,7 +47,7 @@ Quick checks before escalating to Thin Line. Gather [support request](support-re
 |---------|--------|
 | Forced into Add | Search criteria too narrow; try fewer fields |
 | Merge disabled | Missing Master merge claim; property tied to same-incident evidence |
-| Snapshot vs live confusion | [Linking and snapshots](../getting-started/master-records/linking-and-snapshots.md) |
+| Snapshot vs live confusion | [Linking records and saved copies](../getting-started/master-records/linking-and-snapshots.md) |
 
 ## Citations / incidents / evidence
 

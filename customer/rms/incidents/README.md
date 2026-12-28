@@ -46,4 +46,4 @@ An **incident** is the primary investigative / case report record: what happened
 - [CAD](../../cad/README.md) · [Related incidents and citations](../../cad/related-incidents-and-citations.md) · [Journey: CAD call to incident](../../getting-started/journeys/cad-call-to-incident.md)
 - [Jail](../../jail/README.md)
 - [Master records](../../getting-started/master-records/README.md)
-- [Modules and navigation](../../getting-started/modules-and-navigation.md)
+- [Navigating Thin Line](../../getting-started/application-shell.md)
