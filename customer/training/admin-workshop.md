@@ -19,10 +19,10 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 | Block | Minutes | Guide | Exercise |
 |-------|--------:|-------|----------|
-| Open Admin | 10 | [Opening Admin](../admin/opening-admin.md) | Confirm menu items match claims |
-| Users & officers | 35 | [Users, roles, and claims](../admin/users-roles-claims.md) · [Officers](../admin/officers.md) | Add or edit a training user; assign a minimal role; confirm login |
+| Open Admin | 10 | [Open Admin](../admin/README.md#open-admin) | Confirm menu items match claims |
+| Users & officers | 35 | [Users, roles, and claims](../admin/users-roles-claims.md) · [Officers](../admin/users-roles-claims.md#officers) | Add or edit a training user; assign a minimal role; confirm login |
 | Codes & offenses | 30 | [Codes](../admin/codes.md) · [Offenses](../admin/offenses.md) | Add or activate a safe test code; find an offense |
-| Agency settings | 20 | [Agency settings](../admin/agency-settings.md) | Review Reports/Documents headers; note Modules as support-owned |
+| Agency settings | 20 | [Agency & Module Settings](../admin/agency-settings.md) | Review Reports/Documents headers; note Modules as support-owned |
 | Merge & boundaries | 15 | [Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) | Discuss Masters merge vs Thin Line–only tools |
 | Audit / wrap | 10 | [Audit, security, and jobs](../admin/audit-security-jobs.md) | Optional Audit search; Q&A |
 

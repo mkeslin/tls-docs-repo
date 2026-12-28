@@ -6,47 +6,47 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Admin agency](images/admin-agency.png)
 
-Agency administration for Thin Line: users and permissions, officers, codes, offenses, and agency settings.
+**Admin** is where your agency maintains users and permissions, officers, codes, offenses, and agency settings. Day-to-day officers and clerks usually do not need Admin; they work in RMS, Court, Jail, or CAD.
 
-## What Admin is
+## Open Admin
 
-**Admin** is the configuration area for people who maintain your Thin Line tenant. Day-to-day officers and clerks usually do **not** need Admin — they work in RMS, Court, Jail, or CAD modules.
+1. Confirm you are in the correct **agency** by checking the name or logo in the header.
+2. In the top header, choose **Admin**.
+3. Thin Line opens the first Admin screen your claims allow.
 
-| Area | Typical work |
-|------|----------------|
-| **Users, Roles, & Claims** | Create accounts, assign permissions, invite, terminate |
-| **Officers** | Badge numbers, officer profiles used on citations and reports |
-| **Codes** | Agency dropdown lists (CodeCommons) |
-| **Offenses** | Offense / ordinance catalog |
-| **Agency & Module Settings** | Agency identity, notifications, report/document headers |
-| **Audit / Security / Scheduler** | Optional compliance and ops screens (when granted) |
+If you do not see **Admin**, ask an existing administrator or Thin Line Support to review your access.
 
-## Who this guide is for
+## Admin menu and permissions
 
-- Agency administrators and IT liaisons
-- Records / court / jail supervisors who maintain codes and users
-- Project leads preparing for go-live
+The left Admin drawer lists only the screens your account's claims allow. Two people at the same agency may see different menus. The selected screen opens in the main content area.
 
-## Topics in this guide
+| Screen | What you can do | Guide |
+|--------|-----------------|-------|
+| **Users, Roles, & Claims** | Create accounts, manage access, and assign permissions | [Users, roles, and claims](users-roles-claims.md) |
+| **Officers** | Maintain the officer roster, badge numbers, and photos | [Officers](users-roles-claims.md#officers) |
+| **Codes** | Maintain agency dropdown lists | [Codes](codes.md) |
+| **Offenses** | Review offenses and maintain city ordinances | [Offenses](offenses.md) |
+| **Agency & Module Settings** | Maintain agency identity, notifications, and report and document headers | [Agency & Module Settings](agency-settings.md) |
+| **Audit History**, **Security Log**, **Scheduler & Jobs** | Review changes and security events, and monitor background jobs | [Audit, security, and jobs](audit-security-jobs.md) |
 
-| Topic | When to use it |
-|-------|----------------|
-| [Opening Admin](opening-admin.md) | How to open Admin; what you see; permissions |
-| [Users, roles, and claims](users-roles-claims.md) | Accounts, invites, Edit Permissions, step-up |
-| [Officers](officers.md) | Officer roster and badge info |
-| [Codes](codes.md) | Search types, add/edit codes, locked lists |
-| [Offenses](offenses.md) | All / DPS / city ordinance catalogs |
-| [Agency settings](agency-settings.md) | General, notifications, reports, documents, modules |
-| [Audit, security, and jobs](audit-security-jobs.md) | Audit History, Security Log, Scheduler (optional) |
+Your agency decides who holds these claims. Give Admin access to a small set of trained administrators.
 
-## Not in this guide
+## Step-up verification for Users
 
-| Topic | Where to go instead |
-|-------|---------------------|
-| **Merge duplicate people / vehicles / property** | [Master records — Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) (right-rail Masters search) |
-| **Thin Line–only tools** (multi-agency, data utilities, bulk Master Merge, deployment) | Thin Line Support — not agency Admin |
-| **Evidence Admin utilities** | Placeholder in product; day-to-day work is in [Evidence](../rms/evidence/README.md) |
-| **CAD Admin** | Documented lightly under [Audit / jobs](audit-security-jobs.md); full CAD training later |
+**Users, Roles, & Claims** may ask you to verify your identity again before you can manage accounts. Complete this **step-up** prompt when asked. Until you do, user administration stays locked.
+
+## Product-specific setup
+
+| Setup | Guide |
+|-------|-------|
+| **TLETS operators and devices** | [TAC administration](../tlets/tac-admin.md) |
+| **CAD** | [CAD](../cad/README.md) and [Unit status — Manage Units](../cad/unit-status.md#manage-units) |
+| **Merge duplicate master records** | [Master records — Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) |
+
+## Tips
+
+- After making an Admin change, verify it in the module where it applies. For example, check that a new code appears in a citation dropdown or that a new user can sign in.
+- Treat invitation credentials as sensitive and share them only through a secure channel.
 
 ## Related
 

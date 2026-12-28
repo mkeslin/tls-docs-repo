@@ -38,6 +38,6 @@ An Evidence Admin route may exist as a **placeholder** (“utilities coming soon
 
 ## Related
 
-- [Opening Admin](opening-admin.md)
+- [Admin](README.md)
 - [Support](../support/README.md)
 - [Evidence — Permissions](../rms/evidence/permissions.md)

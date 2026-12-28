@@ -20,3 +20,5 @@ redirects:
   cad/direct-lets-queries: tlets/direct-lets-queries.md
   implementation/tlets-interface-application: tlets/onboarding.md
   cad/records/impound-and-lets: cad/records/impounds.md
+  admin/opening-admin: admin/README.md
+  admin/officers: admin/users-roles-claims.md

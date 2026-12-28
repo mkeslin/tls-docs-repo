@@ -84,6 +84,6 @@ Turn it on only for a court that issues failure-to-appear and capias pro fine wa
 
 ## Related
 
-- [Opening Admin](opening-admin.md)
+- [Admin](README.md)
 - [Implementation](../implementation/README.md)
 - [Support](../support/README.md)
