@@ -29,6 +29,21 @@ Review a newly created court violation and move it to **Pre-plea** with a first 
 7. Choose **Proceed to Pre-Plea**. A batch skips a blocked row and moves the others. The result lists each skipped case.
 8. Confirm the case left New Case Review and appears on **Calendar** for the appearance date.
 
+## Sign the jurat in the Proceed to Pre-Plea dialog
+
+**Proceed to Pre-Plea** opens **Proceed to Pre-Plea** for that court violation. Review the **Sworn Complaint** section before you save.
+
+1. Open **View Complaint** if you need to read the complaint.
+2. Read the notice under the certification.
+   - "Signing the jurat will execute the jurat for both the Sworn Complaint and the Officer's Probable Cause Statement." means the officer has submitted the probable cause statement. **View Probable Cause Statement** is available next to **View Sworn Complaint**.
+   - "Signing the jurat will execute the jurat for the Sworn Complaint." means only the complaint is signed.
+3. Check "I certify that I am authorized to execute this jurat and authorize applying my signature and the court seal to this sworn complaint." when you are signing now.
+4. Confirm the **Appearance Date**, add a **Note** if needed, and choose **Save**.
+
+You can save and move the case to Pre-Plea without checking the certification. The complaint then stays unsigned. Cases that are already past **New** and still need the court jurat appear on **Complaint Jurat Needed**. See [Work queues](../work-queues.md).
+
+![Proceed to Pre-Plea with the jurat certification and the notice that both documents will be signed](../../.gitbook/assets/court-proceed-to-preplea-sign-jurat.png)
+
 If the case should not proceed in your court, use **Transfer** or **Void** per agency policy instead of activating.
 
 ## Speeds and stop facts

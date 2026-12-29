@@ -24,12 +24,15 @@ Clear the highest-priority Court work queues in a sensible daily order so intake
 |------:|-----------------|------------|
 | 1 | **Payment — accept new** | Accept or correct pending payments — [Take and accept a payment](take-and-accept-a-payment.md) |
 | 2 | **New case review** | Activate or transfer/void — [Activate a new case](activate-a-new-case.md) |
-| 3 | **FTA / show cause** | Show cause, warrant, bond, or return — [Handle FTA and court warrant](handle-fta-and-court-warrant.md) |
-| 4 | **Missed payment / compliance** | Notices, show cause, accept payments |
-| 5 | Program / collections / follow-up | Per court priority |
+| 3 | **Complaint Jurat Needed** | Execute the court jurat on cases already past New. If the queue shows **eligible** and **ADD TO WORK AREA**, confirm that prompt to add the new cases. Use the row action or **BATCH EXECUTE COMPLAINT JURAT**. This does not change the case state. See [Work queues](../work-queues.md#complaint-jurat-needed). |
+| 4 | **FTA / show cause** | Show cause, warrant, bond, or return — [Handle FTA and court warrant](handle-fta-and-court-warrant.md) |
+| 5 | **Missed payment / compliance** | Notices, show cause, accept payments |
+| 6 | Program / collections / follow-up | Per court priority |
 
 3. For each row: open the case, take the state action (not only an edit dialog), and confirm the case leaves the queue or moves to the correct next queue.
 4. Use batch actions only when you understand the effect (activate, set show-cause date, print notices / citation details / labels); spot-check a few results. Many print and mark actions require a show-cause date on every row on the page first. Which form each queue prints is listed in [Documents and forms](../documents.md).
+
+![Complaint Jurat Needed, including cases that are eligible to add to the work area](../../.gitbook/assets/court-complaint-jurat-needed.png)
 
 ## Expected result
 

@@ -19,6 +19,10 @@ When a defendant misses a required appearance:
 3. Set or confirm **show-cause** information when prompted. **Mark failure to appear** keeps the show-cause date you enter. **Clear FTA** still applies the agency default date.
 4. The case moves onto the **FTA** track (workflow often treats this as an inactive / enforcement bucket until resolved).
 
+The **FTA — Missed Appearance** work area shows a **Second Appearance Date** column. Batch actions on that work area include **BATCH SET SECOND APPEARANCE DATE**, **BATCH PRINT**, and **BATCH MARK "FAILURE TO APPEAR"**.
+
+![FTA — Missed Appearance work area with the Second Appearance Date column](../.gitbook/assets/court-fta-missed-appearance-second-appearance.png)
+
 From FTA, common next steps include issuing an **FTA warrant**, scheduling or updating show cause, or returning the case when the defendant appears / bond is resolved — according to the actions enabled for that state.
 
 ## Warrants
@@ -45,6 +49,31 @@ Post-judgment non-compliance may follow a **CPF** (capias pro fine) track, inclu
 - **CPF warrants** never require the officer's probable cause statement, and issuing a CPF warrant is not blocked by the sworn complaint check.
 - **Warrant review.** The judge must check every case before saving. When items are missing or unverified, checking the box acts as an acknowledgment override, except a missing sworn complaint still blocks an FTA warrant. A single-case warrant opens with **Add Warrant Fee** on.
 - **Findings and orders.** **Findings and Order for Arrest Warrant** (e-signed by the judge at issue) and **Findings and Order for Capias Pro Fine** (judge picks the finding at issue) replace the older FTA and clerk CPF affidavits.
+
+
+### Reviewing the probable cause statement before an FTA warrant
+
+**Issue FTA Warrant** lists the requirements for the citation. The dialog says to review each case before you sign, and to check each case before you save.
+
+The **Sworn Complaint** row shows whether the complaint is satisfied, with **View Complaint**. The **Sworn Probable Cause Statement** row shows the officer's statement status. Before the jurat is executed, that row can read "Submitted by officer — jurat not yet executed." **Review PC Statement** opens **Sworn Probable Cause Statement**.
+
+In that dialog the judge can:
+
+- Check **Execute the probable cause statement jurat with this warrant**, then choose **Execute PC Statement Jurat**.
+- Record a paper statement with **The officer swore this probable cause statement on paper**, including **Affiant (Officer)**, **Sworn Date**, and **Oath Administered By**, then **Record PC Statement On Paper**.
+- Choose **SEND BACK FOR REVISION**, enter the **Revision reason for officer**, and choose **CONFIRM SEND BACK**.
+
+After the jurat is executed, the statement dialog says "Satisfied — PC statement jurat executed," and the checklist row reads "Sworn Probable Cause Statement: Satisfied — PC statement jurat executed."
+
+A missing sworn complaint still blocks an FTA warrant. The acknowledgment checkbox is "I acknowledge the missing/unverified items and override to issue this warrant." **Add Warrant Fee** is on the same dialog.
+
+![Issue FTA Warrant checklist with the sworn complaint and probable cause statement rows](../.gitbook/assets/court-issue-fta-warrant-review.png)
+
+![Sworn Probable Cause Statement dialog with a revision reason ready to send back](../.gitbook/assets/court-issue-fta-warrant-send-back.png)
+
+![Execute PC Statement Jurat checked on the sworn probable cause statement](../.gitbook/assets/court-execute-pc-statement-jurat.png)
+
+![Issue FTA Warrant checklist after the probable cause statement jurat is executed](../.gitbook/assets/court-issue-fta-warrant-pc-satisfied.png)
 
 Cross-agency handoff: [Journey — Court warrant to LE service](../getting-started/journeys/court-warrant-to-le-service.md).
 

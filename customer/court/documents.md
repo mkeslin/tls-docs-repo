@@ -20,9 +20,37 @@ Many work-queue print actions stay disabled until every row on the page has a sh
 
 ## Printing from a case action
 
-On a court that has not turned on Court V2, a form the defendant signs (the plea, a time-payment application, or an extension request) can be printed before you save. It does not block Save. Every other form prints after the save succeeds. The dialog lists those forms as a document table and opens the PDF in the viewer. The same forms stay on the row print menu for the state the case is in. A single **Plea Form** replaces the older by-mail and in-person plea forms everywhere. Retired forms remain attached to older records for history, but they no longer appear in print menus, dialogs, Documents, or sample forms.
+A form the defendant signs (the plea, a time-payment application, or an extension request) can be printed before you save. It does not block Save. Every other form prints after the save succeeds. The dialog lists those forms as a document table and opens the PDF in the viewer. The same forms stay on the row print menu for the state the case is in. A single **Plea Form** replaces the older by-mail and in-person plea forms everywhere. Retired forms remain attached to older records for history, but they no longer appear in print menus, dialogs, Documents, or sample forms.
 
 The sworn complaint card opens the complaint in the viewer. When the court issues warrants, the officer's probable cause statement is stored as a PDF on the citation and on the case. Recording a sworn complaint with a PDF scan puts that scan on the timeline.
+
+## Officer probable cause statement
+
+When the court issues warrants, the officer can complete a probable cause statement after the citation is issued. On the officer dashboard **Mobile Citations** list, a printed or issued citation shows **ADD PC STATEMENT**. That button opens **PC Statement — Citation** with one tab per offense.
+
+Each offense tab lists **Elements of the offense** and the statute link. The statement starts from the citation and offense data. **REFRESH** regenerates the statement from the current citation and offense data.
+
+If the statement still has a placeholder in brackets, the dialog says how many placeholders still need to be replaced before submit, and **SUBMIT** stays unavailable. When every placeholder is filled, it says **All placeholders are filled in.**
+
+The officer checks "I swear or affirm that the facts stated in this probable cause statement are true and correct." The footer has **PRINT**, **CLOSE**, **SAVE DRAFT**, and **SUBMIT**. After submit, the statement is locked for court review: "This PC statement has been submitted and is locked for court review."
+
+If the judge sends the statement back, the officer's dashboard task reopens and the dialog shows **Returned by judge for revision:** followed by the reason. The offense tab shows **Revision Needed**. The officer revises the statement and submits it again.
+
+After the judge executes the probable cause statement jurat, the final PDF is stored on the court violation and on the citation. On the court violation **Attachments** tab, that file is listed as **PC Statement - Final**.
+
+![Mobile Citations list with ADD PC STATEMENT on a printed citation](../.gitbook/assets/court-pc-statement-mobile-list.png)
+
+![PC Statement dialog with offense tabs, elements of the offense, and the oath](../.gitbook/assets/court-pc-statement-dialog.png)
+
+![PC Statement dialog when a placeholder in brackets still needs to be replaced](../.gitbook/assets/court-pc-statement-placeholder.png)
+
+![Submitted PC statement locked for court review](../.gitbook/assets/court-pc-statement-submitted.png)
+
+![Officer dashboard tasks requesting a PC statement](../.gitbook/assets/court-pc-statement-officer-tasks.png)
+
+![PC Statement dialog showing the judge's return reason](../.gitbook/assets/court-pc-statement-returned-for-revision.png)
+
+![Court violation Attachments tab with PC Statement - Final](../.gitbook/assets/court-pc-statement-case-attachments.png)
 
 ---
 

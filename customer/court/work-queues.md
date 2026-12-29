@@ -46,6 +46,26 @@ Names in your environment may vary slightly; these are the usual work areas:
 | **Complaint jurat needed** | Officer-signed complaint on file, case already past New, court jurat not yet executed | Batch **Execute Complaint Jurat** (does not change case state) |
 | **Payment — accept new** | Payments awaiting court acceptance | Accept (or correct) pending payments |
 
+## Complaint Jurat Needed
+
+**Complaint Jurat Needed** lists cases that already have an officer-signed complaint, are already past **New**, and still need the court jurat. Executing the jurat stores the court-signed complaint. It does not change the case state.
+
+If more cases have become eligible since the work area was saved, the queue shows a count such as **2 eligible** and **ADD TO WORK AREA**. Confirm that prompt to add them. They do not join the saved session on their own.
+
+Use the row action for one case, or **BATCH EXECUTE COMPLAINT JURAT** for the work area.
+
+On a single case, **Execute Complaint Jurat** shows the same certification used on **Proceed to Pre-Plea**. When the officer's probable cause statement is submitted, the notice says signing the jurat will execute it for both the Sworn Complaint and the Officer's Probable Cause Statement, and **View Probable Cause Statement** is available. **EXECUTE COMPLAINT JURAT** stays unavailable until the certification is checked.
+
+The batch dialog lists the cases in the work area. Its notice says: "For each case marked below, signing the jurat will execute the jurat for both the Sworn Complaint and the Officer's Probable Cause Statement. For the other cases, it will execute the jurat for the Sworn Complaint." A marked row shows **Officer's Probable Cause Statement will also be signed**.
+
+A row stays in the work area until you choose **FINISH & CLEAR WORK AREA**. **CLOSE & KEEP WORK AREA** leaves the session in place.
+
+![Complaint Jurat Needed with eligible cases waiting to be added to the work area](../.gitbook/assets/court-complaint-jurat-needed.png)
+
+![Execute Complaint Jurat for one case, with the notice that both documents will be signed](../.gitbook/assets/court-execute-complaint-jurat.png)
+
+![Batch Execute Complaint Jurat, with rows marked that the officer's probable cause statement will also be signed](../.gitbook/assets/court-batch-execute-complaint-jurat.png)
+
 ## How to work a queue
 
 1. Open **Work queues** from Court Violations.

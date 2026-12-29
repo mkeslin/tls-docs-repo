@@ -34,6 +34,23 @@ Use that queue to:
 4. Run **Proceed to Pre-Plea** to move the case to **Pre-plea**.
 5. Transfer or void when the case should not proceed in your court.
 
+## Signing the jurat on Proceed to Pre-Plea
+
+**Proceed to Pre-Plea** opens a dialog titled **Proceed to Pre-Plea**. The dialog says it moves the case to Pre-Plea with the appearance date you enter and executes the sworn complaint jurat.
+
+Under **Sworn Complaint**, the clerk can open **View Complaint**. The certification reads: "I certify that I am authorized to execute this jurat and authorize applying my signature and the court seal to this sworn complaint."
+
+The notice under that certification depends on the officer's probable cause statement:
+
+- If the officer has already submitted the probable cause statement, the notice says: "Signing the jurat will execute the jurat for both the Sworn Complaint and the Officer's Probable Cause Statement." **View Sworn Complaint** and **View Probable Cause Statement** are both available.
+- If the officer has not submitted it, the notice says: "Signing the jurat will execute the jurat for the Sworn Complaint." Only **View Sworn Complaint** is shown.
+
+The appearance date is shown on the dialog. **Save** moves the case to Pre-Plea. Checking the certification is optional for moving the case: a case can move to Pre-Plea with the jurat left unchecked, and that complaint stays unsigned until a clerk executes the jurat later, including from **Complaint Jurat Needed**.
+
+![Proceed to Pre-Plea when signing the jurat also signs the officer's probable cause statement](../.gitbook/assets/court-proceed-to-preplea-sign-jurat.png)
+
+![Proceed to Pre-Plea when signing the jurat signs only the sworn complaint](../.gitbook/assets/court-proceed-to-preplea-complaint-jurat.png)
+
 **Stop facts stay on the case:** Citation import copies alleged speed, posted limit, workers present, construction zone, and school zone onto the case once. Clerks can correct those facts on the case without changing what the officer issued on the citation. Fines, program eligibility, and court documents read the case.
 
 Do not leave large backlogs in New without a plan — activated cases are what appear on the active docket and calendar workflows.
