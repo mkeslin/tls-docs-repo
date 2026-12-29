@@ -1,10 +1,6 @@
 # DPS Conviction Report
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export reports](images/import-export-ibrs.png)
+![Create DPS Conviction Report form with Agency and Report Week fields, Catch up multiple weeks turned off, and Create and View History buttons](../.gitbook/assets/statutory-dps-create.png)
 
 Weekly DPS-style conviction reporting pack for court agencies (Sunday–Saturday week).
 
@@ -17,6 +13,9 @@ Thin Line Software Support configures **DPS Conviction Location Code** and **DPS
 1. Open **Import/Export** → **DPS Conviction Report**.
 2. Select the agency and **Report Week (Sun–Sat)**, then click **Create**. The week list shows the latest **8** weeks. Typical clerk workflow: generate on **Monday** for the prior week; the file is **due Tuesday**.
 3. To file several missed weeks in one file, turn on **Catch up multiple weeks**, then choose **First week (Sun–Sat)** and **Last week (Sun–Sat)**. The catch-up lists show the latest **52** weeks. One file covers every Sun–Sat week in the selected span, up to **26** weeks. The due date is the Tuesday after the last Saturday.
+
+   ![DPS Conviction Report with Catch up multiple weeks turned on, showing First week and Last week fields](../.gitbook/assets/statutory-dps-catch-up.png)
+
 4. Open the report and review **Number of Errors** and the **DPS submission validation** column. If the source data changed, correct it and click **Rebuild**.
 5. From **Download**, choose:
    - **Flat Text File** — the fixed-width .txt file to submit to DPS.

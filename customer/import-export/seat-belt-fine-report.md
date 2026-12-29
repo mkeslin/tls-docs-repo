@@ -1,9 +1,5 @@
 # Child Safety Seat and Seat Belt Fines
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Comptroller form **40-138**. Half of the base fines collected on child safety seat and child seat belt cases is due to the state.
 
 ## What the report includes
@@ -18,6 +14,8 @@ Comptroller form **40-138**. Half of the base fines collected on child safety se
 The year is the court agency's fiscal year. Set **Fiscal Year Start Month** under **Admin → Agency & Module Settings → General → Fiscal Year**. October is the default. **Fiscal Year Ending** lists the five most recent fiscal years that have ended. The report is due **30 days after the fiscal year ends**.
 
 ## Create and post
+
+![Create Child Safety Seat and Seat Belt Fines Report form with Agency and Fiscal Year Ending fields, filing due date, and Create and View History buttons](../.gitbook/assets/statutory-seat-belt-create.png)
 
 1. Open **Import/Export** → **Seat Belt Fine Report**.
 2. Select the fiscal year in **Fiscal Year Ending**, then click **Create**.

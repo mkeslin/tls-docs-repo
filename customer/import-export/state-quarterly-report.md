@@ -1,10 +1,6 @@
 # State Quarterly Report
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export reports](images/import-export-ibrs.png)
+![Create State Quarterly Report form with Agency, Report Year, and Report Quarter fields, and Create and View History buttons](../.gitbook/assets/statutory-state-quarterly-create.png)
 
 Texas Comptroller quarterly fee and cost report, form **CD40-144**. The report covers calendar quarters **Q1 (January–March)**, **Q2 (April–June)**, **Q3 (July–September)**, and **Q4 (October–December)**, and is due **30 days after the end of the quarter**.
 

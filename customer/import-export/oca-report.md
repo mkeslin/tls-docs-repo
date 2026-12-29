@@ -1,10 +1,6 @@
 # OCA Report
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export reports](images/import-export-ibrs.png)
+![Create OCA Report form with Agency, Report Year, and Report Month fields, and Create and View History buttons](../.gitbook/assets/statutory-oca-create.png)
 
 Monthly Office of Court Administration (OCA) report of court activity. The report is due on the **20th of the following month**.
 
