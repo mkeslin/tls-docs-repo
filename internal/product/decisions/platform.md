@@ -11,6 +11,8 @@ Big-picture summary of product decisions outside Court and criminal trespass. So
 - **Court issues warrants** decides whether a citation filed in a court needs the officer's probable cause statement. See [Court decisions](court.md#warrants-probable-cause-and-sworn-complaints).
 - **Probable cause** is one sworn statement per offense, prefilled from a 43-entry Class C catalog. The sworn statement is saved as a PDF on the citation.
 - **Racial profiling questions** on an issued citation can still be edited by a user who can modify citations. The rest of the issued citation stays locked.
+- **Texas 2027 racial profiling (6.6.6 and later).** The agency-local event date selects the rules: events before January 1, 2027 keep the 2026 rules, and later events use 2027 capture on citations and traffic-related incident arrestees. Driver demographics come from the person when that person was the driver; otherwise, separate driver demographics are required. A record marked as already recorded skips duplicate entry.
+- **Citation issue checks.** On desktop, the citation is validated before any certification dialog opens. The check does not issue or save the citation, and a failed check stops the officer before certification.
 - **Mobile citation** does not show the Officer Certification heading; swearing happens in the probable cause dialog.
 
 ## Reports and printing
@@ -19,6 +21,8 @@ Big-picture summary of product decisions outside Court and criminal trespass. So
 - **One switch for converted reports.** A system setting chooses the engine for reports that exist in both versions. It defaults to on, which prints the Razor version. Turning it off prints the QuestPDF version. Search grid prints and court legal documents stay on QuestPDF.
 - **One report design.** Converted QuestPDF reports share one design: header, footer, sections, field grids, and tables. The shared footer shows the gray company wordmark, with "Printed by", the date and time, and the page count on the right.
 - **Public call sheet** leaves off the call phone. The full call sheet and dispatch notes still include it.
+- **Racial profiling summary by year.** Summary reports must stay within one calendar year, and search filters follow the selected Event Date range. The 2026 summary keeps its frozen SQL stored procedure and views in `ThinLine.API/ThinLine.Data.Store/Sql/RacialProfiling/`. The 2027 report is a separate Draft 2027 QuestPDF summary covering motor-vehicle-stop citations and traffic-related incident arrestees. Its total stops exclude draft citations, draft incidents, and already-recorded records, and the PDF lists those exclusion counts and prints dates in the agency time zone.
+- **2027 racial profiling database change.** The 6.6.6 migration `20261218122408_AddRacialProfiling2027CaptureFields` adds the driver and already-recorded fields to `RacialProfilings` and seeds the new 2027 search reasons, leaving existing codes unchanged.
 - **Police blotter** includes arrests for the selected agency and calls that a unit from that agency responded to.
 - **Attachment preview** shows images as JPEG based on the file contents, whatever the file name says. Downloads return the original file.
 

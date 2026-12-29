@@ -26,14 +26,15 @@ When the citation is complete:
 1. Open the citation detail.
 2. Open the **Workflow** button (shows current status, e.g. **DRAFT**).
 3. Choose **Mark as Issued** (wording may match your `_WFC` transition description).
-4. If you are the **citing officer**, confirm the certify / issue prompt.
-5. Status becomes **ISSUED**. The citation stays locked afterward, except the racial profiling questions. A user who can modify citations can still correct those questions. The person recorded at issue stays locked. The court copy of the citation stays read-only.
+4. The citation is checked for missing or invalid information. If the check fails, fix the problems listed in **Citation Validation** and choose **Mark as Issued** again. The certification prompt does not open until the citation passes.
+5. If you are the **citing officer**, confirm the certify / issue prompt, such as **Officer Certification**. Confirming issues the citation.
+6. Status becomes **ISSUED**. The citation stays locked afterward, except the racial profiling questions. A user who can modify citations can still correct those questions. The person recorded at issue stays locked. The court copy of the citation stays read-only.
 
 ![Citation detail header after ISSUED](images/citation-detail-header-issued.png)
 
 Issuing typically enables official printouts and allows court handoff paths that require an issued citation.
 
-Only issue when person, offenses, and required RP / location data meet your agency’s checklist. Failures surface in a **Citation Validation** dialog — fix the listed items and try again.
+Before issuing, make sure the person, offenses, and required racial profiling and location data meet your agency’s checklist. Starting with version 6.6.6, these checks run before the certification prompt, so you can fix problems before certifying the citation.
 
 ### Citing officer rule
 

@@ -19,6 +19,9 @@ Fix source records **before** Create / Rebuild / Download. Exports do not invent
 - [ ] Citations (and related stops) have required RP fields completed
 - [ ] Officers trained on [Citations — Racial profiling](../rms/citations/racial-profiling.md)
 - [ ] Date range matches the submission period
+- [ ] For events in 2027 or later, the driver question is answered and the driver's race, ethnicity, and gender are recorded, unless the stop is marked as already recorded
+- [ ] For a 2027 summary, citations are issued and traffic-related incidents are no longer drafts; drafts are excluded from the total stop count
+- [ ] Each summary report covers a single calendar year (see [Racial profiling](racial-profiling.md))
 
 ## DPS Conviction / OCA / State Quarterly
 

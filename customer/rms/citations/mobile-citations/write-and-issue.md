@@ -92,6 +92,8 @@ For motor vehicle–style tickets, complete Stop Information (race/ethnicity kno
 
 This is the mobile equivalent of the RMS [Racial Profiling](../racial-profiling.md) tab.
 
+For stops on or after January 1, 2027 (in your agency's time zone), answer **Was the violator the driver?** If the violator was not the driver, complete **Driver Race**, **Driver Ethnicity**, and **Driver Gender**. If the stop was already recorded, select **RP already recorded on another citation/arrest from this stop**. Earlier stops keep the 2026 choices. See [Texas 2027 racial profiling rules](../racial-profiling.md#texas-2027-racial-profiling-rules).
+
 ### Court note and signature
 
 ![Mobile citation — Signature, certification, Issue](../images/mobile-citation-certify-issue.png)
