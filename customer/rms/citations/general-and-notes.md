@@ -9,8 +9,6 @@ Header and stop details on the citation **General** tab.
 1. Open a citation from [Search](search.md) or after [Add](add.md).
 2. Select the **General** tab (first tab on detail for **DRAFT** / **ISSUED** records).
 
-**SYNCED** mobile imports use the [Mobile Citation Import](mobile-citations/import-synced.md) stepper instead of these tabs until import finishes.
-
 ## Typical General fields
 
 Exact fields depend on citation type and agency settings. Common groups:
@@ -20,7 +18,7 @@ Exact fields depend on citation type and agency settings. Common groups:
 | **Identity of the ticket** | Citation number, citation type, citing officer, cited date/time |
 | **Court / appearance** | Court facility, county, appearance / initial appearance date |
 | **Stop / vehicle context** | CMV, speed, zone, insurance, and related stop fields when shown |
-| **Location** | Stop / violation location (also completed during Person & Vehicle or mobile import) |
+| **Location** | Stop / violation location (also completed during Person & Vehicle) |
 
 Complete required fields before issuing. Incomplete court or appearance data can block clean court handoff later.
 

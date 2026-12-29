@@ -10,7 +10,7 @@ Citation workflow status and how a ticket becomes official.
 |--------|---------|
 | **DRAFT** | Desktop citation still being completed |
 | **ISSUED** | Citing officer has certified / issued the citation |
-| **SYNCED** | Mobile citation waiting for RMS import (see [Import SYNCED](mobile-citations/import-synced.md)) |
+| **SYNCED** | Mobile citation received by RMS; contact Thin Line Support if a citation remains in this status |
 | **MOBILE-DRAFT** / **MOBILE-ISSUED** | Mobile-side statuses before or as part of sync |
 
 Exact labels come from your agency’s workflow codes (`_WFC`).

@@ -1,8 +1,8 @@
 # Mobile citations
 
-**Mobile Citations** is Thin Line’s officer-facing ticket product: write and **Issue** a citation from Dashboard, sync it to RMS, then (when needed) finish **Mobile Citation Import** so masters and court handoff are clean.
+**Mobile Citations** is Thin Line’s officer-facing ticket product: write and **Issue** a citation from Dashboard and sync it to RMS.
 
-This is a different path from desktop [Add a citation](../add.md). Mobile drafts live on the device/browser until Issue succeeds; RMS then receives a **SYNCED** (or fully issued) citation for records follow-up.
+This is a different path from desktop [Add a citation](../add.md). Mobile drafts live on the device/browser until Issue succeeds; RMS then receives the citation.
 
 ![Dashboard Mobile Citations showing the empty In-Progress and Printed/Issued lists, the Add button, and Used Storage](../../../.gitbook/assets/rms-mobile-citations-list.png)
 
@@ -11,8 +11,8 @@ This is a different path from desktop [Add a citation](../add.md). Mobile drafts
 | Role | Work | Guide |
 |------|------|-------|
 | **Officer** | Create drafts, complete the ticket, **Issue**, print/download, **Sync Now** if needed | [Write and issue](write-and-issue.md) · [List, sync, and offline](list-sync-and-offline.md) |
-| **Records / supervisor** | Clear **SYNCED** import backlog; print from RMS | [Import SYNCED into RMS](import-synced.md) |
-| **Trainer** | End-to-end stop → Issue → import → court | [Citations workshop](../../../training/citations-workshop.md) |
+| **Records / supervisor** | Search for and print mobile citations from RMS | [Search citations](../search.md) · [Print and attachments](../print-and-attachments.md) |
+| **Trainer** | End-to-end stop → Issue → court | [Citations workshop](../../../training/citations-workshop.md) |
 
 ## What you need
 
@@ -27,9 +27,7 @@ This is a different path from desktop [Add a citation](../add.md). Mobile drafts
 flowchart LR
   A[Dashboard] --> B[Mobile draft<br/>local TEMP-#]
   B --> C[Issue]
-  C --> D[RMS citation<br/>SYNCED]
-  D --> E[Mobile Citation Import]
-  E --> F[Normal RMS citation<br/>DRAFT / ISSUED]
+  C --> F[RMS citation<br/>DRAFT / ISSUED]
   F --> G[Court handoff]
 ```
 
@@ -37,8 +35,7 @@ flowchart LR
 2. **Add** a draft — number is temporary (**TEMP-…**) until Issue assigns the real number.  
 3. Complete the ticket sections and **Issue** (see [Write and issue](write-and-issue.md)).  
 4. On success, the ticket appears under **Printed/Issued**; use **Go to Citation** for the RMS record.  
-5. Records staff complete [Import SYNCED](import-synced.md) when the RMS status is **SYNCED**.  
-6. Continue [Draft to Issued](../draft-to-issued.md) / [Citation to court](../citation-to-court.md) per agency rules.
+5. Continue [Draft to Issued](../draft-to-issued.md) / [Citation to court](../citation-to-court.md) per agency rules.
 
 ## Topics in this guide
 
@@ -46,7 +43,6 @@ flowchart LR
 |-------|----------------|
 | [Write and issue](write-and-issue.md) | Officer create, fields, validation, Preview, Issue |
 | [List, sync, and offline](list-sync-and-offline.md) | In-Progress / Printed-Issued, Sync Now, storage, failures |
-| [Import SYNCED into RMS](import-synced.md) | Records import stepper after mobile sync |
 
 ## Related
 

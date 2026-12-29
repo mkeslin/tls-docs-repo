@@ -23,7 +23,7 @@ Labels come from your agency’s `_WFC` workflow codes. In product UI they appea
 |--------|---------|
 | **DRAFT** | Desktop (or unfinished) citation still being completed |
 | **ISSUED** | Citing officer certified / issued the citation |
-| **SYNCED** | Mobile citation waiting for RMS **Mobile Citation Import** |
+| **SYNCED** | Mobile citation received by RMS; contact Thin Line Support if a citation remains in this status |
 | **MOBILE-DRAFT** / **MOBILE-ISSUED** | Mobile-side statuses before or during sync |
 
 Always prefer these labels in training materials so they match Search results and the Workflow button.
@@ -33,7 +33,7 @@ Always prefer these labels in training materials so they match Search results an
 | Role | Typical work |
 |------|----------------|
 | **Officer** | Add or mobile-issue citations; complete tabs; Mark as Issued; print |
-| **Records** | Finish drafts; clear **SYNCED** import backlog; print / attachments |
+| **Records** | Finish drafts; print / attachments |
 | **Supervisor** | Review; **Reset for Edit** when allowed; correct without duplicate numbers |
 | **Trainer** | Workshop path from Search → Issue → Court handoff |
 
@@ -57,8 +57,7 @@ Always prefer these labels in training materials so they match Search results an
 1. [Mobile citations](mobile-citations/README.md) → **Add** a draft.  
 2. [Write and issue](mobile-citations/write-and-issue.md) — complete sections → **Issue**.  
 3. If sync fails, [Sync Now](mobile-citations/list-sync-and-offline.md).  
-4. Records: [Import SYNCED](mobile-citations/import-synced.md) when the RMS status is **SYNCED**.  
-5. [Citation to court](citation-to-court.md) when Court is used.
+4. [Citation to court](citation-to-court.md) when Court is used.
 
 ## Topics in this guide
 
@@ -72,10 +71,10 @@ Always prefer these labels in training materials so they match Search results an
 | [Racial profiling](racial-profiling.md) | Stop demographic / RP data |
 | [Draft to Issued](draft-to-issued.md) | Mark as Issued; Reset for Edit |
 | [Print and attachments](print-and-attachments.md) | PDFs, files, history |
-| [Mobile citations](mobile-citations/README.md) | Officer Issue on Dashboard; Sync Now; SYNCED import |
+| [Mobile citations](mobile-citations/README.md) | Officer Issue on Dashboard; Sync Now |
 | [Citation to court](citation-to-court.md) | How citations become court violations |
 
-## Detail tabs (after import)
+## Detail tabs
 
 On a normal **DRAFT** / **ISSUED** citation (not **SYNCED**), detail uses these tabs:
 

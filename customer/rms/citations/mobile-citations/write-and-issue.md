@@ -113,7 +113,7 @@ If sync fails partway through, the local ticket moves to a **needs sync** state 
 
 ## After Issue in RMS
 
-RMS receives the citation (often **SYNCED** until records finish [import](import-synced.md)). Desktop **Mark as Issued** is a separate path for citations created in the Citations module — mobile Issue already runs the officer certify/print pipeline.
+RMS receives the citation. If its status remains **SYNCED**, contact Thin Line Support. Desktop **Mark as Issued** is a separate path for citations created in the Citations module — mobile Issue already runs the officer certify/print pipeline.
 
 ## Tips
 
@@ -125,6 +125,5 @@ RMS receives the citation (often **SYNCED** until records finish [import](import
 ## Related
 
 - [List, sync, and offline](list-sync-and-offline.md)
-- [Import SYNCED into RMS](import-synced.md)
 - [Offenses and warnings](../offenses-and-warnings.md)
 - [Racial profiling](../racial-profiling.md)

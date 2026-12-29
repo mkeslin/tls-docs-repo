@@ -28,7 +28,7 @@ Run the search, then open a row to the citation **detail** page.
 
 ### Workflow tip
 
-The Workflow dropdown commonly lists **DRAFT** and **ISSUED**. Mobile import backlog (**SYNCED**) may not appear in that short list — use **Source = Mobile**, citation number, or an unfiltered search when hunting for **SYNCED** rows. See [Import SYNCED](mobile-citations/import-synced.md).
+The Workflow dropdown commonly lists **DRAFT** and **ISSUED**. **SYNCED** citations may not appear in that short list — use **Source = Mobile**, citation number, or an unfiltered search when looking for **SYNCED** rows.
 
 ## Results grid
 

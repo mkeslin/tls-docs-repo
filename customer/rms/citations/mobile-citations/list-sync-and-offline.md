@@ -55,7 +55,7 @@ Tickets that have been issued or are waiting to finish syncing to RMS.
 | Needs sync | **Sync Now** available after a failed or partial Issue |
 | Issued locally | **Printed/Issued**; **Go to Citation** when RMS has the record |
 
-RMS workflow labels (**SYNCED**, **ISSUED**, **DRAFT**) appear on the server record after sync — see [Import SYNCED](import-synced.md).
+RMS workflow labels (**SYNCED**, **ISSUED**, **DRAFT**) appear on the server record after sync.
 
 ## Sync Now
 
@@ -76,11 +76,10 @@ When Issue (or a prior sync) does not finish:
 ## Tips
 
 - Train officers: **one stop → one TEMP draft → Issue or Sync Now** — never “fix” a failed sync by adding a second ticket with a made-up number.  
-- Records staff clear **SYNCED** in RMS; officers clear **Sync Now** on the device.  
+- Officers clear **Sync Now** on the device. If the RMS record remains **SYNCED**, contact Thin Line Support.  
 - Full support tools (Sync Debug, Analyze/Import OCR) are not part of everyday officer workflow.
 
 ## Related
 
 - [Write and issue](write-and-issue.md)
-- [Import SYNCED into RMS](import-synced.md)
 - [Search citations](../search.md)

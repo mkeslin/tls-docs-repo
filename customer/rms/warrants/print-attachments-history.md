@@ -22,7 +22,6 @@ The **History** tab shows an audit-style timeline of changes and events on the w
 
 - Re-print after status or service changes so paper matches the system.
 - Attach the signed return when your agency keeps electronic copies.
-- [Warrant Map](warrant-map.md) requires the **Warrant Map** access permission granted to your user account.
 
 ## Related
 
