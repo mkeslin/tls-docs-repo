@@ -26,7 +26,7 @@ The Accounting rail appears only when you have accounting access **and** your cu
 - Staff who sync and reconcile Stripe payouts and charge disputes
 - Staff who run bond refund disbursements and deposit exports
 - Staff who run court refund disbursement batches after fee corrections or overpayments
-- Administrators who maintain fee schedules (accounts are mostly view-only)
+- Administrators who review accounts, fees, and fee schedules (these screens are view-only)
 
 ## Topics in this guide
 
@@ -35,6 +35,8 @@ The Accounting rail appears only when you have accounting access **and** your cu
 | [From Court payments](from-court-payments.md) | How Apply / Accept feed Accounting |
 | [Dashboard](dashboard.md) | Accounting dashboard overview |
 | [Deposit batches](deposit-batches.md) | Create & Post, void, exports |
+| [GL Export Queue](deposit-batches.md#gl-export-queue) | Download City GL exports and track handoff and reconciliation with the city |
+| [Remittance Allocation Reconciliation](#remittance-allocation-reconciliation) | Review posted accounting entries for remittance fees |
 | [Revenue allocation](revenue-allocation.md) | Trust → revenue by fee codes |
 | [Online payments and payouts](online-payments-and-payouts.md) | Payment ledger, payout batches, sync |
 | [Reconciliation and disputes](reconciliation-and-disputes.md) | Payment/payout reconcile, charge disputes |
@@ -42,7 +44,9 @@ The Accounting rail appears only when you have accounting access **and** your cu
 | [Court refund disbursement](court-refunds.md) | Create Refund Due on cases; pay refund dues by check batch |
 | [Accounts, fees, and plans](accounts-fees-and-plans.md) | Chart view, fees/schedules, transaction sets, plans |
 
-**Remittance Allocation Reconciliation** appears under Accounting when remittance / State Quarterly workflows are in use — see [State Quarterly Report](../import-export/state-quarterly-report.md).
+## Remittance Allocation Reconciliation
+
+Open **Accounting** → **Remittance Allocation Reconciliation** to review posted general ledger (GL) entries for remittance fees and check them for differences. You can review any differences before adjustments are posted. For related reporting, see [State Quarterly Report](../import-export/state-quarterly-report.md).
 
 **Not for agency day-to-day use:** Payment Cleanup and transaction-set reverse/reallocate tools are Thin Line Support only — do not rely on them in training.
 

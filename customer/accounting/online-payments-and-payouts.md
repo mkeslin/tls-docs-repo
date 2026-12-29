@@ -21,13 +21,14 @@ Ledger rows are typically created automatically when online payments flow throug
 1. Open **Accounting** → **Payout Batch**.
 2. Search payout batches that represent Stripe payouts to the agency bank.
 3. Use **Create Payout Batches** when your process requires creating from ledger activity.
-4. Use **Sync Stripe Payouts** with a lookback window (for example 1–90 days) when a webhook was missed and payouts did not appear.
+4. Under **Sync Stripe Payouts**, set **Lookback Days** (1–90) and choose **Sync Payouts** when payouts did not appear or their status needs refreshing.
+5. Under **Sync Transfer Reversals**, set **Lookback Days** (1–90) and choose **Sync Reversals** to check for reversals and flag affected payout batches.
 
-Filter for issues-only views when your screen offers that option during troubleshooting.
+Use the **ISSUES ONLY** filter to show only payout batches with problems, such as failed or canceled payouts and reversals.
 
 ## Tips
 
-- Sync is a recovery tool — if payouts normally appear overnight, investigate Connect/webhook health with Thin Line when sync is constantly required.
+- Sync is a recovery tool — if payouts normally appear overnight, review online payout delivery with Thin Line Support when sync is constantly required.
 - Pair payout research with [Reconciliation and disputes](reconciliation-and-disputes.md).
 
 ## Related

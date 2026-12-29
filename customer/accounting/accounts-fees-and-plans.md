@@ -11,7 +11,7 @@ Configuration and inquiry screens used by court finance.
 ## Accounts
 
 1. Open **Accounting** → **Accounts**.
-2. Review account number, description, type, normal balance, balance, and fee associations.
+2. Review account number, description, **Type Description**, normal balance, balance, and fee associations.
 3. Expand an account to see fee codes and allocated %.
 
 Agency users typically **view** the chart here. Structural chart changes are coordinated with Thin Line — do not expect full self-service add/edit in every build.
@@ -20,13 +20,11 @@ Agency users typically **view** the chart here. Structural chart changes are coo
 
 1. Open **Accounting** → **Fees & Schedules**.
 2. Use tabs **Fees**, **Schedules**, and **Versions** as shown.
-3. **Add Fee** / edit only under your agency’s approved ordinance and fee-schedule process.
+3. Review the information on each tab. **Fees**, **Schedules**, and **Versions** are **view-only** in version 6.7.
 
 Fee allocation percentages drive [Revenue allocation](revenue-allocation.md).
 
-Product builds may include shared **TLS_*** helper fees (for example deferred disposition, driver safety course, and compliance-dismissal subtypes). Court screens prefer those helpers when assessing program or dismissal fees and still accept common legacy aliases your agency already uses.
-
-Schedule versions should associate **State Consolidated Fee (SCF)** (and related remittance fees) without a duplicate Court Cost (**CF**) link cloned from older SCF schedule rows. Product migrations remove those erroneous associations so new assessments do not double-count CF alongside SCF.
+If your agency needs to add or change a fee or fee schedule, contact Thin Line Support.
 
 ## Transaction Sets
 

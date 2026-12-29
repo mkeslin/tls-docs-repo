@@ -8,14 +8,23 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 1. Open **Accounting** from the left rail (court agency + accounting access).
 2. Choose **Dashboard**.
-3. Use the summary for the selected date to see close-out posture (pending work, day status — as your build shows).
+3. Review current pending activity on the **Processing** tab, or open **History** to see posted batches.
 4. Drill into **Deposit Batch**, **Revenue Allocation**, or other menu items to act.
+
+## Processing and History
+
+- **Processing** shows current pending activity and the batches posted today. Review the **Deposit Payments** and **Credit Card Payments** cards here.
+- **History** lists posted batches under **Posted Batches**. From each row you can open the payment report or batch detail report, or download the City GL export.
+
+At the top of **Processing**, the **Status** chip and its accompanying message show the current state. The chip can show **Ready to Post**, **Waiting on Card Payout**, **Mismatch Detected**, **Posted**, **No Batches**, or **Pending**.
+
+On **Deposit Payments**, **Deposit Batch** and **Revenue Allocation** also show their own status chips.
 
 The dashboard is an overview. **Create & Post Batches** from here (or from Deposit / Revenue Allocation search) posts the deposit and its matching revenue allocation as one step. If the allocation cannot post, the deposit is rolled back too — you will not be left with a posted deposit and no allocation.
 
-## Card payments
+## Credit Card Payments
 
-From the dashboard you can open **card payments** for the selected day (and related deposit-batch transactions) to see how online card items allocated. Use this to reconcile Stripe / card activity against the day’s deposit without leaving the dashboard.
+The **Credit Card Payments** card on **Processing** shows card payouts that are not yet posted or completed, including their status. When card payments are waiting for a payout, select the **"$X still pending"** link (for example, **$125.00 still pending**) to open **Card Payments Awaiting Payout** and see those card payments.
 
 ## Batch detail reports
 
@@ -23,7 +32,7 @@ Deposit and settlement batch cards can download a **batch detail** PDF for the s
 
 ## Deposit tender breakdown
 
-Deposit batch cards show a **tender matrix** (cash, checks, money orders, and other) with amounts and counts for payments, collections, and bonds. Use it to reconcile what landed in the day’s deposit before Create & Post.
+On the **Deposit Payments** card, deposit batches show a **tender matrix** (cash, checks, money orders, and other) with amounts and counts for payments, collections, and bonds. Use it to reconcile what landed in the day’s deposit before Create & Post.
 
 ## Deposit vs revenue mismatch
 

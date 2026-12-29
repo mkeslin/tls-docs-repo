@@ -13,7 +13,7 @@ How money on a court case becomes work in Accounting.
 1. Open the court violation ([Court](../court/README.md)).
 2. On **Accounting**, use **Apply Payment/Credit** for money collected outside Thin Line — amount, method, date.
 3. The payment updates the case balance and sits **pending acceptance**; it does **not** create general ledger lines or join deposit/revenue batches at apply time.
-4. Accept from the payment acceptance work queue (**Payment - Accept New** / **Batch Accept Payments** as your agency uses).
+4. Accept from the payment acceptance work queue (**Payment - Accept New**). To accept multiple selected payments together, use **Batch Accept Payment**.
 5. Issue the **final receipt** only after acceptance.
 
 **Access:** Apply Payment/Credit on Accounting is Thin Line **full support** on current builds. In-person and online citation payment flows (when enabled) remain the day-to-day collection paths for agency cashiers.

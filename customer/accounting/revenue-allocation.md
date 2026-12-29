@@ -27,7 +27,7 @@ Empty pending means there is nothing waiting to allocate — confirm deposits an
 
 ## Search and void
 
-Search by status and dates as on the deposit screen. **Void Batch** (with **Void Reason**) reverses when your process requires it.
+Search by status and dates as on the deposit screen. **Void Batch** is **Thin Line Support only** and reverses a batch; **Void Reason** is required. Clerks cannot void batches. If a posted batch must be voided, contact Thin Line Support.
 
 ## Tips
 
