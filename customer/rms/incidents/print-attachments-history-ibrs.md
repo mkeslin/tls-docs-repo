@@ -1,10 +1,6 @@
 # Print, attachments, history, and IBRS
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Incident detail](images/rms-incident-detail.png)
+![General tab of a draft incident showing the synopsis, location, incident details, and internal note](../../.gitbook/assets/rms-incident-general.png)
 
 Reports, files, audit history, and state reporting readiness.
 
@@ -32,6 +28,8 @@ Use History when reconstructing who approved a version or when a batch was sent.
 | **Validate** incident | Detail toolbar |
 | Build / send IBRS batches | **Import/Export → IBRS** (authorized roles) |
 | Review past activity | History / IBRS history views |
+
+![Offenses tab showing a completed Burglary of Building offense with its penal code and Report to IBRS setting](../../.gitbook/assets/rms-incident-offenses.png)
 
 UI language is primarily **IBRS**; some permission names still say NIBRS. Follow your state and agency submission calendar.
 

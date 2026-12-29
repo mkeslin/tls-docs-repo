@@ -1,6 +1,6 @@
 # Journey: Law enforcement — stop to report
 
-![Incident report](images/rms-incident-detail.png)
+![General tab of a draft incident showing the synopsis, location, incident details, and internal note](../../.gitbook/assets/rms-incident-general.png)
 
 From a traffic stop or call for service through records, evidence, and (when applicable) court.
 

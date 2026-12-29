@@ -1,10 +1,6 @@
 # Property and evidence
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Incident detail](images/rms-incident-detail.png)
+![Property tab showing a stolen laptop linked to an offense and an evidence record](../../.gitbook/assets/rms-incident-property.png)
 
 Property on the incident and links to Evidence room records.
 
@@ -17,6 +13,8 @@ Complete property lines that IBRS or your policy requires for the offenses on th
 ## Evidence tab
 
 Open **Evidence** for evidence numbers / items associated to the incident. Day-to-day evidence room inventory, custody, and audit live primarily in the **Evidence (EVI)** module; the incident tab connects the case to those items.
+
+![Evidence tab of an approved incident showing a linked evidence item, its transfer status, and custody](../../.gitbook/assets/rms-incident-evidence.png)
 
 | Where | Use |
 |-------|-----|

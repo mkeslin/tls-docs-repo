@@ -1,16 +1,14 @@
 # Arrests and affidavit
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Arrest Search](images/rms-incident-arrest-search.png)
+![Arrest Search results listing arrest dates, arrest numbers, arrest types, arrestees, offenses, and arresting officers](../../.gitbook/assets/rms-arrest-search.png)
 
 Arrest information, Arrest Search, and suspect arrest affidavits.
 
 ## Arrest information (arrestee)
 
 On an involved person with an **Arrestee** (or equivalent arrest) role, complete arrest fields such as:
+
+![Involved tab showing a victim, a suspect, and an arrestee linked to the incident offense](../../.gitbook/assets/rms-incident-involved.png)
 
 | Field | Meaning |
 |-------|---------|

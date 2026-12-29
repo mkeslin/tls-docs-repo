@@ -1,10 +1,6 @@
 # Workflow, versions, and approval
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Incident detail](images/rms-incident-detail.png)
+![General tab of a draft incident showing the synopsis, location, incident details, and internal note](../../.gitbook/assets/rms-incident-general.png)
 
 How incident drafts become approved reports and supplements.
 
@@ -21,6 +17,8 @@ Exact workflow codes (`_WFS`) and who may approve depend on your agency.
 ## Versions / supplements
 
 The header **Versions** control shows supplements of the incident. Supervisory **workflow** actions typically:
+
+![Narratives tab of an approved incident showing one primary narrative and two supplemental narratives](../../.gitbook/assets/rms-incident-narratives.png)
 
 1. Lock or approve the current draft content into a version
 2. Create a new editable version when further changes are needed

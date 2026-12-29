@@ -1,10 +1,6 @@
 # From incident property
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Evidence](images/rms-evidence-detail.png)
+![Property tab showing a stolen laptop linked to an offense and an evidence record](../../.gitbook/assets/rms-incident-property.png)
 
 How incident **Property** relates to **Evidence**, and when to take property into custody.
 

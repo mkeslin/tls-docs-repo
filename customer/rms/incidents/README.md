@@ -1,10 +1,6 @@
 # Incidents
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Incident detail](images/rms-incident-detail.png)
+![Incident Search with the Incidents menu and a list of incidents showing reported date, offense, case status, workflow, primary officer, and follow-up](../../.gitbook/assets/rms-incident-search.png)
 
 Customer guides for the **Incidents (INC)** module — creating and managing law-enforcement incident reports in Thin Line RMS, including involved persons, arrests, property/evidence links, workflow approval, and IBRS validation.
 
@@ -27,6 +23,8 @@ An **incident** is the primary investigative / case report record: what happened
 ## Incident detail tabs
 
 The incident detail page has these tabs: **General**, **Narratives**, **Offenses**, **Involved**, **Vehicles**, **Property**, **Evidence**, **Attachments**, and **History**. Use **Vehicles** to record vehicles involved in the incident. Some tabs depend on your permissions and the version of the incident you are viewing.
+
+![Vehicles tab showing a vehicle with its color, VIN, and license plate](../../.gitbook/assets/rms-incident-vehicles.png)
 
 ## Topics in this guide
 

@@ -1,10 +1,6 @@
 # Narratives and offenses
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Incident detail](images/rms-incident-detail.png)
+![Narratives tab of an approved incident showing one primary narrative and two supplemental narratives](../../.gitbook/assets/rms-incident-narratives.png)
 
 Writing the report narrative and recording offenses on the incident.
 
@@ -20,6 +16,8 @@ Open the **Narratives** tab to add or edit narrative sections your agency uses (
 ## Offenses
 
 Open the **Offenses** tab to add offense lines for the case.
+
+![Offenses tab showing a completed Burglary of Building offense with its penal code and Report to IBRS setting](../../.gitbook/assets/rms-incident-offenses.png)
 
 | Concept | Meaning |
 |---------|---------|

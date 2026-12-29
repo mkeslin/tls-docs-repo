@@ -1,10 +1,6 @@
 # Add evidence wizard
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Evidence detail](images/rms-evidence-detail.png)
+![Add Property and Evidence dialog overview showing the options to add property, add property and take it into custody, or take existing property into custody as evidence](../../.gitbook/assets/rms-add-property-evidence-wizard.png)
 
 Creating evidence from an incident using the property / evidence stepper.
 
