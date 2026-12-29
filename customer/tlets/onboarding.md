@@ -30,4 +30,3 @@ This page replaces the earlier TLETS interface application stub. It describes th
 - [TLETS overview](README.md)
 - [TAC administration](tac-admin.md)
 - [Direct LETS queries](direct-lets-queries.md)
-- [Implementation](../implementation/README.md)

@@ -46,5 +46,4 @@ All session outlines: [Training home](../README.md).
 ## Related
 
 - [Getting started](../../getting-started/README.md)
-- [Implementation](../../implementation/README.md)
 - [Support](../../support/README.md)

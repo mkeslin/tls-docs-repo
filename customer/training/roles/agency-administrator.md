@@ -38,4 +38,3 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 ## Related
 
 - [Admin](../../admin/README.md)
-- [Implementation](../../implementation/README.md)

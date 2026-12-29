@@ -53,6 +53,5 @@ Opening **Users, Roles, & Claims** asks you to verify your identity again before
 
 - [Navigating Thin Line](../getting-started/application-shell.md)
 - [Master records](../getting-started/master-records/README.md)
-- [Implementation](../implementation/README.md)
 - [Admin workshop](../training/admin-workshop.md)
 - [Support](../support/README.md)

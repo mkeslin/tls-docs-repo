@@ -13,7 +13,6 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 | [Getting started](getting-started/README.md) | Logging in, navigating the application, Dashboard, and shared master records |
 | [Training](training/README.md) | Role-based onboarding paths and module workshops |
 | [Admin](admin/README.md) | Users, officers, agencies, codes, offenses, and agency settings |
-| [Implementation](implementation/README.md) | Kickoff checklists, configuration workbooks, and go-live readiness |
 | [Support](support/README.md) | Contacting support, submitting tickets, remote assistance, and troubleshooting |
 
 ## CAD

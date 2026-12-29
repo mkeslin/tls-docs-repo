@@ -33,6 +33,5 @@ Orientation for new Thin Line users: how to sign in, find your way around the ap
 ## Related
 
 - [Admin](../admin/README.md) — users, codes, agency settings
-- [Implementation](../implementation/README.md) — kickoff and workbooks
 - [Support](../support/README.md) — how to get help
 - [Training](../training/README.md) — curricula and workshops
