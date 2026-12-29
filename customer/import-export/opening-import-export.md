@@ -16,9 +16,14 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 |-----------|--------|
 | **IBRS** | IBRS / NIBRS report access (+ incidents context) |
 | **Racial Profiling** | Racial profiling report access |
-| **DPS Conviction / OCA / State Quarterly** | Court access + court violation report claim |
+| [**DPS Conviction Report**](dps-conviction-report.md) | Court enabled + **Rms.CourtViolation.Report** |
+| [**OCA Report**](oca-report.md) | Court enabled + **Rms.CourtViolation.Report** |
+| [**State Quarterly Report**](state-quarterly-report.md) | Court enabled + **Rms.CourtViolation.Report** |
+| [**Seat Belt Fine Report**](seat-belt-fine-report.md) | Court enabled + **Rms.CourtViolation.Report** |
 
 You may see only a subset of the menu.
+
+Creating, changing, and downloading court statutory reports also requires **Rms.CourtViolation.Modify**. Cancelling a DPS Conviction, OCA, or State Quarterly report is Thin Line Support only. Users with **Rms.CourtViolation.Modify** can Cancel a draft or Void a posted Seat Belt Fine Report. See [Court Statutory Reporting](court-statutory-reporting.md) for an overview.
 
 ## Related
 

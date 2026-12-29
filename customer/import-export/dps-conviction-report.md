@@ -10,27 +10,30 @@ Weekly DPS-style conviction reporting pack for court agencies (Sunday–Saturday
 
 ## Prerequisites
 
-Agency Admin must have DPS conviction reporting configured (location code and submission file name token). If you see **DPS conviction reporting is not configured…**, stop and escalate to your administrator / Thin Line — you cannot create a valid file until setup is complete.
+Thin Line Software Support configures **DPS Conviction Location Code** and **DPS Conviction File Name Court Token** under **Admin → Agency → Court Reporting**. If you see "DPS conviction reporting is not configured for this court.", contact Thin Line Software Support. You cannot create a valid file until setup is complete.
 
 ## Create and download
 
 1. Open **Import/Export** → **DPS Conviction Report**.
-2. **Create** — agency and **Report Week (Sun–Sat)**. Typical clerk workflow: generate on **Monday** for the prior week; the file is **due Tuesday**.
-3. To file several missed weeks in one file, turn on **Catch up multiple weeks**, then choose **First week** and **Last week**. One file covers every Sun–Sat week in that span, up to **26** weeks. The due date is the Tuesday after the last Saturday. The week list goes back about a year while catch-up is on.
-4. Open the report → **Rebuild** if source data changed.
-5. **Download** the file and submit per DPS instructions.
-6. Use **View History** for prior periods.
+2. Select the agency and **Report Week (Sun–Sat)**, then click **Create**. The week list shows the latest **8** weeks. Typical clerk workflow: generate on **Monday** for the prior week; the file is **due Tuesday**.
+3. To file several missed weeks in one file, turn on **Catch up multiple weeks**, then choose **First week (Sun–Sat)** and **Last week (Sun–Sat)**. The catch-up lists show the latest **52** weeks. One file covers every Sun–Sat week in the selected span, up to **26** weeks. The due date is the Tuesday after the last Saturday.
+4. Open the report and review **Number of Errors** and the **DPS submission validation** column. If the source data changed, correct it and click **Rebuild**.
+5. From **Download**, choose:
+   - **Flat Text File** — the fixed-width .txt file to submit to DPS.
+   - **PDF Report** — a readable copy of the report.
+6. Submit the **Flat Text File** per DPS instructions, then click **Mark Complete**.
+7. Use **View History** for prior periods.
 
-You can have only one unposted report open. Close that submission before creating another. A report you already completed for the same week does not block a new one.
+If an open report already exists, the page opens directly to that report and hides **Create** until the report is completed. You can have only one open report at a time. A report you already completed for the same week does not block a new one. Cancelling a DPS Conviction Report is **Thin Line Support only**.
 
-Court Violations → **Reporting Status** also shows whether the current DPS week is on track — see [Court — Reports](../court/reports.md). A catch-up file counts for every week it includes. To inspect a week or a catch-up span **without** creating a file, use the **DPS conviction** preview card on Court Violations → **Reports** (the same **Catch up multiple weeks** control).
+Court Violations → **Reporting Status** also shows whether the current DPS week is on track — see [Court — Reports](../court/reports.md). A catch-up file counts for every week it includes. To inspect a week or a catch-up span **without** creating a file, go to **Court Violations** → **Reports** → **Periodic reporting** → **Refresh** → **Open** on the **DPS Conviction Report** card (the same **Catch up multiple weeks** control).
 
 ## Data quality
 
-Conviction / disposition completeness on court violations for the week drives the file — see [Data quality checklist](data-quality-checklist.md) and [Court — Reports](../court/reports.md).
+Conviction / disposition completeness on court violations for the week drives the file — see [Data quality checklist](data-quality-checklist.md).
 
 ## Related
 
 - [OCA Report](oca-report.md)
 - [State Quarterly Report](state-quarterly-report.md)
-- [Court — Reporting Status](../court/reports.md)
+- [Court Statutory Reporting](court-statutory-reporting.md)
