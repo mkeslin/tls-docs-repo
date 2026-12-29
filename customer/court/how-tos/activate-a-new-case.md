@@ -1,10 +1,6 @@
 # Activate a new case
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![New case ready for activation](../images/court-violation-detail-new.png)
+![New case drawer on the Review tab](../../.gitbook/assets/court-new-case-review-tab.png)
 
 ## Goal
 
@@ -19,15 +15,17 @@ Review a newly created court violation and move it to **Pre-plea** with a first 
 ## Steps
 
 1. Open **Court Violations**.
-2. Open **Work queues** → **New case review**, or search for the violation number.
-3. Open the case.
-4. Confirm defendant name, offense, and citation link.
-5. Set the first **appearance** date on the case before you continue. **Proceed to Pre-Plea** stays blocked with "Appearance date is required" until that date is saved. The dialog can change a date that is already on the case. It does not collect the first one.
+2. On **Dashboard**, under **Work Areas - Clerk** → **Intake & New Cases**, open **New Case Review**. You can also search for the violation number in **Violations**.
+3. Select the violation number to open the case drawer. New cases open with the **REVIEW** tab first.
+4. On **REVIEW**, confirm the offense, fees, and stop conditions. On **CITATION DETAILS**, confirm the defendant and citation.
+5. Set the first **Appearance Date** on the case before you continue. **Proceed to Pre-Plea** stays blocked with "Appearance date is required" until that date is saved. The dialog can change a date that is already on the case. It does not collect the first one.
 6. Confirm the case can leave New. New Case Review marks each check on the row. **Proceed to Pre-Plea** stays blocked when:
    - The effective fine is $0. The fine is the filed complaint amount when one is set, otherwise the offense mapping. The message names the offense and tells you to set the fine on the mapping. A speeding table that finds a band above $0 is not this block. Child-safety and other fee lines are not part of the fine.
    - Both speeds are on a speeding case and no band matches (the alleged speed is not above the posted limit). The message names both speeds. Fix the speeds on the case. A missing speed is its own check, not the $0-fine check.
-7. Choose **Proceed to Pre-Plea**. A batch skips a blocked row and moves the others. The result lists each skipped case.
-8. Confirm the case left New Case Review and appears on **Calendar** for the appearance date.
+7. In **New Case Review**, open the row's **Actions** (⋯) menu and choose **Proceed to Pre-Plea**. For several cases, use **BATCH PROCEED TO PRE-PLEA**, which applies to every case in the work area. A batch skips a blocked row and moves the others. The result lists each skipped case.
+8. Confirm the case's procedural state is **PRE-PLEA** and that it appears on **Calendar** for the appearance date. The row remains in the work area until you choose **FINISH & CLEAR WORK AREA**. To return to the same work area later, choose **CLOSE & KEEP WORK AREA**.
+
+![New Case Review Actions menu showing Proceed to Pre-Plea](../../.gitbook/assets/court-new-case-review-actions.png)
 
 ## Sign the jurat in the Proceed to Pre-Plea dialog
 
@@ -48,7 +46,7 @@ If the case should not proceed in your court, use **Transfer** or **Void** per a
 
 ## Speeds and stop facts
 
-Citation import copies alleged speed, posted limit, workers present, construction zone, and school zone onto the case once. After that, the case keeps its own copy. Correcting them on the case does not change the citation. Program eligibility, the speeding fine, and **Proceed to Pre-Plea** read the case.
+Citation import copies alleged speed, posted limit, workers present, construction zone, and school zone onto the case once. After that, the case keeps its own copy, which is shown on the **REVIEW** tab. Correcting them on the case does not change the citation. Program eligibility, the speeding fine, and **Proceed to Pre-Plea** read the case.
 
 ## Expected result
 

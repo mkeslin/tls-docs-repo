@@ -1,16 +1,12 @@
 # Court
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+![Court dashboard and left navigation](../.gitbook/assets/court-dashboard.png)
 
-![Court dashboard](images/court-dashboard.png)
-
-Customer guides for **Court Violations** — Thin Line’s municipal court module for processing citation-based cases from intake through disposition, payments, compliance, and reporting.
+Customer guides for **Court**, shown in the application as **Court Violations** — Thin Line’s municipal court module for processing citation-based cases from intake through disposition, payments, compliance, and reporting.
 
 ## What Court Violations is
 
-A **court violation** is the primary case record in Court. Most cases begin from a law-enforcement **citation** (one citation can produce one or more court violations). Clerks and judges move each case through a **procedural state** (for example Pre-plea, Convicted, or FTA) using actions on the case, while **work queues** surface the cases that need attention today.
+A **court violation** is the primary case record in Court. Most cases begin from a law-enforcement **citation** (one citation can produce one or more court violations). Clerks and judges move each case through a **procedural state** (for example Pre-plea, Convicted, or FTA) using actions on the case, while the **work areas** on the **Dashboard** surface the cases that need attention today.
 
 Court Violations is not a general civil case-management system. It is built for municipal / justice-court style traffic and ordinance workflows: pleas, judgment, court programs, failure to appear, bonds, payments, payment plans, and Texas reporting packs.
 
@@ -33,7 +29,7 @@ Court Violations is not a general civil case-management system. It is built for 
 | Topic | When to use it |
 |-------|----------------|
 | [Getting around](getting-around.md) | Dashboard, search, calendar, and case detail layout |
-| [Create and import cases](create-and-import.md) | Activate cases from citations, add, or import |
+| [Create and import cases](create-and-import.md) | Find source citations and review new cases |
 | [Case lifecycle](case-lifecycle.md) | Procedural states and how cases move |
 | [Pleas and judgment](pleas-and-judgment.md) | Guilty / no contest / not guilty, judgment, dismiss, transfer |
 | [Court programs](court-programs.md) | Deferred disposition / diversion-style programs |
@@ -41,7 +37,7 @@ Court Violations is not a general civil case-management system. It is built for 
 | [FTA, warrants, and bonds](fta-warrants-bonds.md) | Missed appearances, warrants, and bond handling |
 | [Payments](payments.md) | Apply payment, court acceptance, receipts |
 | [Payment plans](payment-plans.md) | Installment plans and missed payments |
-| [Work queues](work-queues.md) | What each queue means and typical next steps |
+| [Work queues](work-queues.md) | Dashboard work areas, what each one means, and typical next steps |
 | [Documents and forms](documents.md) | Court PDFs: notices, judgments, warrants, programs, and where each is printed |
 | [Reports](reports.md) | Clerk operational rosters, Reporting Status, and OCA / DPS / State Quarterly packs |
 

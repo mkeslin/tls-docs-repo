@@ -1,12 +1,6 @@
 # Create and import cases
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 How court violations enter the system and become active court work.
-
-![Court citation search](images/court-citation-search.png)
 
 ## How cases usually start
 
@@ -16,23 +10,32 @@ Typical path:
 
 1. Citation exists in Thin Line (or is imported) — see [Citation to court](../rms/citations/citation-to-court.md).
 2. Court violation record(s) are created for the court agency.
-3. Clerk reviews the new case and **activates** it into the active court flow (commonly moving from **New** to **Pre-plea** with a first appearance date).
+3. New cases appear in **New Case Review** on the **Dashboard**, under **Work Areas - Clerk** → **Intake & New Cases**.
+4. Clerk reviews the new case and **activates** it into the active court flow (commonly moving from **New** to **Pre-plea** with a first appearance date).
 
 Step-by-step for clerks: [Activate a new case](how-tos/activate-a-new-case.md).
 
+## Find source citations
+
+Open **Citations** in the left navigation to see the citations written to your court. The list shows **Citation #**, **Agency**, **Type**, **Cited Date**, **Offense**, **Violations**, **Warnings**, and **Citing Officer**. Expand the filter bar to narrow the list.
+
+![Citations list in Court](../.gitbook/assets/court-citations.png)
+
 ## New Case Review
 
-New cases often appear in a **New Case Review** work queue (and as **New** on search).
+Open **Dashboard** → **Work Areas - Clerk** → **Intake & New Cases** → **New Case Review**. You can also find new cases in **Violations** by filtering for the **New** procedural state.
 
-![New case ready for activation](images/court-violation-detail-new.png)
+![New Case Review work area with Overview expanded](../.gitbook/assets/court-new-case-review-overview.png)
 
-Use that queue to:
+Use that work area to:
 
-1. Open the case and confirm defendant, offense, and citation link.
-2. Set or confirm the first **appearance** date (and time if your court uses it). An appearance date is required before **Proceed to Pre-Plea** can start.
+1. Select the violation number to open the case drawer. On **REVIEW**, check the offense, **Date of Birth**, **Appearance Date**, speed and stop conditions, and fees. On **CITATION DETAILS**, confirm the defendant and citation.
+2. Set or confirm the first **Appearance Date** (and time if your court uses it). An appearance date is required before **Proceed to Pre-Plea** can start.
 3. Clear any readiness blocks flagged on New Case Review: a **$0 fine** blocks **Proceed to Pre-Plea**, and a missing or invalid speed on a speeding offense is flagged as its own check.
-4. Run **Proceed to Pre-Plea** to move the case to **Pre-plea**.
+4. Open the row's **Actions** (⋯) menu and choose **Proceed to Pre-Plea** to move the case to **Pre-plea**. To move several cases, use **BATCH PROCEED TO PRE-PLEA**.
 5. Transfer or void when the case should not proceed in your court.
+
+![New case drawer on the Review tab](../.gitbook/assets/court-new-case-review-tab.png)
 
 ## Signing the jurat on Proceed to Pre-Plea
 
@@ -55,27 +58,13 @@ The appearance date is shown on the dialog. **Save** moves the case to Pre-Plea.
 
 Do not leave large backlogs in New without a plan — activated cases are what appear on the active docket and calendar workflows.
 
-## Add a court violation
+## File a complaint
 
-When your role allows it, you can **add** a court violation manually from Court Violations → **Add**.
+If your agency has complaint filing enabled, **File Complaint** appears on **Violations** (**Court Violation Search**). Use it to docket a sworn complaint that did not start as a citation. If you do not see **File Complaint**, contact Thin Line Software support.
 
-![Add court violation](images/court-violation-add.png)
+## Conversions and bulk intake
 
-Use this when a case must be entered without the usual citation path. Typical fields to complete:
-
-| Area | What to enter |
-|------|----------------|
-| Defendant | Search/select the master person (prefer existing masters) |
-| Offense | Court-mapped offense |
-| Citation / case numbers | Per agency numbering rules |
-| Appearance | First setting if known |
-| Agency / court | Confirm you are in the correct court agency |
-
-Follow your agency’s policy for when manual add is allowed versus citation import.
-
-## Import
-
-Agencies that receive batches of court cases (for example during conversion or bulk intake) may use Court Violations → **Import**. File formats and column mappings are agency-specific; coordinate with Thin Line during onboarding or conversion. After import, work the same **New Case Review** steps as for citation-created cases.
+If your agency needs to bring in a large number of existing court cases, for example during a conversion, contact Thin Line Software during onboarding or conversion. After those cases are added, work the same **New Case Review** steps as for citation-created cases.
 
 ## After create / activate
 

@@ -1,10 +1,6 @@
 # Case lifecycle
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Judgment / convicted case](images/court-judgment.png)
+![Case drawer showing workflow status, procedural state, and court details](../.gitbook/assets/court-case-court-details.png)
 
 How a court violation moves from intake through disposition and compliance.
 
@@ -37,17 +33,23 @@ Exact labels in your environment follow the product UI. Some actions are availab
 
 ## How to move a case
 
-1. Open the court violation.
-2. Review the current state on the Status area.
+1. Open **Violations** and select the case's **Violation #**, or open the case from a **Dashboard** work area. The case opens in a drawer at the bottom of the screen.
+2. Review **Workflow Status** and **Procedural State** on **COURT DETAILS**. New cases show **REVIEW** first instead of **COURT DETAILS**.
 3. Choose an **enabled** action from the action menu.
 4. Complete any required dialog (plea, dates, notes, plan details).
-5. Confirm the new state and that calendar / queue expectations match the outcome.
+5. Confirm the new state and check the **HISTORY** tab. Confirm that the calendar and work areas match the outcome.
 
 If an action is missing or disabled, a **guard** is usually blocking it (active bond rules, payment plan rules, missing appearance date, a $0 fine, missing show-cause date, juvenile rules, and similar). The action stays in the menu so you can read why. Fix the underlying condition rather than forcing a different path.
 
 A work-area action that has already succeeded (complaint jurat, mark failure to comply, mark capias pro fine failure to comply, refer to collections, complete a court program, mark a bond as batched) is gray. Print stays available. Set Show Cause Date is gray once the case has left the state that action belongs to.
 
 The second line under the cited date follows the state: appearance on New and Pre-plea, pre-trial or trial date on those states, compliance on convicted, show cause on failure to appear and a failed program, the capias pro fine hearing on failure to comply, and the program due date on a court program. Warrant states and closed states leave that line blank. The case header still shows the appearance date for failure to appear.
+
+## Track changes in History
+
+![Case history timeline](../.gitbook/assets/court-case-history.png)
+
+The **HISTORY** tab groups events by day, including upcoming dates. Filter the timeline with **Status**, **Financial**, **Documents**, **Schedule**, **Plans**, **Notes**, or **System**, or choose **ALL** or **NONE**. To record a note, type in **Add note...** and choose **ADD NOTE**.
 
 ## Typical happy paths (overview)
 
