@@ -1,6 +1,6 @@
 # Journey: Court payment to accounting
 
-![Accounting dashboard](images/accounting-dashboard.png)
+![In-person citation payment Review & Pay step with payment summary](../../.gitbook/assets/court-in-person-payment-review-and-pay.png)
 
 From a payment on a court case at the window or online through acceptance, deposit, and optional collections.
 

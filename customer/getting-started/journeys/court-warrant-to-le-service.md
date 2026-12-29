@@ -1,6 +1,6 @@
 # Journey: Court warrant to LE service
 
-![Warrant for service](images/rms-warrant-detail.png)
+![Court case in FTA Warrant state with Recall FTA Warrant and Mark Warrant Executed actions](../../.gitbook/assets/court-fta-warrant-procedural-state-menu.png)
 
 How a court-issued FTA or CPF warrant reaches law enforcement for service, and how each side keeps status aligned.
 

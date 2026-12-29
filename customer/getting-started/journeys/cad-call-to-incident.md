@@ -1,6 +1,6 @@
 # Journey: CAD call to incident
 
-![Live CAD](images/cad-live-console.png)
+![Live CAD board with units, calls, and the call sheet panel](../../.gitbook/assets/cad-live-board.png)
 
 From a live call for service through unit response and into an RMS incident report.
 
