@@ -10,7 +10,7 @@ Use **CAD Records → Dispatcher Notes** to find past dispatcher notes for revie
    - **Created Date**: **ALL**, **TODAY**, **WEEK**, **MONTH**, **YEAR**, or a **From** and **To** date range
 4. Review **Created On**, **Created By**, **Unit #**, and **Note**.
 
-![CAD Records, Dispatcher Notes search](images/cad-dispatcher-notes.png)
+![CAD Records, Dispatcher Notes search](../../.gitbook/assets/cad-records-dispatcher-notes.png)
 
 Notes entered on a call stay with that call, so you can also review them on the call sheet in [Search and print call sheets](call-sheets.md). To add notes on live CAD, see [Dispatcher notes](../dispatcher-notes.md).
 

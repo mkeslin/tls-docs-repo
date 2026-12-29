@@ -23,11 +23,13 @@ When your agency maintains duty assignment codes, a unit can also carry a **Duty
 
 ## CAD Settings → Units
 
-CAD administrators can select the **CAD Settings** gear icon on the Units panel to open the **CAD Settings** dialog, which has **Agencies**, **Units**, and **Call Templates** tabs. Open **CAD Settings → Units** to maintain the unit roster, including creating and editing units. Day-to-day dispatchers usually do not need this.
+CAD administrators can select the **CAD Settings** gear icon at the top right of the **Units** panel to open the **CAD Settings** dialog, which has **Agencies**, **Units**, and **Call Templates** tabs. Open **CAD Settings → Units** to maintain the unit roster, including creating and editing units. Day-to-day dispatchers usually do not need this.
 
 ## Call Templates
 
 CAD administrators can manage call templates in the **CAD Settings → Call Templates** tab or under **Admin → CAD → Call Templates**.
+
+![CAD Settings dialog open on the Call Templates tab, showing the ON VIEW and TRAFFIC STOP templates](../.gitbook/assets/cad-settings-call-templates.png)
 
 1. Select **Add template**, or select **Edit template** next to an existing template.
 2. Enter a **Template name** and choose a **Call type**.
