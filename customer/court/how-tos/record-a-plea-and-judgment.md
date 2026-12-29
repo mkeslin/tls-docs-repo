@@ -1,18 +1,14 @@
 # Record a plea and judgment
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Plea on court case](../images/court-pleas-judgment.png)
+![PRE-PLEA menu with Enter Plea](../../.gitbook/assets/court-pre-plea-menu.png)
 
 ## Goal
 
-Enter a plea on a Pre-plea case, then enter judgment when the court convicts (or hand off to a court program instead).
+Enter a plea on a Pre-plea case, then enter judgment when the court convicts (or grant a court program instead).
 
 ## Prerequisites
 
-- Case in **Pre-plea** (activated) — Violations search shows **PRE-PLEA** on the row state control
+- Case in **Pre-plea** (activated) — **Violations** shows **PRE-PLEA** in the case row's **Procedural State** column
 - Modify rights on Court Violations
 - Court order / judge direction for the plea and disposition
 
@@ -20,33 +16,41 @@ Enter a plea on a Pre-plea case, then enter judgment when the court convicts (or
 
 <!-- scenario: court-preplea-enter-plea-nco -->
 
-1. Open the court violation (or open the **PRE-PLEA** state menu on Violations search).
-2. Choose **Enter plea** (or **Change plea** if a plea already exists).
-3. Select the plea:
-   - **Guilty** or **No contest** → typically post-plea, pre-judgment
-   - **Not guilty** → typically pre-trial (set pre-trial / trial dates as prompted)
-4. Complete any required appearance or scheduling fields in the dialog.
-5. Save / confirm.
+1. Open **Court Violations** → **Violations** and find the case, or open the case's work area from the Dashboard.
+2. In the case row, choose **PRE-PLEA** in the **Procedural State** column, then choose **Enter Plea**.
+3. If the defendant needs to sign before you save, print the **PLEA FORM** for the **Violator** from **Print Before Saving**.
+4. Choose the **Plea**:
+   - **Guilty** or **No contest** → **POST-PLEA PRE-JUDGMENT**
+   - **Not guilty** → Pre-trial
+5. Check the **Plea Date** and change it if needed.
+6. Add a **Note** if needed.
+7. Select **I confirm this plea is accurate and authorized.** and choose **SAVE**.
+
+![Enter Plea dialog](../../.gitbook/assets/court-enter-plea-dialog.png)
 
 <!-- scenario: court-preplea-enter-plea-cancel -->
-If you open **Enter plea** by mistake, choose **Cancel** — the case stays in Pre-plea and no plea is stored.
+If you open **Enter Plea** by mistake, choose **CANCEL** — the case stays in Pre-plea and no plea is stored.
 
 ## Steps — judgment
 
-When the court enters judgment (after guilty / no contest, or after a guilty verdict):
+When the court enters judgment after a guilty or no contest plea:
 
-1. Open the case.
-2. Choose **Enter judgment**.
-3. Complete judgment details required by the dialog (fines, costs, compliance as applicable).
-4. Confirm the case moves to **Convicted** (or your court’s post-judgment state).
+1. Find the case in **Violations** or its work area.
+2. In the case row, choose **POST-PLEA PRE-JUDGMENT** in the **Procedural State** column, then choose **Enter Judgment - Guilty/No Contest**.
+3. Answer the ability-to-pay question with **CAN PAY NOW**, **PAYMENT PLAN (INSTALLMENTS)**, **COMMUNITY SERVICE**, or **WAIVE (IN FULL OR IN PART)**. Add details in **Note (optional)** if needed.
+4. Check the **Judgment Date** and add a **Note** if needed.
+5. Review the details, select **I confirm the judgment details are correct.**, and choose **SAVE**.
+6. Confirm the case moves to **Convicted** (or your court’s post-judgment state).
 
-![Judgment / convicted case](../images/court-judgment.png)
+![Enter Judgment - Guilty/No Contest dialog](../../.gitbook/assets/court-enter-judgment-dialog.png)
 
-If the court grants deferred disposition / a program instead of judgment, stop here and follow [Grant a court program](grant-a-court-program.md).
+A saved judgment can only be undone by vacating it or granting a new trial.
+
+If the court grants deferred disposition or another program instead of judgment, stop here and follow [Grant a court program](grant-a-court-program.md).
 
 ## Expected result
 
-- Plea is stored on the case.
+- The plea is stored on the case and can be reviewed on the case drawer's **COURT DETAILS** tab.
 - After judgment, the case is **Convicted** and ready for payments, plans, or compliance work.
 
 ## Related

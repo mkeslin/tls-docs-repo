@@ -1,48 +1,67 @@
 # Pleas and judgment
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Plea recorded on court case](images/court-pleas-judgment.png)
+![PRE-PLEA Procedural State menu](../.gitbook/assets/court-pre-plea-menu.png)
 
 Recording pleas, judgments, dismissals, transfers, and related disposition actions.
 
 Step-by-step: [Record a plea and judgment](how-tos/record-a-plea-and-judgment.md).
 
+## Where to find plea and judgment actions
+
+Find the case in **Violations** or a Dashboard work area, then choose the case's button in the **Procedural State** column. You can also open this menu from the Calendar **DAY** view. The actions available depend on the case's current state.
+
+Clerks can review the recorded plea and judgment on the case drawer's **COURT DETAILS** tab. For clerks, the **Plea** and **Judgment** fields there are read-only, so record them from the row's **Procedural State** menu.
+
+![Court Details tab showing read-only plea information](../.gitbook/assets/court-court-details-pre-plea.png)
+
 <!-- scenario: court-preplea-menu -->
 ## Actions from Pre-plea
 
-Cases in **Pre-plea** show a procedural-state control (often labeled **PRE-PLEA** on Violations search). Opening it offers actions such as **Enter plea**, **Modify appearance date**, and **Dismiss case** when the product allows them for that case.
+The **PRE-PLEA** menu offers:
+
+- **Enter Plea**, **Modify Appearance Date**, and **Dismiss Case**
+- **Transfer to Another Court**, **Void Citation**, and **Enter Follow-Up Date**
 
 ## Enter a plea
 
 <!-- scenario: court-preplea-enter-plea-nco -->
 
-From **Pre-plea** (and related points where plea change is allowed):
+1. Open the case row's **PRE-PLEA** menu and choose **Enter Plea**.
+2. If needed, use **Print Before Saving** to print the **PLEA FORM** for the **Violator**.
+3. Choose the **Plea**, check the **Plea Date**, and add a **Note** if needed.
+4. Select **I confirm this plea is accurate and authorized.** and choose **SAVE**.
 
-1. Open the court violation (from Violations search or the case itself).
-2. Choose **Enter plea** (or **Change plea** when changing an existing plea).
-3. Record the plea:
-
-| Plea | Typical next state |
+| Plea | Next state |
 |------|--------------------|
 | **Guilty** or **No contest** | Post-plea, pre-judgment |
 | **Not guilty** | Pre-trial |
 
-Appearance and scheduling dates may be required or updated as part of the action, depending on your court’s practice and the dialog. Entering a **Not guilty** plea does not require a tablet or paper signature.
+Dismissals that are specific to the pre-plea stage are no longer available after a plea is recorded. Entering a **Not guilty** plea does not require a tablet or paper signature.
+
+## Actions from Post-plea, pre-judgment
+
+![Violation search result for a case in POST-PLEA PRE-JUDGMENT](../.gitbook/assets/court-search-post-plea-pre-judgment.png)
+
+The **POST-PLEA PRE-JUDGMENT** menu offers **Enter Judgment - Guilty/No Contest**, **Grant Court Program**, **Reject/Withdraw Plea**, **Dismiss Case**, and **Enter Follow-Up Date**.
+
+![POST-PLEA PRE-JUDGMENT Procedural State menu](../.gitbook/assets/court-post-plea-menu.png)
 
 ## Enter judgment
 
-After a guilty or no contest plea (or after a guilty verdict):
+After a guilty or no contest plea:
 
-1. Choose **Enter judgment** (wording may specify guilty / no contest).
-2. Complete judgment details required by the dialog.
-3. The case typically moves to **Convicted**, where fines, compliance orders, and payment plans are handled.
+1. Open the case row's **POST-PLEA PRE-JUDGMENT** menu and choose **Enter Judgment - Guilty/No Contest**.
+2. Answer the ability-to-pay question: whether the defendant can pay the fine and costs now. The options are **CAN PAY NOW**, **PAYMENT PLAN (INSTALLMENTS)**, **COMMUNITY SERVICE**, and **WAIVE (IN FULL OR IN PART)**. Add details in **Note (optional)** if needed.
+3. Check the **Judgment Date** and add a **Note** if needed.
+4. Select **I confirm the judgment details are correct.** and choose **SAVE**.
+
+The case then typically moves to **Convicted**, where fines, compliance orders, and payment plans are handled. Entering judgment starts fines, costs, and payment. A judgment can only be undone by vacating it or granting a new trial.
+
+![Enter Judgment - Guilty/No Contest dialog with ability-to-pay options](../.gitbook/assets/court-enter-judgment-dialog.png)
 
 The printed judgment, including the e-sign copy, keeps the fine and costs that were assessed after a later payment. The e-sign remaining balance is what is still owed.
 
-From post-plea, the court may instead **grant a court program** rather than entering judgment immediately — see [Court programs](court-programs.md).
+From post-plea, the court may instead choose **Grant Court Program** rather than entering judgment immediately — see [Court programs](court-programs.md).
 
 ## Trial track (summary)
 
@@ -60,9 +79,9 @@ From post-plea, the court may instead **grant a court program** rather than ente
 
 | Action | When you typically use it |
 |--------|---------------------------|
-| **Dismiss case** | Court disposes without conviction (rules and fees vary by path) |
-| **Transfer to another court** | Case belongs in a different court |
-| **Void citation** | Citation should not proceed as a live case |
+| **Dismiss Case** | Court disposes without conviction (rules and fees vary by path) |
+| **Transfer to Another Court** | Case belongs in a different court |
+| **Void Citation** | Citation should not proceed as a live case |
 | **Warning** | Warning disposition path when used by your agency |
 
 These actions are only available in states where the product allows them. A case on the capias pro fine / failure to comply track is not dismissed in place. Clear the failure to comply first so the case is convicted again, then vacate the judgment or grant a new trial. Always follow your court’s legal procedures; the software enforces process steps, not legal advice.
@@ -71,7 +90,7 @@ At trial, **Plead guilty**, **Plead no contest**, and **Change plea** to guilty 
 
 ## Reject or withdraw a plea
 
-Use **Reject/withdraw plea** when the plea should not stand. The case generally returns toward **Pre-plea** so a new plea can be entered.
+On a **POST-PLEA PRE-JUDGMENT** case, open the row's **Procedural State** menu and choose **Reject/Withdraw Plea** when the plea should not stand. The case generally returns toward **Pre-plea** so a new plea can be entered.
 
 ## Vacate judgment / appeal
 

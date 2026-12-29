@@ -1,20 +1,20 @@
 # Court documents and forms
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Court Violations generates Texas municipal-court PDFs from the case, following the recodified **Chapter 45A** articles and TMCEC 2026 Forms Book models. Templates can vary by agency letterhead, seal, and judge signature images. **Document Court Hours** is required for a court agency in [Agency settings](../admin/agency-settings.md); any notice that prints court hours will not print until it is set.
 
 State filings (OCA, DPS conviction, State Quarterly) are separate — see [Reports](reports.md).
 
-**How to read the grid**
+## Print a form from a case
 
-| Column | Meaning |
-|--------|---------|
-| **Used?** | Whether clerks use it in a live workflow (**Yes**), it is created automatically, it is Support-only, or it is **not** offered. |
-| **How** | What happens: clerk print, batch print, auto-attach, kiosk signing, electronic warrant issuance, or retired. |
-| **Where** | The screen or queue. **Documents** = case utility drawer → Documents grid (age rules may hide a row). **Sample court forms** = Thin Line Support only (same court forms, sample data; citation copies are not on that page). |
+1. Open the case from **Violations**, **Calendar**, or a Dashboard work area by choosing its **Violation #**.
+2. In the case drawer, choose **DOCUMENTS**.
+3. Find the form in the two-column list and choose **PRINT REPORT** next to it.
+
+![Case drawer Documents tab with a PRINT REPORT button for each form](../.gitbook/assets/court-documents-tab.png)
+
+Each form has its own **PRINT REPORT** button. To print a mailing envelope, scroll to **Envelope** and choose its **PRINT REPORT** button.
+
+![Documents tab scrolled to show Envelope and other court forms](../.gitbook/assets/court-documents-envelope.png)
 
 Many work-queue print actions stay disabled until every row on the page has a show-cause date.
 
@@ -56,11 +56,19 @@ After the judge executes the probable cause statement jurat, the final PDF is st
 
 ## Catalog
 
+**How to read the grid**
+
+| Column | Meaning |
+|--------|---------|
+| **Used?** | Whether clerks use it in a live workflow (**Yes**), it is created automatically, it is Support-only, or it is **not** offered. |
+| **How** | What happens: clerk print, batch print, auto-attach, kiosk signing, electronic warrant issuance, or retired. |
+| **Where** | The screen or queue. **Documents** = case drawer → **DOCUMENTS** tab (age rules may hide a row). **Sample court forms** = Thin Line Support only (same court forms, sample data; citation copies are not on that page). |
+
 | Form | Used? | How | Where |
 |------|-------|-----|-------|
-| **Court violation summary** (Overview) | Yes | Clerk prints a case statement / cover sheet (not OCA). | Case **Print Overview**. Also on Sample court forms. |
-| **Citation Details (Full)** | Yes | Clerk prints the full citation packet from the linked citation. Often auto-attached at intake when a citation PDF can be generated. | Case **Print Citation**; **New Case Review** → Batch Print → Citation Details (Full); Attachments tab when auto-saved. Needs a live citation — **not** on Sample court forms. |
-| **Citation Details (Public)** | Yes | Clerk prints the public citation copy. | Case **Print Citation**. Needs a live citation — **not** on Sample court forms. |
+| **Court violation summary** | Yes | Clerk prints a case statement / cover sheet (not OCA). | Documents; Case **Print Overview**. Also on Sample court forms. |
+| **Citation Details (Full)** | Yes | Clerk prints the full citation packet from the linked citation. Often auto-attached at intake when a citation PDF can be generated. | Documents; Case **Print Citation**; **New Case Review** → Batch Print → Citation Details (Full); Attachments tab when auto-saved. Needs a live citation — **not** on Sample court forms. |
+| **Citation Details (Public)** | Yes | Clerk prints the public citation copy. | Documents; Case **Print Citation**. Needs a live citation — **not** on Sample court forms. |
 | **Citation Details (Court copy)** | Yes | Clerk prints the court-copy citation. | Case **Print Citation**. Needs a live citation — **not** on Sample court forms. |
 | **Envelope** | Yes | Clerk prints a mailing envelope for the defendant. | Documents; **New Case Review** → Batch Print → Envelopes; Sample court forms. |
 | **FTA / missed-appearance address labels** | Yes | Batch-prints Avery-style address labels for mailing notices. Not a single-case Documents item. | **FTA — Missed Appearance**, **Program Failures — Show Cause Required**, **Compliance — Missed Deadline**, and **Compliance — Missed Payment** → Batch Print → Address labels (sheet). **Not** on Documents. |
@@ -73,14 +81,14 @@ After the judge executes the probable cause statement jurat, the final PDF is st
 | **School/Work Excuse** | Yes | Clerk prints an excuse letter for school or work from a court setting. | Documents; Sample court forms. |
 | **FTA 10 Day Notice** | No | Retired. Kept on older records only. | Not offered in the clerk UI. |
 | **Late Notice Letter** | No | Retired. Kept on older records only. | Not offered in the clerk UI. |
-| **Notice Following Plea by Mail** | Yes | Clerk prints the follow-up notice after a mailed plea. | Documents; Sample court forms. |
+| **Plea: Notice Following Plea by Mail** | Yes | Clerk prints the follow-up notice after a mailed plea. | Documents; Sample court forms. |
 | **Plea Form** | Yes | Single plea form replacing the retired **Plea Form (By Mail)** and **Plea Form (In Person)** everywhere. Prints for individual cases, batches on new cases, and supports kiosk signing (defendant chooses plea, signs, and the signed PDF attaches to the case). | Documents; **New Case Review** → Batch Print → Plea Form; kiosk document signing; Sample court forms. |
 | **Plea / no contest at payment** | Yes (automatic) | System attaches the plea PDF when payment records a no-contest (or equivalent) plea. Clerks do not pick this from Documents. | Attachments tab after online or window payment on that path. **Not** on Documents. |
 | **Judgment** | Yes | Clerk prints the judgment; also batched for new-case review. The citation fine stays on the judgment after the case is paid. The e-sign judgment shows assessed fine and costs, and the remaining balance is what is still owed. | Documents; **New Case Review** → Batch Print → Judgments; Sample court forms. |
 | **Judgment Not Guilty (Adult and Juvenile)** | Yes | Clerk prints the not-guilty / acquittal judgment. | Documents; Sample court forms. |
 | **Judgment/Jury Waived Guilty** | Yes | Clerk prints the jury-waived guilty judgment. | Documents; Sample court forms. |
 | **Judgment/Jury Verdict (Juvenile)** | Yes | Clerk prints the juvenile jury-verdict judgment. Hidden unless age at offense is under 17. | Documents (juvenile-at-offense only); Sample court forms. |
-| **Judgment — Alcohol by Minor** | Yes | Clerk prints the alcohol-by-minor judgment. Hidden unless age at offense is under 21. | Documents (under 21 at offense); Sample court forms. |
+| **Judgment - Alcohol by Minor** | Yes | Clerk prints the alcohol-by-minor judgment. Hidden unless age at offense is under 21. | Documents (under 21 at offense); Sample court forms. |
 | **Motion and Order to Dismiss** | Yes | Clerk prints the motion and order to dismiss. | Documents; Sample court forms. |
 | **Dismissal: Compliance Dismissal** | Yes | Clerk prints the compliance-dismissal order (for example after program completion). It stays in the print menu in Pre-Plea, Post-Plea, Pre-Trial, Trial, and Verdict Returned while **Dismiss Case** is still available. | Documents; Sample court forms. |
 | **Jail Credit Addendum** | Yes | Clerk prints jail-credit language. Hidden if under 17 at offense. | Documents (adult only); Sample court forms. |
@@ -97,11 +105,12 @@ After the judge executes the probable cause statement jurat, the final PDF is st
 | **DSC Request Packet** | Yes | Clerk prints the driver safety course request packet. | Documents; Sample court forms. |
 | **DSC Show Cause** | Yes | Clerk prints DSC show cause. Also produced when **Missed Deadline Show Cause** resolves to a DSC condition. | Documents; also via **Program Failures — Show Cause Required** batch (when the unmet condition is DSC); Sample court forms. |
 | **DSC Final Judgment** | Yes | Clerk prints the DSC final judgment. | Documents; Sample court forms. |
-| **DSC Court Order** | No (not in clerk list) | Factory exists internally; clerks do not see it on Documents. Use DSC Request Packet, DSC Show Cause, and DSC Final Judgment instead. | Not on Documents. |
+| **DSC Court Order** | Yes | Clerk prints the driver safety course court order. | Documents. |
 | **Teen Court Request** | Yes | Clerk prints the teen-court request. | Documents; Sample court forms. |
 | **Teen Court Order** | Yes | Clerk prints the teen-court order. | Documents; Sample court forms. |
 | **Teen Court Jury Instructions** | Yes | Clerk prints teen-court jury instructions. | Documents; Sample court forms. |
 | **Teen Court Community Service Referral** | Yes | Clerk prints the teen-court community-service referral. | Documents; Sample court forms. |
+| **Teen Court Final Judgment** | Yes | Clerk prints the teen-court final judgment. | Documents. |
 | **Application for Time Payment, Extension, Community Service, or Waiver** | Yes | Clerk prints the time-payment / extension / community-service / waiver application. | Documents; Sample court forms. See [Payment plans](payment-plans.md). |
 | **Installment Agreement Order** | Yes | Clerk prints the installment-plan order. | Documents; Sample court forms. |
 | **Community Service Order** | Yes | Clerk prints the 2026 community-service order (Article 45A.254). The defendant, fine and costs, judgment date, hours, and due date come from the case when they exist. The eight-hour credit is the court's hourly rate times eight, and it is never less than $150. Choices the case does not store stay blank. | Documents; Sample court forms. |

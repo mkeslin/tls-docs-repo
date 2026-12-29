@@ -1,34 +1,40 @@
 # Grant a court program
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Court program on a case](../images/court-programs.png)
+![Grant Court Program dialog](../../.gitbook/assets/court-grant-court-program-dialog.png)
 
 ## Goal
 
-Grant a deferred disposition / diversion-style **court program** with conditions and due dates.
+Grant a deferred disposition, driver safety course, teen court, or another **court program** with a due date.
 
 ## Prerequisites
 
-- Case on a path that allows granting a program (often after a guilty / no contest style plea, before final judgment)
+- Case in **POST-PLEA PRE-JUDGMENT**, after a guilty or no contest plea
 - Court order authorizing the program
 - Modify rights on Court Violations
 
 ## Steps
 
-1. Open the court violation.
-2. Confirm the plea path is complete (enter plea first if needed — [Record a plea and judgment](record-a-plea-and-judgment.md)).
-3. Choose **Grant court program** (or **Grant deferred disposition** — use the label in your build).
-4. Enter program type, conditions, attorney information if used, and due dates.
-5. Save / confirm.
-6. Use **View/modify court program** later when you only need to edit conditions without changing state.
+1. Open **Court Violations** → **Violations** and find the case, or open the case's work area from the Dashboard.
+2. If the case is still in **PRE-PLEA**, record the plea first — see [Record a plea and judgment](record-a-plea-and-judgment.md).
+3. In the case row, choose **POST-PLEA PRE-JUDGMENT** in the **Procedural State** column, then choose **Grant Court Program**.
+4. Choose the **Plan Type**, such as **PRE-JUDGMENT DIVERSION**.
+
+   ![Grant Court Program dialog with Plan Type options](../../.gitbook/assets/court-grant-court-program-plan-type.png)
+
+5. Choose the **Program Type**, such as **DEFERRED DISPOSITION**, **DRIVER SAFETY COURSE**, **TEEN COURT**, **TOBACCO AWARENESS**, or **ALCOHOL AWARENESS CLASS**. If this list says **No data available**, choose the **Plan Type** first.
+6. Enter the **Due Date**.
+7. Turn on **Add Compliance Order Fee** if the court orders that fee.
+8. Add a **Note** if needed.
+9. Choose **SAVE**. To close the dialog without granting the program, choose **CANCEL**.
+
+## After granting the program
+
+To review or update an active program, choose the **Manage Court Program** clipboard icon next to **COURT PROGRAM** in the case row. Use **ADD PROGRAM** to add a program, or **SATISFY**, **WAIVE**, and **FAIL** on a program row to record its outcome. See [Court programs](../court-programs.md) for completing, failing, or revoking a program.
 
 ## Expected result
 
-- Case is on the court program / compliance track.
-- Condition due dates drive program work queues (missed deadline, ready to close, show cause).
+- The case is in **COURT PROGRAM**.
+- Condition due dates drive program work areas (missed deadline, ready to close, show cause).
 
 ## Related
 
