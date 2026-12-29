@@ -24,7 +24,7 @@
   * [Codes](admin/codes.md)
   * [Offenses](admin/offenses.md)
   * [Agency & Module Settings](admin/agency-settings.md)
-  * [Audit, security, and jobs](admin/audit-security-jobs.md)
+  * [Audit History and Security Log](admin/audit-security-jobs.md)
 * [Implementation](implementation/README.md)
   * [Discovery brief template](implementation/discovery-brief-template.md)
   * [Implementation kickoff agenda](implementation/implementation-kickoff-agenda.md)

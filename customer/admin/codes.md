@@ -4,6 +4,10 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
+{% hint style="info" %}
+**Codes** requires **Super Admin** access. It is not shown to standard agency administrators.
+{% endhint %}
+
 ![Codes](images/admin-codes.png)
 
 Maintain the **code lists** used in dropdowns across Thin Line.
@@ -13,7 +17,7 @@ Maintain the **code lists** used in dropdowns across Thin Line.
 1. Open **Admin**.
 2. Choose **Codes**.
 
-You need the codes-administration claim.
+You need Super Admin access.
 
 ## Code groups
 

@@ -24,7 +24,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 | Codes & offenses | 30 | [Codes](../admin/codes.md) · [Offenses](../admin/offenses.md) | Add or activate a safe test code; find an offense |
 | Agency settings | 20 | [Agency & Module Settings](../admin/agency-settings.md) | Review Reports/Documents headers; note Modules as support-owned |
 | Merge & boundaries | 15 | [Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) | Discuss Masters merge vs Thin Line–only tools |
-| Audit / wrap | 10 | [Audit, security, and jobs](../admin/audit-security-jobs.md) | Optional Audit search; Q&A |
+| Audit / wrap | 10 | [Audit History and Security Log](../admin/audit-security-jobs.md) | Optional Audit search; Q&A |
 
 ## Exit checklist
 

@@ -271,7 +271,7 @@
   * [Codes](customer/admin/codes.md)
   * [Offenses](customer/admin/offenses.md)
   * [Agency & Module Settings](customer/admin/agency-settings.md)
-  * [Audit, security, and jobs](customer/admin/audit-security-jobs.md)
+  * [Audit History and Security Log](customer/admin/audit-security-jobs.md)
 * [Implementation](customer/implementation/README.md)
   * [Discovery brief template](customer/implementation/discovery-brief-template.md)
   * [Implementation kickoff agenda](customer/implementation/implementation-kickoff-agenda.md)

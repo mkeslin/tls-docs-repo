@@ -1,30 +1,45 @@
-# Audit, security, and jobs
+# Audit History and Security Log
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+![Audit History for the last 30 days, with audit date, user, module, ID, table, and operation](../.gitbook/assets/admin-audit-history.png)
 
-![Audit history](images/admin-audit-history.png)
-
-These Admin screens are for compliance review and operations. Most agencies use them less often than Users, Codes, or Agency & Module Settings.
+These Admin screens are for compliance review. Most agencies use them less often than Users or Agency & Module Settings.
 
 ## Audit History
 
-Open **Admin → Audit History** (requires audit access).
+Open **Admin → Audit History**. You need audit access.
 
 Search the RMS audit trail to see who changed what and when, for example when investigating a change or answering who updated a record.
 
+The results list shows **Audit Date**, **User**, **Module**, **ID**, **Table**, and **Operation**.
+
+To narrow the list, open the filter panel and use:
+
+- **Module** and **Module ID**
+- **Operation**
+- **User**
+- **Audit Date**, with **Today**, **Week**, **Month**, and **Year** presets, or a **From** and **To** date
+
+![Audit History with the filter panel open](../.gitbook/assets/admin-audit-history-filters.png)
+
 ## Security Log
 
-Open **Admin → Security Log** (requires audit access).
+Open **Admin → Security Log**. You need audit access.
 
 Search security-related events, such as sign-in and access activity. Use this log with your agency's CJIS and security procedures.
 
-## Scheduler & Jobs
+The results list shows **Log Date**, **Action**, **User**, **Admin**, and **Origin**.
 
-Open **Admin → Scheduler & Jobs** (requires scheduler administration access).
+![Security Log results, showing sign-in activity](../.gitbook/assets/admin-security-log.png)
 
-View background jobs and their history. Report recurring job failures to Thin Line Support with the job name and time.
+To narrow the list, open the filter panel and use:
+
+- **Action**
+- **User**
+- **Origin**
+- **Admin**
+- **Log Date**, with **All**, **Today**, **Week**, **Month**, and **Year** presets, or a **From** and **To** date
+
+![Security Log with the filter panel open](../.gitbook/assets/admin-security-log-filters.png)
 
 ## Related
 

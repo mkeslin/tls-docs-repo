@@ -1,10 +1,6 @@
 # Users, roles, and claims
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Users roles claims](images/admin-users.png)
+![Users, Roles, & Claims, Users tab, listing agency users with their sign-in settings, roles, and direct claims](../.gitbook/assets/admin-users-list.png)
 
 Create and maintain Thin Line accounts, permissions, and officer profiles.
 
@@ -12,9 +8,9 @@ Create and maintain Thin Line accounts, permissions, and officer profiles.
 
 1. Open **Admin**.
 2. Choose **Users, Roles, & Claims**.
-3. Complete **step-up** verification if prompted.
+3. Complete the **step-up** sign-in when asked. Opening **Users, Roles, & Claims** requires you to verify your session again before the page opens.
 
-You need the user-administration claim.
+You need user-administration access.
 
 ## Tabs
 
@@ -22,9 +18,13 @@ You need the user-administration claim.
 |-----|---------|
 | **Users** | Search, add, and maintain accounts |
 | **Roles** | Review roles and the claims each role includes |
-| **Claims** | Review claims and who holds them |
+| **Claims** | Review claims, the roles that include them, and who holds them |
 
 On **Users**, search by username and use **Show only Active** or **Show only Officers** to narrow the list. Turn off **Show only Active** to find inactive accounts. **Print User Audit List** produces a list of users for review.
+
+![Roles tab, listing each role, its note, the claims it includes, and the users who hold it](../.gitbook/assets/admin-roles-tab.png)
+
+![Claims tab, listing each claim, its note, the roles that include it, and a summary count](../.gitbook/assets/admin-claims-tab.png)
 
 ## Add a user or officer
 
@@ -35,10 +35,12 @@ On **Users**, search by username and use **Show only Active** or **Show only Off
 
 ## Manage permissions
 
+![Manage Permissions dialog, with the user's roles on the left and claims on the right](../.gitbook/assets/admin-manage-permissions.png)
+
 1. Find the user on the **Users** tab.
 2. Open the user's details and choose **Manage Permissions**.
-3. Add or remove roles and claims that match their job.
-4. Save. If the user's menus do not refresh, have them sign out and back in.
+3. In **Manage Permissions**, add or remove roles and claims that match their job.
+4. Choose **Save**. If the user's menus do not refresh, have them sign out and back in. Choose **Cancel** to close the dialog without saving.
 
 Grant only the permissions the user needs. The **Roles** and **Claims** tabs are for reference.
 
@@ -66,15 +68,17 @@ Password resets and account management follow your agency's sign-in configuratio
 
 ## Officers
 
-![Officers](images/admin-officers.png)
+![Officers list with name, badge number, started and ended dates, and active status](../.gitbook/assets/admin-officers-list.png)
 
 The **Officers** screen maintains the officer roster used on citations, incidents, and related records. Officers are usually created through **Add User/Officer**. Use **Officers** to keep badge and profile information current without changing login permissions.
 
-1. Open **Admin → Officers**. You need the officer-administration claim.
+1. Open **Admin → Officers**. You need officer-administration access.
 2. Find the officer. Turn off **Show Only Active** to include inactive officers.
-3. Choose **Edit** to change the **Badge #**, **Started**, or **Ended** date, then choose **Save**.
+3. Choose **Edit** to change the **Badge #**, **Started**, or **Ended** date, then choose **Save**. Choose **Cancel** to close the dialog without saving.
 4. Choose **Edit Image** and **Upload New Image** to update the officer's photo.
 5. To change whether the officer is active, open **More Actions** and choose **Set Active** or **Set Inactive**.
+
+![Edit Officer dialog with Badge #, Started, and Ended](../.gitbook/assets/admin-edit-officer.png)
 
 After updating an officer, check a citation or incident picker to confirm the officer appears correctly.
 
@@ -84,8 +88,8 @@ After updating an officer, check a citation or incident picker to confirm the of
 
 ## Tips
 
-- Keep a short list of who may hold user-administration claims.
-- After go-live, review accounts that still have broad claims from training.
+- Keep a short list of who may manage user accounts.
+- After go-live, review accounts that still have broad access from training.
 
 ## Related
 

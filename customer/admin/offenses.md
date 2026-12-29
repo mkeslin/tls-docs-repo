@@ -4,6 +4,10 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
+{% hint style="info" %}
+**Offenses** requires **Super Admin** access. It is not shown to standard agency administrators.
+{% endhint %}
+
 ![Admin offenses](images/admin-offenses.png)
 
 Maintain the offense and ordinance catalog used on citations, incidents, warrants, and court cases.
@@ -13,7 +17,7 @@ Maintain the offense and ordinance catalog used on citations, incidents, warrant
 1. Open **Admin**.
 2. Choose **Offenses**.
 
-You need the offenses-administration claim.
+You need Super Admin access.
 
 ## Tabs
 
