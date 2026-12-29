@@ -1,10 +1,6 @@
 # Add a close patrol
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Add Close Patrol](images/rms-close-patrol-add.png)
+![Close Patrol Add showing the first step, Enter General Information](../../.gitbook/assets/rms-close-patrol-add.png)
 
 Create a new close-patrol record.
 

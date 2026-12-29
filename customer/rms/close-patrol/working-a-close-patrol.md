@@ -1,10 +1,6 @@
 # Working a close patrol
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Close Patrol](images/rms-close-patrol-search.png)
+![General tab of a close patrol showing its location and request details](../../.gitbook/assets/rms-close-patrol-detail.png)
 
 Day-to-day work on an open close-patrol detail.
 
@@ -20,6 +16,8 @@ Day-to-day work on an open close-patrol detail.
 | **History** | Audit history (when you have RMS audit access) |
 
 ## Typical check workflow
+
+![Logs tab of a close patrol showing the Add Log form and previous officer checks](../../.gitbook/assets/rms-close-patrol-logs.png)
 
 1. Open the close patrol from Search.
 2. Confirm **General** still matches the request (dates, status).

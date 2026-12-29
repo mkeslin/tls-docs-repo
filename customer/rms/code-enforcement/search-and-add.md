@@ -1,10 +1,6 @@
 # Search and add code enforcement cases
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Code Enforcement search](images/rms-code-enforcement-search.png)
+![Code Enforcement Search with the Code Enforcement menu and a list of cases](../../.gitbook/assets/rms-code-enforcement-search.png)
 
 ## Search
 
@@ -14,6 +10,8 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 4. Open a result to work the case.
 
 ## Add
+
+![Code Enforcement Add start page with the Citing Officer field and Add Code Enforcement button](../../.gitbook/assets/rms-code-enforcement-add.png)
 
 1. Choose **Add** (requires modify rights).
 2. Complete required intake fields (location and complaint context).

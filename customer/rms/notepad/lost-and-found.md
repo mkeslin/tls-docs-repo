@@ -1,10 +1,6 @@
 # Lost and found
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Notepad / lost and found context](images/rms-notepad-search.png)
+![Notepad Search with the Notepads menu, including Lost and Found Search, and a list of notepads](../../.gitbook/assets/rms-notepad-search.png)
 
 Search lost-and-found style items associated with Notepad.
 

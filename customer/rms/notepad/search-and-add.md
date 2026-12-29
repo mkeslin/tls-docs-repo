@@ -1,10 +1,6 @@
 # Search and add notepads
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Notepad search](images/rms-notepad-search.png)
+![Notepad Search with the Notepads menu, including Lost and Found Search, and a list of notepads](../../.gitbook/assets/rms-notepad-search.png)
 
 ## Search
 
@@ -14,6 +10,8 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 4. Open a result to work the notepad.
 
 ## Add
+
+![Notepad Add form with Type, Synopsis, and Contacting Officer fields](../../.gitbook/assets/rms-notepad-add.png)
 
 1. Choose **Add** (requires notepad modify rights).
 2. Complete required general fields.

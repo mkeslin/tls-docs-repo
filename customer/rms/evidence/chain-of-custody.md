@@ -1,10 +1,6 @@
 # Chain of custody
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Chain of custody](images/rms-evidence-chain.png)
+![Evidence Search with an expanded evidence item showing its custody history](images/rms-evidence-custody-history.png)
 
 Recording **IN**, **OUT**, and **TRANSFER** history on an evidence item.
 

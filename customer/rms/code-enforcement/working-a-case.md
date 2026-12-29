@@ -1,10 +1,6 @@
 # Working a code enforcement case
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Code Enforcement](images/rms-code-enforcement-search.png)
+![General tab of an in-progress code enforcement case showing location, case details, and notices](../../.gitbook/assets/rms-code-enforcement-detail.png)
 
 ## Tabs
 

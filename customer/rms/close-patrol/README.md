@@ -1,10 +1,6 @@
 # Close Patrol
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Close Patrol search](images/rms-close-patrol-search.png)
+![Close Patrol Search with the Close Patrols menu and a list of close patrols](../../.gitbook/assets/rms-close-patrol-search.png)
 
 Customer guides for the **Close Patrol (CLO)** module — short records for property checks, vacation watches, and similar close-patrol activity.
 

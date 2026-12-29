@@ -1,12 +1,8 @@
 # Draft to Issued
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Citation workflow status and how a ticket becomes official.
 
-![Citation Workflow menu (DRAFT)](images/citation-workflow-menu.png)
+![Draft citation with the DRAFT workflow menu open showing Mark as Issued](../../.gitbook/assets/rms-citation-workflow-menu-mahoney.png)
 
 ## Workflow statuses (common)
 
