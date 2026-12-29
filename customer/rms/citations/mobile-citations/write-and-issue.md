@@ -1,12 +1,8 @@
 # Write and issue (mobile)
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Create and issue a citation from **Dashboard → Mobile Citations**.
 
-![Mobile citation form — header and violator](../images/mobile-citation-header-violator.png)
+![New mobile citation form with Preview and Issue buttons, temporary citation number, header fields, and Violator, Vehicle, and Location sections](../../../.gitbook/assets/rms-mobile-citation-form.png)
 
 ## Open the form
 
@@ -29,11 +25,7 @@ A new draft gets a temporary citation number such as **TEMP-1234** with a note t
 
 After a successful Issue: **Print** and **Download** replace Issue.
 
-![Mobile citation — Preview and Issue toolbar](../images/mobile-citation-toolbar.png)
-
-Use **Preview** to toggle a print-style view of the ticket before Issue:
-
-![Mobile citation Preview](../images/mobile-citation-preview.png)
+Use **Preview** to toggle a print-style view of the ticket before Issue.
 
 ## Form sections (top to bottom)
 
@@ -52,8 +44,6 @@ The mobile ticket is one scrollable form (not the desktop RMS tabs).
 
 ### Violator
 
-![Mobile citation — Violator section](../images/mobile-citation-violator.png)
-
 - **Scan Driver License** / **Select Person** / person lookup. A scan reads the card's version from the issuer number and fills the person from that card. A 2020 card fills race. A 2025 card fills the commercial-driver flag and does not treat the old race field as race. Empty values such as NONE stay blank. Height and weight are inches and pounds.
 - Name, address, phone, DOB, sex, hair, eyes, height, weight, race, ethnicity  
 - DL number, state, class; **Is CDL/CMV**; SSN when CDL/CMV rules require it  
@@ -62,15 +52,11 @@ Parking-type tickets may not require a full violator; motor vehicle and many ord
 
 ### Vehicle and location
 
-![Mobile citation — Vehicle and Location](../images/mobile-citation-vehicle-location.png)
-
 **Vehicle:** Scan registration, **Select Vehicle**, plate lookup; category, tag, state, VIN, year/make/model/style/color, passengers, hazmat.
 
 **Location:** **Use Current Location**, **Select Location**, **County**.
 
 ### Violations and warnings
-
-![Mobile citation — Violations and warnings](../images/mobile-citation-offenses.png)
 
 - **Add Offense** under **Violations** and/or **Warnings**  
 - Empty states: **No Violations** / **No Warnings**  
@@ -86,7 +72,7 @@ If any violation description indicates **speeding**, alleged speed and speed lim
 
 ### Stop Information (racial profiling)
 
-![Mobile citation — Stop Information](../images/mobile-citation-stop-information.png)
+![Mobile citation form showing Warnings, Violation Information, Stop Information, and Court Note](../../../.gitbook/assets/rms-mobile-stop-info.png)
 
 For motor vehicle–style tickets, complete Stop Information (race/ethnicity known prior to stop, reason for stop, approximate location, search/arrest/contraband/use of force/result of stop, and related reason fields when search or arrest is yes).
 
@@ -95,8 +81,6 @@ This is the mobile equivalent of the RMS [Racial Profiling](../racial-profiling.
 For stops on or after January 1, 2027 (in your agency's time zone), answer **Was the violator the driver?** If the violator was not the driver, complete **Driver Race**, **Driver Ethnicity**, and **Driver Gender**. If the stop was already recorded, select **RP already recorded on another citation/arrest from this stop**. Earlier stops keep the 2026 choices. See [Texas 2027 racial profiling rules](../racial-profiling.md#texas-2027-racial-profiling-rules).
 
 ### Court note and signature
-
-![Mobile citation — Signature, certification, Issue](../images/mobile-citation-certify-issue.png)
 
 - **Court Note** — appears on court-facing copies  
 - **Signature** — **Edit Signature** → pad → **Accept** / **Cancel**  

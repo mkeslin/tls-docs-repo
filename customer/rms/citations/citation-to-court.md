@@ -1,12 +1,8 @@
 # Citation to court
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 How issued citations become **court violations** for clerks.
 
-![Court violation linked from an issued citation](images/citation-to-court-violation.png)
+![Court case showing the Citation Details tab of a court violation](../../.gitbook/assets/court-case-citation-details.png)
 
 ## Relationship
 

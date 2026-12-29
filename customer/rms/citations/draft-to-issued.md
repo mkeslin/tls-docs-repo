@@ -30,7 +30,7 @@ When the citation is complete:
 5. If you are the **citing officer**, confirm the certify / issue prompt, such as **Officer Certification**. Confirming issues the citation.
 6. Status becomes **ISSUED**. The citation stays locked afterward, except the racial profiling questions. A user who can modify citations can still correct those questions. The person recorded at issue stays locked. The court copy of the citation stays read-only.
 
-![Citation detail header after ISSUED](images/citation-detail-header-issued.png)
+![Issued citation with View-Only and Issued labels, print and attachment controls in the toolbar, and link and history icons](../../.gitbook/assets/rms-citation-issued-header.png)
 
 Issuing typically enables official printouts and allows court handoff paths that require an issued citation.
 

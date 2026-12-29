@@ -1,12 +1,8 @@
 # Person, vehicle, and location
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Linking people and vehicles to a citation and recording where the stop occurred.
 
-![Citation Person & Vehicle tab](images/citation-person-vehicle.png)
+![Person and Vehicle tab of a citation showing the linked person, residence, and vehicle](../../.gitbook/assets/rms-citation-person-vehicle.png)
 
 ## Person & Vehicle tab
 

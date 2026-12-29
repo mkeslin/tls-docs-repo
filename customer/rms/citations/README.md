@@ -1,12 +1,8 @@
 # Citations
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Customer guides for the **Citations (CIT)** module — issuing and managing law-enforcement citations in Thin Line RMS, including mobile sync and handoff to Court.
 
-![Citations search — find and open tickets](images/citation-search.png)
+![Citation Search with the Citations menu and a list of citations showing type, cited date, offense, workflow, and citing officer](../../.gitbook/assets/rms-citation-search.png)
 
 ## What a citation is
 
@@ -83,7 +79,7 @@ Always prefer these labels in training materials so they match Search results an
 
 On a normal **DRAFT** / **ISSUED** citation (not **SYNCED**), detail uses these tabs:
 
-![Citation detail tabs](images/citation-tabs.png)
+![General tab of a draft citation showing the location, citation details, internal note, and court note](../../.gitbook/assets/rms-citation-general-draft.png)
 
 | Tab | Guide |
 |-----|-------|

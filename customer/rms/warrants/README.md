@@ -1,10 +1,6 @@
 # Warrants
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Warrant detail](images/rms-warrant-detail.png)
+![General tab of a completed warrant showing the person, residence, warrant type, status, and details](../../.gitbook/assets/rms-warrant-general.png)
 
 Customer guides for the **Warrants (WAR)** module — creating and maintaining law-enforcement warrant records, recording service attempts, and working with **court-owned** warrants created from Court Violations (FTA / CPF).
 

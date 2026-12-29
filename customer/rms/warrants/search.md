@@ -1,10 +1,6 @@
 # Search warrants
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Warrant Search](images/rms-warrant-search.png)
+![Warrant Search with the Warrants menu and active warrants showing name, type, status, jurisdiction, offense, and workflow](../../.gitbook/assets/rms-warrant-search.png)
 
 Find and open warrant records from the Warrants module.
 

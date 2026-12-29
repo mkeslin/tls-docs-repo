@@ -1,12 +1,8 @@
 # List, sync, and offline
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 How Mobile Citations stores drafts on the device/browser, what the list shows, and how to recover when sync fails.
 
-![Mobile Citations list](../images/mobile-citations-list.png)
+![Dashboard Mobile Citations showing the empty In-Progress and Printed/Issued lists, the Add button, and Used Storage](../../../.gitbook/assets/rms-mobile-citations-list.png)
 
 ## Open the list
 
@@ -42,8 +38,6 @@ Tickets that have been issued or are waiting to finish syncing to RMS.
 | **Go to Citation** | Open the RMS citation detail |
 | **PDF File** / **JSON File** | Download local copies from the row menu |
 | **Remove from List** | Clear a finished local row (does not void the RMS citation) |
-
-![Printed/Issued row with Sync Now](../images/mobile-citation-sync-now.png)
 
 ## Offline and auto-save
 

@@ -1,12 +1,8 @@
 # Print and attachments
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Printing citations and managing files and history.
 
-![Citation print actions on ISSUED detail](images/citation-print-actions.png)
+![Issued citation with View-Only and Issued labels, print and attachment controls in the toolbar, and link and history icons](../../.gitbook/assets/rms-citation-issued-header.png)
 
 ## Print from detail
 

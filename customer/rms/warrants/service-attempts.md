@@ -1,10 +1,6 @@
 # Service attempts
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Service attempts](images/rms-warrant-service-attempts.png)
+![Service Attempts tab of a completed warrant with no recorded service attempts](../../.gitbook/assets/rms-warrant-service-attempts.png)
 
 Recording an officer’s return / service activity on a warrant.
 

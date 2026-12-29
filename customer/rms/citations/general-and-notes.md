@@ -1,12 +1,8 @@
 # General and notes
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Header and stop details on the citation **General** tab.
 
-![Citation General tab](images/citation-general.png)
+![General tab of a draft citation showing the location, citation details, internal note, and court note](../../.gitbook/assets/rms-citation-general-draft.png)
 
 ## Open General
 
@@ -44,7 +40,7 @@ Use court notes for information clerks need; keep internal operational comments 
 - Changes after **ISSUED** may be limited; see [Draft to Issued](draft-to-issued.md) for Reset for Edit rules.
 - The detail header shows citation number, offense summary, and the **Workflow** status button.
 
-![Citation detail header (DRAFT)](images/citation-detail-header-draft.png)
+![Issued citation with View-Only and Issued labels, print and attachment controls in the toolbar, and link and history icons](../../.gitbook/assets/rms-citation-issued-header.png)
 
 ## Related
 

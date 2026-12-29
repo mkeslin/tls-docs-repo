@@ -1,10 +1,6 @@
 # Dates
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Warrant detail](images/rms-warrant-detail.png)
+![Dates tab of a warrant showing entered, issued, recalled, expired, and court dates, along with court details](../../.gitbook/assets/rms-warrant-dates.png)
 
 Important dates and court-related timing on the warrant **Dates** tab.
 

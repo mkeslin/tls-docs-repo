@@ -1,19 +1,13 @@
 # Search citations
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Find and open citation records from the Citations module.
 
-![Citations Search — filters and results](images/citation-search.png)
+![Citation Search with the Citations menu and a list of citations showing type, cited date, offense, workflow, and citing officer](../../.gitbook/assets/rms-citation-search.png)
 
 ## Open Search
 
 1. In RMS, open **Citations** from the left module rail.
 2. Choose **Search** from the module menu (Citations opens to Search by default).
-
-![Citations module menu — Search and Add](images/citation-module-menu.png)
 
 ## Common filters
 
@@ -39,8 +33,6 @@ The Workflow dropdown commonly lists **DRAFT** and **ISSUED**. Mobile import bac
 ## Results grid
 
 Typical columns include citation number, source, workflow status, citing officer, type, and offense summary. Status values appear as **DRAFT**, **ISSUED**, **SYNCED**, and related mobile labels.
-
-![Citation search results grid](images/citation-search-results.png)
 
 ## Print from search
 

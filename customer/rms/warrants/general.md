@@ -1,10 +1,6 @@
 # General
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Warrant General](images/rms-warrant-general.png)
+![General tab of a completed warrant showing the person, residence, warrant type, status, and details](../../.gitbook/assets/rms-warrant-general.png)
 
 Header facts on the warrant **General** tab.
 

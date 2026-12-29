@@ -1,10 +1,6 @@
 # Add a warrant
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Add warrant](images/rms-warrant-add.png)
+![Warrant Add page with the Warrants menu and the Add Warrant button](../../.gitbook/assets/rms-warrant-add.png)
 
 Create a **local** agency warrant in RMS (not the Court “Issue FTA/CPF warrant” path).
 

@@ -1,12 +1,8 @@
 # Offenses and warnings
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Charges on a citation — including warning-only lines.
 
-![Citation Offenses tab](images/citation-offenses.png)
+![Offenses tab of a citation showing a speeding offense and the Add Offense button](../../.gitbook/assets/rms-citation-offenses.png)
 
 ## Offenses tab
 

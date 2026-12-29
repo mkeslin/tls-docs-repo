@@ -1,12 +1,8 @@
 # Racial profiling
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Capturing stop demographic / racial profiling (RP) data on a citation.
 
-![Citation Racial Profiling tab](images/citation-racial-profiling.png)
+![Racial Profiling tab of a 2026 citation with the stop, search, arrest, and Result of Stop fields](../../.gitbook/assets/rms-citation-rp-2026.png)
 
 ## When it applies
 
@@ -26,6 +22,8 @@ A user who can modify citations can still edit these questions after the citatio
 ## Texas 2027 racial profiling rules
 
 Starting with version 6.6.7, Texas 2027 rules apply to motor vehicle stops and arrests in traffic-related incidents on or after January 1, 2027, based on your agency's time zone. Earlier events keep the 2026 rules on both desktop and mobile.
+
+![Racial Profiling tab of a 2027 citation showing the already recorded option, driver question, and driver demographics](../../.gitbook/assets/rms-citation-rp-2027.png)
 
 1. Answer **Was the violator the driver?**
    - **Yes:** Make sure the violator's person details include race, ethnicity, and gender.
