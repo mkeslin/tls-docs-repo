@@ -8,6 +8,8 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 Customer guides for Thin Line **Records Management** modules — day-to-day records work in the left module rail.
 
+Field officers can use [Self-dispatch](../cad/self-dispatch.md) in CAD to work their own unit from the Dashboard.
+
 ## Module guides
 
 | Module | Guide |

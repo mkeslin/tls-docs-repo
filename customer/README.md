@@ -16,16 +16,44 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 | [Implementation](implementation/README.md) | Kickoff checklists, configuration workbooks, and go-live readiness |
 | [Support](support/README.md) | Contacting support, submitting tickets, remote assistance, and troubleshooting |
 
-## Product guides
+## CAD
 
 | Product | What it covers |
 |---------|----------------|
 | [CAD](cad/README.md) | Live dispatch, self-dispatch, officer check-ups, impounds, and [CAD Records](cad/records/README.md) |
-| [TLETS](tlets/README.md) | Direct driver and vehicle queries, TAC device and operator administration, manual LETS logging, and agency onboarding |
-| [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, and Code Enforcement |
+
+## Law Enforcement (RMS)
+
+| Product | What it covers |
+|---------|----------------|
+| [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, Code Enforcement, and Criminal Trespass |
+| [LE Reporting & Exports](import-export/le-reporting-and-exports.md) | IBRS, racial profiling, and data quality checks before export |
+| [Import/Export](import-export/README.md) | Overview of all compliance exports and [opening Import/Export](import-export/opening-import-export.md), including access requirements |
+
+## Court
+
+| Product | What it covers |
+|---------|----------------|
 | [Court](court/README.md) | Citations, dockets, pleas, payments, warrants, and statutory reporting |
-| [Jail](jail/README.md) | Jail Intake and Command Center |
 | [Accounting](accounting/README.md) | Court deposits, ledgers, reconciliations, and fee schedules |
 | [Collections](collections/README.md) | Referred accounts, remittance, and disbursements |
+| [Court Statutory Reporting](import-export/court-statutory-reporting.md) | DPS Conviction, OCA, State Quarterly, and Child Safety Seat and Seat Belt Fines reports |
+
+## Jail
+
+| Product | What it covers |
+|---------|----------------|
+| [Jail](jail/README.md) | Jail Intake and Command Center |
+
+## Shared Tools
+
+| Product | What it covers |
+|---------|----------------|
+| [TLETS](tlets/README.md) | Direct driver and vehicle queries, TAC device and operator administration, manual LETS logging, and agency onboarding |
 | [Analytics](analytics/README.md) | Dashboards, charts, and agency reports |
-| [Import/Export](import-export/README.md) | IBRS, racial profiling, and court statutory exports |
+
+## Release Notes
+
+| Section | What you'll find |
+|---------|------------------|
+| [Release Notes](release-notes/README.md) | New features, improvements, and fixes in each release |

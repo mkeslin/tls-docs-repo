@@ -311,7 +311,23 @@
   * [FAQ](customer/support/faq.md)
   * [Troubleshooting](customer/support/troubleshooting.md)
 
-### Products
+### CAD
+
+* [CAD](customer/cad/README.md)
+  * [Live CAD overview](customer/cad/live-cad-overview.md)
+  * [Handle a call](customer/cad/handle-a-call.md)
+  * [Unit status and officer check-up timers](customer/cad/unit-status.md)
+  * [Dispatcher notes](customer/cad/dispatcher-notes.md)
+  * [Self-dispatch](customer/cad/self-dispatch.md)
+  * [Related incidents, citations, and multi-agency calls](customer/cad/related-incidents-and-citations.md)
+  * [CAD Records](customer/cad/records/README.md)
+    * [Search and print call sheets](customer/cad/records/call-sheets.md)
+    * [Search unit status and logs](customer/cad/records/unit-status-and-logs.md)
+    * [Search dispatcher notes](customer/cad/records/dispatcher-notes.md)
+    * [Impound Logs](customer/cad/records/impounds.md)
+    * [LETS Queries](customer/cad/records/lets-queries.md)
+
+### Law Enforcement (RMS)
 
 * [RMS](customer/rms/README.md)
   * [Citations](customer/rms/citations/README.md)
@@ -370,36 +386,15 @@
   * [Code Enforcement](customer/rms/code-enforcement/README.md)
     * [Search and add](customer/rms/code-enforcement/search-and-add.md)
     * [Working a case](customer/rms/code-enforcement/working-a-case.md)
-* [Analytics](customer/analytics/README.md)
-  * [Opening Analytics](customer/analytics/opening-analytics.md)
-  * [Charts](customer/analytics/charts.md)
-  * [Analytics reports](customer/analytics/analytics-reports.md)
-* [Import/Export](customer/import-export/README.md)
-  * [Opening Import/Export](customer/import-export/opening-import-export.md)
+* [LE Reporting & Exports](customer/import-export/le-reporting-and-exports.md)
   * [IBRS](customer/import-export/ibrs.md)
   * [Racial profiling](customer/import-export/racial-profiling.md)
-  * [DPS Conviction Report](customer/import-export/dps-conviction-report.md)
-  * [OCA Report](customer/import-export/oca-report.md)
-  * [State Quarterly Report](customer/import-export/state-quarterly-report.md)
   * [Data quality checklist](customer/import-export/data-quality-checklist.md)
-* [CAD](customer/cad/README.md)
-  * [Live CAD overview](customer/cad/live-cad-overview.md)
-  * [Handle a call](customer/cad/handle-a-call.md)
-  * [Unit status and officer check-up timers](customer/cad/unit-status.md)
-  * [Dispatcher notes](customer/cad/dispatcher-notes.md)
-  * [Self-dispatch](customer/cad/self-dispatch.md)
-  * [Related incidents, citations, and multi-agency calls](customer/cad/related-incidents-and-citations.md)
-  * [CAD Records](customer/cad/records/README.md)
-    * [Search and print call sheets](customer/cad/records/call-sheets.md)
-    * [Search unit status and logs](customer/cad/records/unit-status-and-logs.md)
-    * [Search dispatcher notes](customer/cad/records/dispatcher-notes.md)
-    * [Impound Logs](customer/cad/records/impounds.md)
-    * [LETS Queries](customer/cad/records/lets-queries.md)
-* [TLETS](customer/tlets/README.md)
-  * [Direct LETS queries](customer/tlets/direct-lets-queries.md)
-  * [TAC administration](customer/tlets/tac-admin.md)
-  * [Manual LETS queries and history](customer/tlets/manual-lets-and-history.md)
-  * [TLETS onboarding and agency application](customer/tlets/onboarding.md)
+  * [Import/Export](customer/import-export/README.md)
+    * [Opening Import/Export](customer/import-export/opening-import-export.md)
+
+### Court
+
 * [Court](customer/court/README.md)
   * [Getting around](customer/court/getting-around.md)
   * [Create and import cases](customer/court/create-and-import.md)
@@ -421,13 +416,6 @@
     * [Set up a payment plan](customer/court/how-tos/set-up-a-payment-plan.md)
     * [Handle FTA and court warrant](customer/court/how-tos/handle-fta-and-court-warrant.md)
     * [Work your queues](customer/court/how-tos/work-your-queues.md)
-* [Collections](customer/collections/README.md)
-  * [Refer and recall](customer/collections/refer-and-recall.md)
-  * [Referred accounts](customer/collections/referred-accounts.md)
-  * [Payment entry](customer/collections/payment-entry.md)
-  * [Payment import](customer/collections/payment-import.md)
-  * [Payment history](customer/collections/payment-history.md)
-  * [Disbursements](customer/collections/disbursements.md)
 * [Accounting](customer/accounting/README.md)
   * [From Court payments](customer/accounting/from-court-payments.md)
   * [Dashboard](customer/accounting/dashboard.md)
@@ -437,6 +425,20 @@
   * [Reconciliation and disputes](customer/accounting/reconciliation-and-disputes.md)
   * [Bonds](customer/accounting/bonds.md)
   * [Accounts, fees, and plans](customer/accounting/accounts-fees-and-plans.md)
+* [Collections](customer/collections/README.md)
+  * [Refer and recall](customer/collections/refer-and-recall.md)
+  * [Referred accounts](customer/collections/referred-accounts.md)
+  * [Payment entry](customer/collections/payment-entry.md)
+  * [Payment import](customer/collections/payment-import.md)
+  * [Payment history](customer/collections/payment-history.md)
+  * [Disbursements](customer/collections/disbursements.md)
+* [Court Statutory Reporting](customer/import-export/court-statutory-reporting.md)
+  * [DPS Conviction Report](customer/import-export/dps-conviction-report.md)
+  * [OCA Report](customer/import-export/oca-report.md)
+  * [State Quarterly Report](customer/import-export/state-quarterly-report.md)
+
+### Jail
+
 * [Jail](customer/jail/README.md)
   * [Getting around](customer/jail/getting-around.md)
   * [Start a booking](customer/jail/start-a-booking.md)
@@ -451,7 +453,19 @@
   * [Offsite transfer](customer/jail/offsite-transfer.md)
   * [Reports and printouts](customer/jail/reports.md)
 
-### Release notes
+### Shared Tools
+
+* [TLETS](customer/tlets/README.md)
+  * [Direct LETS queries](customer/tlets/direct-lets-queries.md)
+  * [TAC administration](customer/tlets/tac-admin.md)
+  * [Manual LETS queries and history](customer/tlets/manual-lets-and-history.md)
+  * [TLETS onboarding and agency application](customer/tlets/onboarding.md)
+* [Analytics](customer/analytics/README.md)
+  * [Opening Analytics](customer/analytics/opening-analytics.md)
+  * [Charts](customer/analytics/charts.md)
+  * [Analytics reports](customer/analytics/analytics-reports.md)
+
+### Release Notes
 
 * [Release Notes](customer/release-notes/README.md)
   * [Version 6.6](customer/release-notes/v6-6.md)
