@@ -76,7 +76,7 @@ Always prefer these labels in training materials so they match Search results an
 | [Racial profiling](racial-profiling.md) | Stop demographic / RP data |
 | [Draft to Issued](draft-to-issued.md) | Mark as Issued; Reset for Edit |
 | [Print and attachments](print-and-attachments.md) | PDFs, files, history |
-| [Mobile citations](mobile-citations/README.md) | Officer Issue on Dashboard/patrol; Sync Now; SYNCED import |
+| [Mobile citations](mobile-citations/README.md) | Officer Issue on Dashboard; Sync Now; SYNCED import |
 | [Citation to court](citation-to-court.md) | How citations become court violations |
 
 ## Detail tabs (after import)

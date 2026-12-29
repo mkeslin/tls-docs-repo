@@ -23,7 +23,7 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 
 | Product | What it covers |
 |---------|----------------|
-| [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, Code Enforcement, and Criminal Trespass |
+| [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, and Code Enforcement |
 | [LE Reporting & Exports](import-export/le-reporting-and-exports.md) | IBRS, racial profiling, and data quality checks before export |
 
 ## Court

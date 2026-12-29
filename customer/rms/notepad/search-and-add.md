@@ -10,7 +10,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 1. Open **Notepad** from the left rail.
 2. Choose **Search**.
-3. Enter criteria and run the search.
+3. Enter criteria using **Notepad Number**, **Workflow**, **Type**, **Synopsis**, **Contacting Officer**, **Follow-Up**, **Comment**, and **Contacted Date**, then run the search.
 4. Open a result to work the notepad.
 
 ## Add

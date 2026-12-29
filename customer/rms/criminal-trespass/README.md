@@ -6,6 +6,8 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 > **Optional / pilot module:** Criminal Trespass is enabled per agency. If it does not appear in your RMS rail or Dashboard, contact Thin Line Support.
 
+Open **Trespass** from the RMS module rail to search for notices. To create a notice, choose **Add** in the Trespass menu to open **Trespass Add**.
+
 Record, serve, print, and track criminal trespass notices (and, where enabled by the agency, school refusal-of-entry or ejection notices) from desktop RMS or Mobile Trespass.
 
 ## Notice lifecycle
@@ -16,11 +18,13 @@ Record, serve, print, and track criminal trespass notices (and, where enabled by
 - **Void, revoke, and replace.** Open the menu under the **Served** button to:
   - **Void** a notice served in error (requires a reason),
   - **Revoke** an active notice to lift it, or
-  - **Replace** an active notice (the new notice supersedes the prior active notice).
+  - **Create replacement** for an active notice (the new notice supersedes the prior active notice). If a replacement already exists, the menu shows **Open replacement** instead.
 - **Expiration.** A notice with no expiration date remains in force until lifted. A notice with an expiration date stays active through the entire expiration date. Agencies can default new notices to no expiration or to one year, and drafts include a **+1 year** quick-set.
 - **Trespass type.** Choose the legal basis when creating the notice — **Criminal Trespass** (Texas Penal Code §30.05) or, when separately enabled for your agency, **School Refusal of Entry / Ejection** (Education Code §37.105). The type cannot be changed after creation.
 
 ## Person Warned, authority, and service details
+
+A trespass notice has these tabs: **General**, **Narrative**, **Authority**, **Attachments**, and **History**.
 
 - **Person Warned.** Notices identify the recipient as the **Person Warned**.
 - **Authority tab.** Record who authorized the notice: the complainant or contact person and their role (owner, tenant, manager, employee/agent, or other). The software records this information; it does not verify legal authority.

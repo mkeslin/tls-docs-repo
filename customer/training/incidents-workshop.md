@@ -14,7 +14,7 @@
 
 | Block | Minutes | Guide | Exercise |
 |-------|--------:|-------|----------|
-| Overview | 10 | [Incidents overview](../rms/incidents/README.md) | INC vs Fire; CAD relationship |
+| Overview | 10 | [Incidents overview](../rms/incidents/README.md) | Incident overview; CAD relationship |
 | Search | 15 | [Search](../rms/incidents/search.md) | Incident Search + Arrest Search |
 | Add / CAD | 20 | [Add](../rms/incidents/add.md) | Manual add **or** create from sample call |
 | General | 20 | [General](../rms/incidents/general.md) | Synopsis, dates, location, associated calls |

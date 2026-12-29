@@ -12,7 +12,7 @@ Find and open existing close-patrol records.
 
 1. Open **Close Patrol** from the left module rail.
 2. Choose **Search**.
-3. Enter criteria (number, location, person, dates, status — as shown).
+3. Enter criteria using **Close Patrol #**, **Type**, **Status**, **Start Date**, and **End Date**.
 4. Choose **Search** to refresh results.
 5. Open a result to view or edit the close patrol.
 

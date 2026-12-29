@@ -20,7 +20,7 @@ Depending on your permissions, the menu shows these screens, in this order:
 
 | Screen | What you can do | Guide |
 |--------|-----------------|-------|
-| **Agency & Module Settings** | Maintain agency identity, review enabled modules, and set notifications, patrol stop settings, and report and document headers | [Agency & Module Settings](agency-settings.md) |
+| **Agency & Module Settings** | Maintain agency identity, review enabled modules, and set notifications and report and document headers | [Agency & Module Settings](agency-settings.md) |
 | **Codes** | Maintain the code lists used in dropdowns across Thin Line | [Codes](codes.md) |
 | **Offenses** | Maintain offenses and ordinances used on citations, incidents, warrants, and court cases | [Offenses](offenses.md) |
 | **Users, Roles, & Claims** | Create accounts, manage access, and assign permissions | [Users, roles, and claims](users-roles-claims.md) |

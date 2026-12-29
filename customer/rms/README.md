@@ -21,9 +21,8 @@ Field officers can use [Self-dispatch](../cad/self-dispatch.md) in CAD to work t
 | [Close Patrol](close-patrol/README.md) | Property checks / vacation watches |
 | [Notepad](notepad/README.md) | Field contacts; Lost & Found |
 | [Code Enforcement](code-enforcement/README.md) | Ordinance / code cases |
-| [Criminal Trespass](criminal-trespass/README.md) | Trespass notices and mobile trespass (optional / pilot module) |
 
-Fire Incidents may be enabled for some agencies; a dedicated customer guide is not published yet. Other soft-launch modules (Equipment, Fleet, Vehicle Custody, Civil Process, Court Civil, Cases, and K9) are intentionally omitted from customer guides until product enablement.
+Soft-launch modules (Equipment, Fleet, Vehicle Custody, Civil Process, Court Civil, Cases, and K9) are intentionally omitted from customer guides until product enablement.
 
 ## Related platform areas
 
@@ -43,7 +42,3 @@ Fire Incidents may be enabled for some agencies; a dedicated customer guide is n
 - [Getting started](../getting-started/README.md) — shell and module rail
 - [Navigating Thin Line](../getting-started/application-shell.md)
 - [Training](../training/README.md)
-
-## Existing in-app Help
-
-Older User Guide stubs may still live under `/guide/`. Prefer this **customer/** set for training; do not reorganize `/guide/` without a product release.

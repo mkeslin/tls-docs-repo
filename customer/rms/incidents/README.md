@@ -15,7 +15,6 @@ An **incident** is the primary investigative / case report record: what happened
 | Record | Purpose |
 |--------|---------|
 | **Incident** (this guide) | Case report, supplements, arrests, property/evidence links, IBRS readiness |
-| **Fire Incident** | Separate module (FIR) — not covered here |
 | **CAD call sheet** | Dispatch record that can create or link to an incident |
 
 ## Who this guide is for
@@ -24,6 +23,10 @@ An **incident** is the primary investigative / case report record: what happened
 - Supervisors who approve supplements and case status
 - Staff who validate IBRS readiness and associate related records
 - Trainers preparing RMS report-writing sessions
+
+## Incident detail tabs
+
+The incident detail page has these tabs: **General**, **Narratives**, **Offenses**, **Involved**, **Vehicles**, **Property**, **Evidence**, **Attachments**, and **History**. Use **Vehicles** to record vehicles involved in the incident. Some tabs depend on your permissions and the version of the incident you are viewing.
 
 ## Topics in this guide
 

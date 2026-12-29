@@ -12,8 +12,6 @@ How Mobile Citations stores drafts on the device/browser, what the list shows, a
 
 **Dashboard → Mobile Citations** (left Dashboard menu or the **Mobile Citations** tab on Dashboard home).
 
-Patrol deployments may embed the same list under a **Citations** workspace.
-
 ## In-Progress
 
 Drafts that have not finished Issue (`workflow` draft on the device).

@@ -26,7 +26,7 @@ The sworn complaint card opens the complaint in the viewer. When the court issue
 
 ## Officer probable cause statement
 
-When the court issues warrants, the officer can complete a probable cause statement after the citation is issued. On the officer dashboard **Mobile Citations** list, a printed or issued citation shows **ADD PC STATEMENT**. That button opens **PC Statement — Citation** with one tab per offense.
+When the court issues warrants, the officer can complete a probable cause statement after the citation is issued. In Dashboard → **Mobile Citations**, a printed or issued citation shows **ADD PC STATEMENT**. That button opens **PC Statement — Citation** with one tab per offense.
 
 Each offense tab lists **Elements of the offense** and the statute link. The statement starts from the citation and offense data. **REFRESH** regenerates the statement from the current citation and offense data.
 
@@ -46,7 +46,7 @@ After the judge executes the probable cause statement jurat, the final PDF is st
 
 ![Submitted PC statement locked for court review](../.gitbook/assets/court-pc-statement-submitted.png)
 
-![Officer dashboard tasks requesting a PC statement](../.gitbook/assets/court-pc-statement-officer-tasks.png)
+![Dashboard tasks requesting a PC statement](../.gitbook/assets/court-pc-statement-officer-tasks.png)
 
 ![PC Statement dialog showing the judge's return reason](../.gitbook/assets/court-pc-statement-returned-for-revision.png)
 

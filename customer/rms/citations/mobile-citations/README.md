@@ -4,7 +4,7 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
-**Mobile Citations** is Thin Line’s officer-facing ticket product: write and **Issue** a citation from Dashboard or patrol, sync it to RMS, then (when needed) finish **Mobile Citation Import** so masters and court handoff are clean.
+**Mobile Citations** is Thin Line’s officer-facing ticket product: write and **Issue** a citation from Dashboard, sync it to RMS, then (when needed) finish **Mobile Citation Import** so masters and court handoff are clean.
 
 This is a different path from desktop [Add a citation](../add.md). Mobile drafts live on the device/browser until Issue succeeds; RMS then receives a **SYNCED** (or fully issued) citation for records follow-up.
 
@@ -29,7 +29,7 @@ This is a different path from desktop [Add a citation](../add.md). Mobile drafts
 
 ```mermaid
 flowchart LR
-  A[Dashboard / Patrol] --> B[Mobile draft<br/>local TEMP-#]
+  A[Dashboard] --> B[Mobile draft<br/>local TEMP-#]
   B --> C[Issue]
   C --> D[RMS citation<br/>SYNCED]
   D --> E[Mobile Citation Import]
@@ -37,7 +37,7 @@ flowchart LR
   F --> G[Court handoff]
 ```
 
-1. Open **Dashboard → Mobile Citations** (or patrol **Citations** / Traffic Stop shortcuts).  
+1. Open **Dashboard → Mobile Citations**.  
 2. **Add** a draft — number is temporary (**TEMP-…**) until Issue assigns the real number.  
 3. Complete the ticket sections and **Issue** (see [Write and issue](write-and-issue.md)).  
 4. On success, the ticket appears under **Printed/Issued**; use **Go to Citation** for the RMS record.  

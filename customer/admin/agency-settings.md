@@ -2,14 +2,14 @@
 
 ![Agency & Module Settings, General tab, showing the agency location, agency image, and agency details](../.gitbook/assets/admin-agency-general.png)
 
-Configure your agency's identity, notifications, patrol stop settings, and printed headers.
+Configure your agency's identity, notifications, and printed headers.
 
 ## Open Agency & Module Settings
 
 1. Open **Admin**.
 2. Choose **Agency & Module Settings**.
 
-The page has six tabs: **General**, **Modules**, **Notifications & Workflow**, **Patrol**, **Reports**, and **Documents**.
+The page includes the **General**, **Modules**, **Notifications & Workflow**, **Reports**, and **Documents** tabs.
 
 All fields are read-only until you choose **Edit** on the tab. Make your changes, then save.
 
@@ -51,21 +51,6 @@ The **Modules** tab is a read-only view for agency administrators. It shows whic
 4. Save, and confirm with a user who should receive the notifications.
 
 See [Dashboard](../getting-started/dashboard.md) for how notifications appear to users.
-
-## Patrol
-
-![Patrol tab showing patrol stop workflows and traffic stop outcome dispositions](../.gitbook/assets/admin-agency-patrol-tab.png)
-
-The **Patrol** tab holds patrol stop settings for your agency. Completion outcomes map to CAD disposition codes, and Thin Line writes the disposition when a stop is completed.
-
-1. Open **Patrol** and choose **EDIT**.
-2. Under **Workflows**, turn these options on or off as needed:
-   - **Auto-open complete picker on issue/serve**
-   - **Sync citation person/vehicle/location to call**
-   - **Post citation started/issued notes to call**
-   - **Dispose CFS when discarding a stop**
-3. For each stop type, such as **Traffic Stop**, review the outcome dispositions. Choose the disposition code for each outcome, and use **Show in picker** to control whether that outcome appears when the stop is completed.
-4. Save your changes.
 
 ## Reports
 

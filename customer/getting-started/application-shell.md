@@ -75,7 +75,6 @@ Labels match the product UI. Links go to customer guides when published.
 | **CAD Records** | [CAD Records](../cad/records/README.md) |
 | **Import/Export** | [Import/Export](../import-export/README.md) |
 | **Incidents** | [Incidents](../rms/incidents/README.md) |
-| **Fire Incidents** | Enabled for some agencies; dedicated customer guide not published yet |
 | **Citations** | [Citations](../rms/citations/README.md) |
 | **Court Violation** | [Court](../court/README.md) |
 | **Court Civil** | Enabled for some agencies |
@@ -86,7 +85,6 @@ Labels match the product UI. Links go to customer guides when published.
 | **Close Patrol** | [Close Patrol](../rms/close-patrol/README.md) |
 | **Notepad** | [Notepad](../rms/notepad/README.md) |
 | **Code Enforcement** | [Code Enforcement](../rms/code-enforcement/README.md) |
-| **Trespass** | [Criminal Trespass](../rms/criminal-trespass/README.md) (enabled per agency) |
 | **Jail Intake** | [Jail](../jail/README.md) |
 | **Accounting** | [Accounting](../accounting/README.md) (court agencies) |
 | **Evidence** | [Evidence](../rms/evidence/README.md) |

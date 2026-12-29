@@ -10,7 +10,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 1. Open **Code Enforcement** from the left rail.
 2. Choose **Search**.
-3. Enter case number, location, person, status, or dates as shown.
+3. Enter criteria using the case number (**Code Enforcement Number**), **Case Status**, **Type**, **Source**, **Workflow**, **Officer**, **Offense Type**, **Offense**, and **Report Date**.
 4. Open a result to work the case.
 
 ## Add

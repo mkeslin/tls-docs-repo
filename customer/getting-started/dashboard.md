@@ -1,6 +1,6 @@
 # Dashboard
 
-Your home base after login: tasks, optional self-dispatch, mobile citations, and mobile trespass, plus report history.
+Your home base after login: tasks, optional self-dispatch, and mobile citations, plus report history.
 
 ![Dashboard Tasks — the Dashboard menu, task filters, and a task group](../.gitbook/assets/gs-dashboard-tasks.png)
 
@@ -20,7 +20,6 @@ Bookmark your agency URL ending in `/dashboard` (or the landing page Thin Line g
 | **Tasks** | Work assigned to you / your queues (badge shows count) | Everyone with Dashboard access |
 | **Self-Dispatch** | Officer-initiated CAD from the Dashboard | When CAD mobile + self-dispatch are enabled for you |
 | **Mobile Citations** | Write citations from the Dashboard | When mobile citations are enabled and you can modify citations |
-| **Mobile Trespass** | Record trespass warnings from the Dashboard | When mobile trespass is enabled for your agency and you can work trespass records |
 | **Profile & Settings** | Your profile, login settings, and personal preferences | Everyone |
 | **Report History** | Reports you (and sometimes others) previously ran | Everyone with report history access |
 
@@ -92,13 +91,12 @@ In version 6.6.7, **What's New** stays at the bottom of the Dashboard menu and c
 
 Release notes are also available from **Help** → **Release Notes**.
 
-## Self-Dispatch, Mobile Citations, and Mobile Trespass
+## Self-Dispatch and Mobile Citations
 
 | Path | Guide |
 |------|-------|
 | Dashboard → **Self-Dispatch** | [CAD — Self-dispatch](../cad/self-dispatch.md) · [CAD workshop](../training/cad-workshop.md) |
 | Dashboard → **Mobile Citations** | [Citations — Mobile citations](../rms/citations/mobile-citations/README.md) |
-| Dashboard → **Mobile Trespass** | [Criminal Trespass](../rms/criminal-trespass/README.md) |
 
 These appear as Dashboard menu items and as tabs on the Dashboard home when enabled. If one is missing, you lack permission or the agency has not enabled that mobile path.
 

@@ -15,13 +15,13 @@ From an open **Incident**:
 - **Evidence** tab → **Add Evidence**, or  
 - **Property** tab → **Add as Evidence** / related wizard entry points  
 
-Exact button labels follow your build; the wizard typically offers modes such as:
+Under **What would you like to do?**, choose one of these options:
 
-| Mode (concept) | What it does |
-|----------------|--------------|
-| Add property only | Property on the case, not yet evidence |
-| Add property and take into custody as evidence | Creates property + first **IN AGENCY CONTROL** history |
-| Take existing property into custody as evidence | Promotes an existing property line into evidence |
+| Option | What it does |
+|--------|--------------|
+| **Add Property to Incident** | Property on the case, not yet evidence |
+| **Add Property to Incident & Take Property Into Custody as Evidence** | Creates property + first **IN AGENCY CONTROL** history. The overview describes this option under **Add Property to Incident & Take Into Custody as Evidence**. |
+| **Take Existing Property Into Custody as Evidence** | Promotes an existing property line into evidence. Select the existing item from **Property**. |
 
 ## After the wizard
 

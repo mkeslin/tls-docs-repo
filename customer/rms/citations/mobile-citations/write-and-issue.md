@@ -4,7 +4,7 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
-Create and issue a citation from **Dashboard → Mobile Citations** (same form is used from patrol **Citations** / Traffic Stop shortcuts when enabled).
+Create and issue a citation from **Dashboard → Mobile Citations**.
 
 ![Mobile citation form — header and violator](../images/mobile-citation-header-violator.png)
 
@@ -14,7 +14,7 @@ Create and issue a citation from **Dashboard → Mobile Citations** (same form i
 2. On **In-Progress**, choose **Add**.
 3. Or open an existing draft by citation number from the list.
 
-Quick paths (when your agency shows them): **Traffic Stop**, **Start Citation**, or **Quick Issue** (Quick Issue prefills Date/Time).
+Quick paths (when your agency shows them): **Start Citation** or **Quick Issue Citation** (Quick Issue Citation prefills Date/Time).
 
 A new draft gets a temporary citation number such as **TEMP-1234** with a note that the real number is **assigned when issued**. The draft **auto-saves** to the browser — the toolbar shows **Draft Saved**.
 
@@ -22,7 +22,7 @@ A new draft gets a temporary citation number such as **TEMP-1234** with a note t
 
 | Control | Purpose |
 |---------|---------|
-| **Back** / **Close** | Leave the form (embedded patrol uses Close) |
+| **Back** / **Close** | Leave the form |
 | **Draft Saved** | Confirms auto-save to local storage |
 | **Preview** | Toggle print-style preview of the ticket |
 | **Issue** | Validate, generate number, render PDF, sync to RMS (also available as a floating button when scrolled) |
@@ -107,10 +107,10 @@ Mobile citations do not show a separate **Officer Certification** heading on the
 
 1. Complete required sections for the citation **Type**.  
 2. Choose **Issue** and complete the certification / probable cause prompt for the court.  
-4. Fix any items listed under **Errors** if validation fails (*Correct errors and try again*).  
-5. Watch the progress overlay (number → PDF → person/vehicle → sync → attach PDF → cleanup).  
-6. Complete the system print dialog when it appears.  
-7. Confirm the ticket under **Printed/Issued** on the list; use **Go to Citation** to open RMS.
+3. Fix any items listed under **Errors** if validation fails (*Correct errors and try again*).  
+4. Watch the progress overlay (number → PDF → person/vehicle → sync → attach PDF → cleanup).  
+5. Complete the system print dialog when it appears.  
+6. Confirm the ticket under **Printed/Issued** on the list; use **Go to Citation** to open RMS.
 
 Only the **citing officer** (or full support) can Issue.
 

@@ -13,19 +13,20 @@ Find incidents and arrest records from the Incidents module.
 1. In RMS, open **Incidents** from the left module rail.
 2. Choose **Search**.
 
-Typical filters include:
+Use these filters:
 
 | Filter | Use |
 |--------|-----|
-| **Incident number** | Exact or partial case number |
-| **Case status** | Open, cleared, exceptionally cleared, and related codes |
-| **Workflow** | Draft vs approved / view-only style statuses |
-| **Primary officer** | Officer of record |
-| **Offense** | Offense on the incident |
+| **Incident Number** | Exact or partial case number |
+| **Case Status** | Open, cleared, exceptionally cleared, and related codes |
+| **Workflow** | **DRAFT**, **SUBMITTED**, **DISAPPROVED**, or **APPROVED** |
+| **DA Accessible** | When your agency uses DA visibility flags |
+| **Follow-Up State** | Follow-up state of the incident |
+| **Primary Officer** | Officer of record |
 | **Narrative** | Text in narrative content when offered |
-| **Follow-up** | Follow-up required / completed style filters |
-| **DA accessible** | When your agency uses DA visibility flags |
-| **Tags** | Agency tags when configured |
+| **Offense** | Offense on the incident |
+| **Tag** | Agency tags when configured |
+| **Reported Date** | Date range when the incident was reported |
 
 Open a result to the incident **detail** page.
 

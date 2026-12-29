@@ -358,6 +358,7 @@
     * [Offenses](customer/rms/warrants/offenses.md)
     * [Print, attachments, and history](customer/rms/warrants/print-attachments-history.md)
     * [Court-owned FTA and CPF](customer/rms/warrants/court-owned-fta-cpf.md)
+    * [Warrant Map](customer/rms/warrants/warrant-map.md)
     * [Related records](customer/rms/warrants/related-records.md)
   * [Evidence](customer/rms/evidence/README.md)
     * [Search evidence](customer/rms/evidence/search.md)

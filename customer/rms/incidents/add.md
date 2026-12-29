@@ -13,7 +13,7 @@ Create a new incident from RMS or from CAD.
 1. Open **Incidents → Add** (requires modify / add claims).
 2. Select the **officer** (primary officer context for create).
 3. Confirm **Add Incident**.
-4. The incident **detail** opens so you can complete General, Narratives, Offenses, Involved, and other tabs.
+4. The incident **detail** opens so you can complete **General**, **Narratives**, **Offenses**, **Involved**, **Vehicles**, and other tabs.
 
 New incidents typically start in a **Draft** workflow state so authors can edit until approval / supplement rules apply — see [Workflow, versions, and approval](workflow-versions-and-approval.md).
 
@@ -37,7 +37,6 @@ Work through:
 
 - Search first if a draft may already exist for the same event.
 - Prefer CAD create/link when a call sheet already exists — avoid orphan reports with no associated call when policy expects one.
-- Fire reports belong in **Fire Incidents**, not this Add path.
 
 ## Related
 
