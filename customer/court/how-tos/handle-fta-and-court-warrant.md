@@ -1,37 +1,36 @@
 # Handle FTA and court warrant
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![FTA case](../images/court-fta-warrants-bonds.png)
+![Failure to appear Procedural State menu](../../.gitbook/assets/court-fta-procedural-state-menu.png)
 
 ## Goal
 
-Mark failure to appear, set show cause, and start the warrant / bond path your court uses for enforcement.
+Work a failure to appear, recall an FTA warrant when needed, and review or resolve a bond.
 
 ## Prerequisites
 
-- Case that missed a required appearance
+- Case that missed a required appearance, or a case already in **FAILURE TO APPEAR** or **FTA WARRANT**
 - Modify rights; warrant claims as required by your agency
-- Understanding of whether LE or court staff issues the warrant in your process
+- Understanding of whether the court issues warrants. See **Court issues warrants** on [FTA, warrants, and bonds](../fta-warrants-bonds.md).
 
 ## Steps — FTA
 
-1. Open the case from the **calendar**, search, or an FTA work queue.
-2. Choose **Mark failure to appear** (or the equivalent enabled action).
-3. Set or confirm the **show-cause** date when prompted.
-4. Confirm the case is on the **FTA** track and appears in the FTA / show-cause queue.
+1. Open the case from the **calendar**, **Violations**, or **FTA - Missed Appearance** on the Dashboard.
+2. If the case is not yet marked, use **BATCH MARK "FAILURE TO APPEAR"** on **FTA - Missed Appearance**, or the enabled mark action. Set or confirm the second appearance date when prompted.
+3. On a **FAILURE TO APPEAR** case, open the **Procedural State** menu. Under **Scheduling**, use **Clear FTA**, **Change Second Appearance Date**, or **Enter Follow-Up Date**.
+4. Confirm the case is on the FTA track.
 
 ## Steps — warrant and bond
 
-1. From the FTA case, use the enabled **issue / update warrant** action when your court issues from Court. The action stays disabled when the defendant was **under 17 at the offense**.
-2. Confirm court-owned warrant fields; LE works service in [Warrants](../../rms/warrants/README.md) — see [Court-owned FTA and CPF](../../rms/warrants/court-owned-fta-cpf.md).
-3. If bond is ordered, use **Enter bond** / **Modify bond** on the case, or find the bond under **Bond search**.
+1. On an **FTA WARRANT** case, open the **Procedural State** menu. Use **Recall FTA Warrant**, **Mark Warrant Executed**, **Change Second Appearance Date**, or **Enter Follow-Up Date**.
+2. **Recall FTA Warrant** returns the case to FTA. Use **Clear FTA** next to return to Pre-Plea. Set **Second Appearance Date**, and use **Remove FTA Fee** or **Remove Warrant Fee** only when the court directs it. Choose **SAVE**, or **CANCEL** to leave the warrant unchanged.
+3. If the court issues new warrants, the judge uses **Issue Warrants** from the FTA case. That action stays disabled when the defendant was **under 17 at the offense**. Law enforcement works service in [Warrants](../../rms/warrants/README.md). See [Court-owned FTA and CPF](../../rms/warrants/court-owned-fta-cpf.md).
+4. If a surety bond is on the case, the warrant menu also offers **Modify Bond** and **Resolve Bond**. Open **Accounting** → **BOND & ESCROW** to post a bond receipt when the bond is **SET**, or to resolve the bond when it is **POSTED**.
 
-![Bond search](../images/court-bond-search.png)
+![FTA WARRANT Procedural State menu](../../.gitbook/assets/court-fta-warrant-procedural-state-menu.png)
 
-4. When the defendant appears or bond is resolved, use the enabled return-from-FTA / resolve-bond actions and update dates.
+![Recall FTA Warrant dialog](../../.gitbook/assets/court-recall-fta-warrant-dialog.png)
+
+![Bond and Escrow with a surety bond set](../../.gitbook/assets/court-bond-escrow-set.png)
 
 ## Review the probable cause statement
 
@@ -49,9 +48,9 @@ The judge cannot issue an FTA warrant unless the officer's probable cause statem
 
 ## Expected result
 
-- Case is on FTA (not stuck on an old appearance date).
-- Show-cause date is set when required.
-- Warrant and bond work are visible to the teams that must act next.
+- The FTA case has the right second appearance date, or has been cleared with **Clear FTA**.
+- A recalled FTA warrant returns the case to FTA, ready for **Clear FTA**.
+- Bond status is visible on **Accounting** → **BOND & ESCROW**.
 
 ## Related
 
