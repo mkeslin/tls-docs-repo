@@ -1,10 +1,6 @@
 # Flags, alerts, and medication
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Jail Command Center](images/jail-command-center.png)
+![Command Center episode drawer showing the current location, critical flags, alerts, and medications](../.gitbook/assets/jail-episode-drawer.png)
 
 Critical attention flags, operational alerts, and medication administration.
 
@@ -43,6 +39,8 @@ Changing a critical flag may require **Confirm Critical Flag Change**. Follow fa
 ## Medication Log (history)
 
 **Jail Intake** → **Medication Log** — search past administrations for audit.
+
+![Medication Log showing an administered medication, its dosage, time, and status](../.gitbook/assets/jail-medication-log.png)
 
 ## Tips
 

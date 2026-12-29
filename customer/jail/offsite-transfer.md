@@ -1,10 +1,6 @@
 # Offsite transfer
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Jail Command Center](images/jail-command-center.png)
+![Command Center episode drawer showing the current location, critical flags, alerts, and medications](../.gitbook/assets/jail-episode-drawer.png)
 
 Move a person to an offsite holding arrangement with a transfer packet.
 

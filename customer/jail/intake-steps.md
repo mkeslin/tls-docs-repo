@@ -1,10 +1,6 @@
 # Complete intake steps
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Intake booking](images/jail-intake-add.png)
+![Intake booking showing required and conditional steps and the Accept into Custody button](../.gitbook/assets/jail-intake-steps.png)
 
 Work the Jail Intake booking step list until the booking is ready for acceptance.
 

@@ -1,11 +1,5 @@
 # Cell checks and observation
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Jail Command Center](images/jail-command-center.png)
-
 Run observation passes from the Command Center and review history.
 
 ## Pass types (current product)
@@ -17,6 +11,8 @@ Run observation passes from the Command Center and review history.
 
 ## Start a pass
 
+![Start Pass dialog with Pass type and Group fields](../.gitbook/assets/jail-start-pass-dialog.png)
+
 1. On the Command Center left panel, open **Passes**.
 2. Choose **Start Pass**.
 3. Select **Pass type**, **Group** (as configured), then **Start**.
@@ -24,6 +20,8 @@ Run observation passes from the Command Center and review history.
 5. **Complete Pass** when finished, or **Cancel Pass** if the run must be aborted per policy.
 
 Progress shows counts such as complete / remaining.
+
+![Observation pass showing an unrecorded suicide check and the available observation options](../.gitbook/assets/jail-pass-runner.png)
 
 ## Who appears on a cell check
 
@@ -35,6 +33,8 @@ Suicide checks focus on people with the **Suicide Watch** critical flag.
 
 1. Open **Jail Intake** → **Pass History** (requires observation access).
 2. Search past passes for audit or supervisor review.
+
+![Pass History grid listing observation passes with their types, statuses, and times](../.gitbook/assets/jail-pass-history.png)
 
 ## Permissions
 

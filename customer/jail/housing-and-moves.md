@@ -1,10 +1,6 @@
 # Housing and moves
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Command Center housing](images/jail-command-center.png)
+![Jail Command Center Layout view showing unassigned people, facility locations, and A Block cells](../.gitbook/assets/jail-command-center-layout.png)
 
 Assign and change locations for people in custody.
 

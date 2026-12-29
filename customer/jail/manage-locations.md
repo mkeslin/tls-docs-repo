@@ -1,10 +1,6 @@
 # Manage locations
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Jail locations](images/jail-locations.png)
+![Manage Locations listing facility locations with their type, state, capacity, and group](../.gitbook/assets/jail-manage-locations.png)
 
 Configure housing and movement locations for the Jail Command Center.
 
@@ -14,6 +10,8 @@ Configure housing and movement locations for the Jail Command Center.
 2. Choose **Manage Locations** (requires jail access; edits need appropriate modify rights).
 
 ## Add or edit a location
+
+![Edit Facility Location dialog showing the settings for Cell A-1](../.gitbook/assets/jail-edit-location-dialog.png)
 
 1. **Add Location** / **Add Facility Location**, or open **Edit Facility Location**.
 2. Set:

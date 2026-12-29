@@ -1,6 +1,6 @@
 # Journey: Arrest to jail booking
 
-![Jail intake](images/jail-intake-add.png)
+![Booking Add wizard on the Select Person step with the person lookup field](../../.gitbook/assets/jail-booking-add-wizard.png)
 
 From an RMS arrest on an incident through jail intake and **Accept into Custody**.
 

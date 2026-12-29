@@ -1,10 +1,6 @@
 # Start a booking
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Start a booking](images/jail-intake-add.png)
+![Booking Add wizard on the Select Person step with the person lookup field](../.gitbook/assets/jail-booking-add-wizard.png)
 
 Create a jail booking and open intake.
 

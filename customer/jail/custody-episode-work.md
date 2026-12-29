@@ -1,9 +1,5 @@
 # Custody episode charges and property
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 After **Accept into Custody**, a **custody episode** ties together bookings, charges, property, and other intake work. This page covers episode-level **Charges** and property patterns that extend booking intake.
 
 ## Open a custody episode
@@ -13,6 +9,8 @@ Use **Jail Intake** → **Custody Search** to open the episode. The episode tabs
 ## Charges tab
 
 The **Charges** tab displays each charge on the episode as a separate card, showing its type, description, statute, and level.
+
+![Custody episode Charges tab showing offense and warrant cards and Add Charge / Hold](../.gitbook/assets/jail-episode-charges.png)
 
 | Action | When it appears |
 |--------|-----------------|
@@ -34,6 +32,8 @@ After **Accept into Custody**, a user with **Jail Intake — Approve** rights ca
 On the booking **Charges** step during intake, **Add Charge / Hold** is the primary button; open the split menu (**More add options**) for **Add Offense**.
 
 ## Property bags and seal status
+
+![Custody episode Property tab showing two sealed containers and Property Receipt](../.gitbook/assets/jail-episode-property.png)
 
 On the **Property** step (booking or episode property viewer):
 
