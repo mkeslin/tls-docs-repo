@@ -209,3 +209,15 @@
   * [Release](jail/release.md)
   * [Offsite transfer](jail/offsite-transfer.md)
   * [Reports and printouts](jail/reports.md)
+
+## Release notes
+
+* [Release Notes](release-notes/README.md)
+  * [Version 6.6](release-notes/v6-6.md)
+  * [Version 6.5](release-notes/v6-5.md)
+  * [Version 6.4](release-notes/v6-4.md)
+  * [Version 6.3](release-notes/v6-3.md)
+  * [Version 6.2](release-notes/v6-2.md)
+  * [Version 6.1](release-notes/v6-1.md)
+  * [Version 6.0](release-notes/v6-0.md)
+  * [Version 5](release-notes/v5.md)

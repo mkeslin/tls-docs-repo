@@ -450,3 +450,15 @@
   * [Release](customer/jail/release.md)
   * [Offsite transfer](customer/jail/offsite-transfer.md)
   * [Reports and printouts](customer/jail/reports.md)
+
+### Release notes
+
+* [Release Notes](customer/release-notes/README.md)
+  * [Version 6.6](customer/release-notes/v6-6.md)
+  * [Version 6.5](customer/release-notes/v6-5.md)
+  * [Version 6.4](customer/release-notes/v6-4.md)
+  * [Version 6.3](customer/release-notes/v6-3.md)
+  * [Version 6.2](customer/release-notes/v6-2.md)
+  * [Version 6.1](customer/release-notes/v6-1.md)
+  * [Version 6.0](customer/release-notes/v6-0.md)
+  * [Version 5](customer/release-notes/v5.md)
