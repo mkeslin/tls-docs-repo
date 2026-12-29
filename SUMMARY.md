@@ -295,12 +295,12 @@
   * [Evidence workshop](customer/training/evidence-workshop.md)
   * [Court clerk workshop](customer/training/court-clerk-workshop.md)
   * [Jail operations workshop](customer/training/jail-operations-workshop.md)
+* [FAQ](customer/support/faq.md)
 * [Support](customer/support/README.md)
   * [Contact Thin Line](customer/support/contact.md)
   * [What to include in a support request](customer/support/support-request.md)
   * [Remote assistance](customer/support/remote-assistance.md)
   * [In-app Feedback](customer/support/feedback.md)
-  * [FAQ](customer/support/faq.md)
   * [Troubleshooting](customer/support/troubleshooting.md)
   * [Help menu and Document Vault](customer/support/help-menu-and-document-vault.md)
 

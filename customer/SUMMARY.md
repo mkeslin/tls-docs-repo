@@ -48,12 +48,12 @@
   * [Evidence workshop](training/evidence-workshop.md)
   * [Court clerk workshop](training/court-clerk-workshop.md)
   * [Jail operations workshop](training/jail-operations-workshop.md)
+* [FAQ](support/faq.md)
 * [Support](support/README.md)
   * [Contact Thin Line](support/contact.md)
   * [What to include in a support request](support/support-request.md)
   * [Remote assistance](support/remote-assistance.md)
   * [In-app Feedback](support/feedback.md)
-  * [FAQ](support/faq.md)
   * [Troubleshooting](support/troubleshooting.md)
   * [Help menu and Document Vault](support/help-menu-and-document-vault.md)
 
