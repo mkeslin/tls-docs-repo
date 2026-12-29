@@ -142,7 +142,7 @@ Use one per row:
 | **Deferred** | Intentionally postponed with owner and reason in Notes |
 | **Not applicable** | No longer relevant; reason in Notes |
 
-These match the [Implementation workspace standard](../../internal/sops/deliver/implementation-workspace-standard.md) engagement statuses. Do not use document maturity labels (Placeholder, Draft, v1) as row statuses.
+These are the standard engagement statuses. Do not use document maturity labels (Placeholder, Draft, v1) as row statuses.
 
 ---
 

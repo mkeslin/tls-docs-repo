@@ -37,8 +37,6 @@ When remittance fee dollars need review or rebalance against State Quarterly lin
 2. Search the period / report context shown on the screen.
 3. Review proposed allocations, then verify/apply only when the totals match your finance review.
 
-<mark style="color:red;">**TODO:**</mark> Expand agency SOP screenshots and quarter close checklist once finance training confirms the final button labels for your filing path (Tyler ERP / CentralSquare / local GL).
-
 ## Related
 
 - [OCA Report](oca-report.md)

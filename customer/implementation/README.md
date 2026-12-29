@@ -21,7 +21,7 @@ These pages are **customer-safe**. They do not include Thin Line internal engine
 | [Go-live and hypercare brief](go-live-and-hypercare-brief.md) | Customer-facing notice of cutover and the hypercare window |
 | [TLETS onboarding and agency application](../tlets/onboarding.md) | Agency steps for generally available (GA) in-app TLETS queries |
 
-Thin Line facilitators: use the internal [Working session workbook template](../../internal/templates/working-session-workbook.md) during discovery meetings (not a customer handout).
+Thin Line facilitators: use the internal Working session workbook template during discovery meetings (not a customer handout).
 
 ## How to use this pack
 
