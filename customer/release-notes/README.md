@@ -19,9 +19,7 @@ Newest first.
 - [Version 6.5](v6-5.md) — 6.5.3 through 6.5.0
 - [Version 6.4](v6-4.md) — 6.4.23 through 6.4.0
 - [Version 6.3](v6-3.md) — 6.3.9 through 6.3.0
-- [Version 6.2](v6-2.md) — 6.2.1 through 6.2.9, and 6.2.0
+- [Version 6.2](v6-2.md) — 6.2.9 through 6.2.0
 - [Version 6.1](v6-1.md) — 6.1.0
 - [Version 6.0](v6-0.md) — 6.0.0
 - [Version 5](v5.md) — 5.8.0 through 5.0.0
-
-Earlier releases are available in the application from **Help → Release Notes**.
