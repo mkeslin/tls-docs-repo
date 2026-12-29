@@ -1,9 +1,5 @@
 # Role plan: Dispatcher / call-taker
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Full-console CAD dispatchers and call-takers  
 **Typical length:** Orientation + ~half day CAD
 

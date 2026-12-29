@@ -2,10 +2,6 @@
 
 Guides, walkthroughs, and reference material for agencies using Thin Line Software.
 
-{% hint style="info" %}
-**Version 6.7:** This documentation is based on Thin Line Software version 6.7. If you see a feature you'd like to use and your agency isn't on 6.7 yet, contact [Thin Line Software support](support/contact.md) to request an update.
-{% endhint %}
-
 ## Start here
 
 | Section | What you'll find |

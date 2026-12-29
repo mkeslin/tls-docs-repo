@@ -1,9 +1,5 @@
 # Court finance workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Court cashiers, court finance, collections clerks  
 **Goal:** Apply/accept payments, post deposit and revenue batches, handle a collections remittance, and run one statutory export  
 **Typical length:** ~half day  

@@ -1,6 +1,6 @@
 # Working across agencies
 
-![User menu with the Agency selector open, showing the current agency](../.gitbook/assets/gs-agency-switcher.png)
+![Header showing the current agency name, with the user menu open to the Agency selector](../.gitbook/assets/gs-working-across-agencies-header.png)
 
 How **agency context** differs from **product mode** (RMS / CAD / JAIL), how to switch agencies, and how to recover when lists look empty or actions are missing.
 
@@ -23,6 +23,8 @@ Always confirm **both** the mode and the agency name before you create a record.
 2. Use the **Agency** selector and choose the agency you need.
 3. Thin Line takes you to **Dashboard** home and reloads your session with the permissions for the agency you chose.
 4. Confirm the agency name in the header, then open Search, Add, Accept, Accounting, or the live CAD board.
+
+![Agency dropdown open in the user menu, listing two agencies available to the user](../.gitbook/assets/gs-agency-switcher-open.png)
 
 Your administrator and Thin Line implementation team decide which agencies your user can open. Seeing another agency’s records or master records without switching is set up by Thin Line Support — see [Agency settings](../admin/agency-settings.md).
 

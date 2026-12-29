@@ -1,9 +1,5 @@
 # What to include in a support request
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Clear requests get faster answers. Include as much of the following as you can.
 
 ## Required context

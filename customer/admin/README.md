@@ -32,6 +32,10 @@ Depending on your permissions, the menu shows these screens, in this order:
 
 **Codes** is shown only to users with the **Codes** admin permission, and **Offenses** is shown only to users with the **Offenses** admin permission. An agency administrator needs these permissions assigned separately to access either screen. See [Codes](codes.md) and [Offenses](offenses.md).
 
+**CAD** appears in the Admin menu when CAD is enabled for the active agency and the user has CAD admin permission.
+
+![Admin menu showing Agency & Module Settings, Codes, Offenses, Users, Roles, & Claims, Officers, and CAD, with CAD selected](../.gitbook/assets/admin-nav-with-cad.png)
+
 Your agency decides who holds administrative access. Give Admin access to a small set of trained administrators.
 
 ## Step-up verification for Users

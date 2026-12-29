@@ -1,9 +1,5 @@
 # Master records workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Any user who creates or links people, vehicles, property, or locations  
 **Goal:** Search before add, open and edit a live master, understand snapshots, and know when to merge  
 **Typical length:** ~90 minutes  

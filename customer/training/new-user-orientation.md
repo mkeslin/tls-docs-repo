@@ -1,9 +1,5 @@
 # New user orientation
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Any new Thin Line user  
 **Goal:** Log in, recognize the shell, open modules, find help  
 **Typical length:** ~2 hours  

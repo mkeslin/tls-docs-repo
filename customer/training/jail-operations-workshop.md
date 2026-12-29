@@ -1,9 +1,5 @@
 # Jail operations workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Booking / intake and Command Center (floor) staff — split by [role plans](roles/jail-intake.md) / [jail floor](roles/jail-floor.md)  
 **Goal:** Complete a booking through Accept into Custody; house, check, med-log, and release/transfer on the board  
 **Typical length:** ~3–4 hours combined, or 2 × ~2 hours (Intake then Floor)  

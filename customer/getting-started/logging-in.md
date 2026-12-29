@@ -67,9 +67,10 @@ Open **Profile & Settings** from the **Dashboard** menu, or from the user menu (
 
 1. Open **Profile & Settings**.
 2. Under **Log-In Settings**, select **Change Password**.
-3. Enter your new **Password** and select **Update Password**.
+3. In the **Change Password** dialog, complete the **Password**, **New Password**, and **Confirm Password** fields.
+4. Select **Update Password**.
 
-The change-password screen asks only for the new password — there are no current-password or confirm-password fields.
+![Change Password dialog with Password, New Password, and Confirm Password fields and the Update Password button](../.gitbook/assets/gs-change-password-dialog.png)
 
 Agency-wide settings live under [Admin](../admin/README.md), not in your profile.
 

@@ -93,6 +93,14 @@ Release notes are also available from **Help** → **Release Notes**.
 
 These appear as Dashboard menu items and as tabs on the Dashboard home when enabled. If one is missing, you lack permission or the agency has not enabled that mobile path.
 
+**Self-Dispatch**
+
+![Dashboard Self-Dispatch tab showing the assigned unit and open calls](../.gitbook/assets/gs-dashboard-self-dispatch.png)
+
+**Mobile Citations**
+
+![Dashboard Mobile Citations tab showing the In-Progress and Printed/Issued citation lists and the Add button](../.gitbook/assets/gs-dashboard-mobile-citations.png)
+
 ## Profile & Settings
 
 Use **Profile & Settings** to update your profile image, change your password or phone number, and reset personal settings. See [Sign in and sign out — Profile & Settings](logging-in.md#profile-settings).

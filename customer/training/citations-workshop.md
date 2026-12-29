@@ -1,9 +1,5 @@
 # Citations workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Officers, records staff, and supervisors who create or finish citations  
 **Goal:** Add or import a citation, complete tabs, issue, and understand court handoff  
 **Typical length:** ~2.5–3.5 hours (longer when practicing mobile Issue end-to-end)  

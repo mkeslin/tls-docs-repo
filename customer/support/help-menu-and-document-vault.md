@@ -2,6 +2,8 @@
 
 Select **Help** on the right side of the application header. Help opens on **Support**, with a side menu for the following pages.
 
+![Help side menu with Support, User Guide, Release Notes, CJIS Compliance, Document Vault, NIBRS Information, and About](../.gitbook/assets/support-help-menu-drawer.png)
+
 | Help menu item | What it contains |
 |---|---|
 | **Support** | Thin Line Software contact information and office hours, plus the **Remote Assistance** button. See [Contact Thin Line](contact.md) and [Remote assistance](remote-assistance.md). |
@@ -13,6 +15,8 @@ Select **Help** on the right side of the application header. Help opens on **Sup
 | **About** | The company name, your current RMS/CAD version, and the deployment date and time. |
 
 ## Document Vault
+
+![Document Vault showing the Agency Documents and Global Documents sections, with no documents available](../.gitbook/assets/support-document-vault.png)
 
 **Document Vault** requires the `Rms.DocumentVault.Access` permission. If you need access and don't see this menu item, ask your agency administrator. See [Users, roles, and claims](../admin/users-roles-claims.md).
 

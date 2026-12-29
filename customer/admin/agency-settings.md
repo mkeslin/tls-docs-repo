@@ -54,6 +54,8 @@ See [Dashboard](../getting-started/dashboard.md) for how notifications appear to
 
 ## Patrol
 
+![Patrol tab showing patrol stop workflows and traffic stop outcome dispositions](../.gitbook/assets/admin-agency-patrol-tab.png)
+
 The **Patrol** tab holds patrol stop settings for your agency. Completion outcomes map to CAD disposition codes, and Thin Line writes the disposition when a stop is completed.
 
 1. Open **Patrol** and choose **EDIT**.
@@ -67,11 +69,15 @@ The **Patrol** tab holds patrol stop settings for your agency. Completion outcom
 
 ## Reports
 
+![Reports tab showing Report Header Info with the agency name, address, and contact fields](../.gitbook/assets/admin-agency-reports-tab.png)
+
 1. Open **Reports** and choose **EDIT**.
 2. Under **Report Header Info**, update the agency name, address, and contact information that appear on reports.
 3. Save, then run a sample report from a training record to check the layout.
 
 ## Documents
+
+![Documents tab showing Document Information with the agency name, addresses, and contact fields](../.gitbook/assets/admin-agency-documents-tab.png)
 
 1. Open **Documents** and choose **EDIT**.
 2. Under **Document Information**, update the agency name, physical and mailing addresses, and contact information printed on documents.

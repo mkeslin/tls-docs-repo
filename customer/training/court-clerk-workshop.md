@@ -1,9 +1,5 @@
 # Court clerk workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Court clerks, cashiers, court administrators  
 **Goal:** Process a court violation from intake-style activation through common docket, payment, and queue work  
 **Typical length:** ~3–4 hours (half day)  

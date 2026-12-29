@@ -1,9 +1,5 @@
 # Training by role
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Recommended learning paths by **job role**. Each plan lists required workshops and guides in order — use them as the teaching script; do not invent product steps that are not documented.
 
 ## How to use

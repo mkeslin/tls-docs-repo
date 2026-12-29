@@ -1,14 +1,12 @@
 # In-app Feedback
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Send product comments to Thin Line from inside the application.
 
 ## Where to find it
 
 In the RMS shell, open **Feedback** from the lower part of the **right master records rail** (see [Master records](../getting-started/master-records/README.md)).
+
+![Dashboard with the Feedback button at the bottom of the right rail and the Send us your feedback panel open](../.gitbook/assets/support-feedback-panel.png)
 
 ## When to use Feedback vs a support call
 

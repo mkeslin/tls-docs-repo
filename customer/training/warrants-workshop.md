@@ -1,9 +1,5 @@
 # Warrants workshop
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 **Audience:** Records / warrants officers, patrol who record service, and court staff who coordinate FTA/CPF  
 **Goal:** Search and maintain a warrant, record a service attempt, and understand court-owned FTA/CPF vs local add  
 **Typical length:** ~2 hours  
