@@ -1,14 +1,10 @@
 # Getting started
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Orientation for new Thin Line users: how to sign in, find your way around the application, and get to the guides for your role.
 
 ## Your first session
 
-1. [Sign in and sign out](logging-in.md) — first-time login, everyday sign-in, your profile and password, and signing out.
+1. [Sign in and sign out](logging-in.md) — registering from your invitation, everyday sign-in, your profile and password, and signing out.
 2. [Navigating Thin Line](application-shell.md) — screen layout, product modes (RMS / CAD / JAIL), modules, and the header and user menu.
 3. [Dashboard](dashboard.md) — your tasks, What’s New, mobile shortcuts, and report history.
 4. [Working across agencies](working-across-agencies.md) — confirm the agency in the header, and switch agencies when your login can open more than one.

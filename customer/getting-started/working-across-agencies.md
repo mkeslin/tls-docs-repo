@@ -1,10 +1,6 @@
 # Working across agencies
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Modules and agency context](images/getting-started-modules-rail.png)
+![User menu with the Agency selector open, showing the current agency](../.gitbook/assets/gs-agency-switcher.png)
 
 How **agency context** differs from **product mode** (RMS / CAD / JAIL), how to switch agencies, and how to recover when lists look empty or actions are missing.
 
@@ -25,8 +21,8 @@ Always confirm **both** the mode and the agency name before you create a record.
 
 1. Open the **user menu** (your avatar, upper right).
 2. Use the **Agency** selector and choose the agency you need.
-3. Wait for the agency name in the header to update.
-4. Then open Search, Add, Accept, Accounting, or the live CAD board.
+3. Thin Line takes you to **Dashboard** home and reloads your session with the permissions for the agency you chose.
+4. Confirm the agency name in the header, then open Search, Add, Accept, Accounting, or the live CAD board.
 
 Your administrator and Thin Line implementation team decide which agencies your user can open. Seeing another agency’s records or master records without switching is set up by Thin Line Support — see [Agency settings](../admin/agency-settings.md).
 
@@ -47,7 +43,7 @@ Your administrator and Thin Line implementation team decide which agencies your 
 |--------------|--------------|-------------|
 | Empty Search / “no records” for a number you know | Wrong agency in header | Switch agency; search again |
 | Empty CAD board or Jail Command Center | Wrong dispatch / facility agency | Switch; confirm with supervisor which agency owns the board |
-| No **Accounting** / deposit tools | Not on a court agency (or missing claims) | Switch to court agency; ask admin for claims |
+| No **Accounting** / deposit tools | Not on a court agency (or missing permissions) | Switch to court agency; ask admin for permissions |
 | No **Accept into Custody** | Not on jail facility agency, or booking not ready | Switch to facility; finish [intake](../jail/intake-steps.md) |
 | **Create Incident** disabled on CAD | No unit from **your** target agency on the call | Assign that agency’s unit first — [Related incidents](../cad/related-incidents-and-citations.md) |
 | “I see the number in a note but cannot open the record” | Record owned by another agency; no access or wrong header | Switch agency; if still blocked, ask admin whether sharing is enabled |

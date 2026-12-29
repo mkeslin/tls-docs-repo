@@ -1,16 +1,12 @@
 # Journey: Court warrant to LE service
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 ![Warrant for service](images/rms-warrant-detail.png)
 
 How a court-issued FTA or CPF warrant reaches law enforcement for service, and how each side keeps status aligned.
 
 ## When to use this journey
 
-- Court clerks and PD warrant desks training together  
+- Judges, court clerks, and PD warrant desks training together  
 - Agencies where Court creates **COURT OWNED** warrants that LE serves in WAR  
 - Clarifying which **agency** header to use at each step  
 
@@ -28,11 +24,13 @@ flowchart LR
 
 ## Steps
 
-### 1. Court issues the warrant (court agency)
+### 1. The judge issues the warrant (court agency)
+
+Issuing warrants is **judge-only**. Clerks prepare and track the cases, but the **Issue Warrants** action is available only to a judge.
 
 1. Confirm header agency is the **court** agency.  
 2. Open the court violation / work queue that needs enforcement ([Court — FTA, warrants, and bonds](../../court/fta-warrants-bonds.md)).  
-3. Use **Issue FTA warrant** or **Issue CPF warrant(s)** per case type.  
+3. The judge uses **Issue Warrants** (**Issue FTA warrant** or **Issue CPF warrant(s)**, per case type).  
 4. Confirm the linked warrant appears for LE (type/status per your codes).
 
 Clerks do **not** invent a second LE-only warrant to “help” service — that creates duplicates.

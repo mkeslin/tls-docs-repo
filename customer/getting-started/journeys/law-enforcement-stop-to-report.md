@@ -1,9 +1,5 @@
 # Journey: Law enforcement — stop to report
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 ![Incident report](images/rms-incident-detail.png)
 
 From a traffic stop or call for service through records, evidence, and (when applicable) court.

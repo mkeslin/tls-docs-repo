@@ -1,9 +1,5 @@
 # Common workflows
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Cross-module (and often cross-agency) paths that show how everyday work moves through Thin Line. Use these after [Navigating Thin Line](../application-shell.md), [Dashboard](../dashboard.md), and [Working across agencies](../working-across-agencies.md); open the linked module guides for screen-level detail.
 
 | Workflow | Audience | Path |

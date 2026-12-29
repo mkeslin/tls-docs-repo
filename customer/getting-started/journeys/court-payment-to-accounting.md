@@ -1,9 +1,5 @@
 # Journey: Court payment to accounting
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 ![Accounting dashboard](images/accounting-dashboard.png)
 
 From a payment on a court case at the window or online through acceptance, deposit, and optional collections.
@@ -44,7 +40,7 @@ A successful card payment is not the same as court acceptance.
 
 ### 3. Accept payment
 
-1. Open the payment acceptance work queue (**Payment — accept new** / **Batch Accept Payments**).
+1. Open the payment acceptance work queue (**Payment - Accept New** / **Batch Accept Payments**).
 2. Review and accept.
 3. Provide the **final receipt** after acceptance.
 

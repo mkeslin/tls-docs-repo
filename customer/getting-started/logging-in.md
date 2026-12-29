@@ -1,56 +1,85 @@
 # Sign in and sign out
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+First-time registration, everyday sign-in, your profile and password, and signing out.
 
-![Application after login](images/getting-started-application-shell.png)
-
-First-time and everyday access to Thin Line, your profile and password, and signing out.
+![Sign-in screen with the CJIS use notice, the Email field, and the Agree & Continue button](../.gitbook/assets/gs-sign-in-email.png)
 
 ## What you need
 
-Thin Line (or your agency administrator) provides:
+- Your agency’s Thin Line **website address** (URL)
+- The **email address** your account was set up with
+- Your **invitation email**, if you have not registered yet
 
-- Your agency’s **website address** (URL)
-- Your **username**
-- A **temporary password** (first login or after a reset)
+You sign in with your **email address**, not a separate username. There is no agency picker on the sign-in screen — your agency appears in the header after you sign in.
 
-## First-time login
+<a id="first-time-login"></a>
 
-1. Open the website address in a supported browser.
-2. Enter your **username** and **temporary password**, then log in.
-3. When prompted to change your password:
-   - Enter the temporary password as **Current password**
-   - Enter and confirm your new password
-4. Continue into the application.
+## First-time registration
 
-### Password requirements
+New users register from an **invitation email**. There is no temporary password.
 
-Requirements depend on your agency’s IT / identity setup. At a minimum, use **at least 8 characters**. Prefer a unique password you do not reuse elsewhere.
+1. Open the link in your invitation email.
+2. Create your password. It must be **at least 8 characters**.
+3. Verify your phone number when prompted.
+4. If you like, set up a passkey or an authenticator app for signing in.
+5. Sign in with your email address.
 
-## Everyday login
+If you try to sign in before you register, Thin Line shows *“Please click the link in your invitation email to register.”* Open that invitation link to finish registering. If you cannot find the invitation, ask your agency administrator to send it again.
 
-1. Open your agency’s Thin Line URL (bookmark `/dashboard` or the landing page Thin Line gave you — not only a stale login-only link).
-2. Enter username and password.
-3. Select **Log In**.
+## Everyday sign-in
 
-Confirm the **agency** name in the header after login if you can access more than one agency.
+1. Open your agency’s Thin Line URL (bookmark the address ending in `/dashboard`, or the landing page Thin Line gave you).
+2. Read the use notice, enter your **Email**, and select **Agree & Continue**.
+3. Enter your **Password** and select **Log In**.
 
-## Forgotten username or password
+On the password step you can also:
 
-Contact your **agency administrator**. They can reset you to a temporary password. Then follow [First-time login](#first-time-login) to set a permanent password.
+- Select **Send Email Code** to receive a sign-in code by email instead of entering your password.
+- Select **Forgot Password?** to reset your password (see below).
+- Select **Change Email** to go back and enter a different email address.
 
-Thin Line support does not reset passwords for end users when your agency owns local administration — see [Support](../support/README.md).
+After you sign in, confirm the **agency** name in the header if you can access more than one agency — see [Working across agencies](working-across-agencies.md).
 
-## Profile and password
+## Forgot your password
 
-1. Open **Profile & Settings** from the **Dashboard** menu, or from the user menu (your avatar in the upper-right header).
-2. Review your display name and username.
-3. Change your password when your agency policy requires it.
-4. Update your photo or preferences if those options are available to you.
+1. On the password step, select **Forgot Password?**.
+2. Thin Line emails you a password reset link (*“We've sent a password reset link to…”*).
+3. Open the link and choose a new password.
+
+If the reset email does not arrive, check your spam folder, then contact your agency administrator.
+
+<a id="profile-and-password"></a>
+<a id="profile-settings"></a>
+
+## Profile & Settings
+
+![Profile & Settings with Log-In Settings (Change Password, Change Phone Number), Upload New Image, and Reset Settings](../.gitbook/assets/gs-profile-login-settings.png)
+
+Open **Profile & Settings** from the **Dashboard** menu, or from the user menu (your avatar in the upper-right header).
+
+| Area | What you can do |
+|------|-----------------|
+| **Log-In Settings** | **Change Password** and **Change Phone Number** |
+| **Profile Image Settings** | **Upload New Image** to change your profile picture |
+| **Reset Settings** | **Unhide "What's New"**, **Clear Recent/Favorites**, **Reset CAD Settings**, and **Reset RMS Settings** |
+
+### Change your password
+
+1. Open **Profile & Settings**.
+2. Under **Log-In Settings**, select **Change Password**.
+3. Enter your new **Password** and select **Update Password**.
+
+The change-password screen asks only for the new password — there are no current-password or confirm-password fields.
 
 Agency-wide settings live under [Admin](../admin/README.md), not in your profile.
+
+## Password and session security
+
+- Passwords must be **at least 8 characters**. Prefer a unique password you do not reuse elsewhere.
+- Passwords expire every **12 weeks**.
+- You cannot reuse any of your **last 10 passwords**.
+- After **5 failed sign-in attempts**, the account is locked. Contact your agency administrator if this happens.
+- For security, Thin Line asks you to sign in again after **12 hours**. A banner appears first: *“For security reasons, you will be signed out in N minutes…”* with a **Re-Authenticate** button. Select **Re-Authenticate** to keep working without losing your place.
 
 ## Sign out
 

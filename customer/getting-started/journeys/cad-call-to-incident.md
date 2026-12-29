@@ -1,9 +1,5 @@
 # Journey: CAD call to incident
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 ![Live CAD](images/cad-live-console.png)
 
 From a live call for service through unit response and into an RMS incident report.
@@ -68,7 +64,7 @@ Follow your agency’s reportable-event rules. Not every cleared call needs an i
 
 | Symptom | What to check |
 |---------|----------------|
-| Cannot open CAD | Claims + agency CAD enablement; header mode |
+| Cannot open CAD | Permissions + agency CAD enablement; header mode |
 | Create Incident disabled | No unit from that agency on the call |
 | Disposition missing | Units still active on the call |
 | Cannot find old call | Use CAD Records, not live CAD |

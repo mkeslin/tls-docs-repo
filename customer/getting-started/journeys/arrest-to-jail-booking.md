@@ -1,9 +1,5 @@
 # Journey: Arrest to jail booking
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 ![Jail intake](images/jail-intake-add.png)
 
 From an RMS arrest on an incident through jail intake and **Accept into Custody**.
@@ -44,7 +40,7 @@ flowchart LR
    - Header **JAIL** → **Add Booking**, or  
    - **Jail Intake** → **Booking Add**, or  
    - Agency-enabled path from the incident / arrestee when configured.  
-4. In the wizard: **Select Person** (prefer master match) → arrest details → facility details → **Create Booking**.
+4. In the wizard: **Select Person** (prefer master match) → **Enter Arrest Details** → **Enter Facility Details** → **Review Information** → **Create Booking**.
 
 ### 3. Complete intake
 

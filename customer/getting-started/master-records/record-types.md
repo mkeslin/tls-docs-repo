@@ -1,20 +1,20 @@
 # Record types
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
+![Master Person card for HAMATO, LEONARDO, showing the General section](../../.gitbook/assets/gs-master-person-card-general.png)
 
-![Masters — open a master type from the right rail](images/getting-started-modules-rail.png)
-
-The five master record types — **Persons**, **Organizations**, **Vehicles**, **Property**, and **Locations** — and the tabs on each card.
+The five master record types — **Persons**, **Organizations**, **Vehicles**, **Property**, and **Locations** — and the sections on each card.
 
 To find or add a master record, see [Master records](README.md).
 
-## Tabs shared by every type
+## Sections shared by every type
 
-Every master card uses the same basic layout:
+A master card does not use horizontal tabs. The sections are in a **section dropdown** (for example **General ▾**) at the top left of the card. Open the dropdown and choose a section.
 
-| Tab | Contents |
+![Master Person card with the section dropdown open: General, Records, Associations, SMTs, Notes, Attachments, and History](../../.gitbook/assets/gs-master-person-section-menu.png)
+
+Every master card uses the same basic sections:
+
+| Section | Contents |
 |-----|----------|
 | **General** | Identity fields for that type (see each section below) |
 | **Records** | Module records linked to this master (incidents, citations, and more) |
@@ -29,9 +29,9 @@ The shared **Persons** master for people across Thin Line.
 
 1. Right rail → **Persons**.
 2. Search or add (see [Master records](README.md)).
-3. Open the person card. In addition to the shared tabs, persons have:
+3. Open the person card. In addition to the shared sections, persons have:
 
-| Tab | Contents |
+| Section | Contents |
 |-----|----------|
 | **General** | Name, DOB/DOD, identifiers (SSN, DL, FBI #, SID, agency IDs), demographics, aliases, phones, emails, unknown-person flags |
 | **Associations** | Linked locations, vehicles, property, organizations, other persons |
@@ -40,7 +40,12 @@ The shared **Persons** master for people across Thin Line.
 
 ### Attachments and avatar
 
+![Master Person card Attachments section with an image attachment and the Upload Attachment button](../../.gitbook/assets/gs-master-person-attachments.png)
+
 There is no separate “Photos” product name — use **Attachments**. The first or designated attachment can serve as the person’s **avatar** in the UI.
+
+- Select **Upload Attachment** to open **Upload Files**. One upload can total up to **500 MB**. Use **Link existing video** to attach a video that is already stored.
+- Depending on the file, an attachment offers **View PDF**, **Download**, **Edit Attachment**, **Print Images**, **Set as Primary Image**, and delete.
 
 ### Tags and cues
 
@@ -60,7 +65,7 @@ The shared **Organizations** master for businesses and other organizations.
 2. Search by name / type (and advanced fields as shown).
 3. Open the organization card.
 
-| Tab | Contents |
+| Section | Contents |
 |-----|----------|
 | **General** | Name, organization type, and related identity fields |
 | **Associations** | Linked locations, vehicles, property, persons |
@@ -83,7 +88,7 @@ The shared **Vehicles** master for plates, VINs, and vehicle identity.
 2. Search by plate, VIN, make/model, and related fields.
 3. Open the vehicle card.
 
-| Tab | Contents |
+| Section | Contents |
 |-----|----------|
 | **General** | Category, year, make, model, style, colors, VIN, license plate # / state / country |
 | **Records** | Module records that used this vehicle |
@@ -103,7 +108,7 @@ The shared **Property** master for items — distinct from Evidence room custody
 2. Search by type, brand, model, serial #, description, and related fields.
 3. Open the property card.
 
-| Tab | Contents |
+| Section | Contents |
 |-----|----------|
 | **General** | Type, brand, model, serial #, color, description; drug-related fields when applicable |
 | **Evidence** | Evidence numbers linked to this master property — see [Evidence](../../rms/evidence/README.md) |
@@ -134,7 +139,7 @@ The shared **Locations** master for addresses and places.
 2. Search by address, city, type, and related fields.
 3. Open the location card.
 
-| Tab | Contents |
+| Section | Contents |
 |-----|----------|
 | **General** | Location type, address lines, city, state, ZIP (labels vary by type) |
 | **Records** | Module records that used this location |

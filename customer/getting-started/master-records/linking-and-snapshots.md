@@ -1,10 +1,6 @@
 # Linking records and saved copies
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Masters linking](images/getting-started-modules-rail.png)
+![Master Person card — the live master record](../../.gitbook/assets/gs-master-person-card-general.png)
 
 How modules attach to master records, and why a case sometimes shows older details than the live master.
 
