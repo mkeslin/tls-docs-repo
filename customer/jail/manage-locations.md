@@ -21,7 +21,7 @@ Configure housing and movement locations for the Jail Command Center.
    - **State** (required)
    - **Location Type** (required) — for example holding, intake, cell, court, visitation, offsite (codes are agency-configured)
    - **Group** (optional organizational grouping)
-   - **Include in cell checks** — when on, the location participates in **CELL CHECK** scope
+   - **Include in cell checks** — choose from the list whether to inherit the setting, include the location in **CELL CHECK** scope, or exclude it
    - **Capacity** (required)
 3. Save.
 
@@ -30,7 +30,7 @@ Configure housing and movement locations for the Jail Command Center.
 | Setting | Effect |
 |---------|--------|
 | Missing locations | Officers cannot house people; **Unassigned** grows |
-| **Include in cell checks** off | Location omitted from routine cell-check passes |
+| **Include in cell checks** set to exclude | Location omitted from routine cell-check passes |
 | Wrong capacity / type | Layout and planning become misleading |
 
 ## Tips

@@ -113,7 +113,7 @@ The far-right rail opens master record searches and a few shared tools:
 | Header **CAD** | Live dispatch console — [CAD](../cad/README.md) |
 | Left-rail **CAD Records** | Search historical CAD data — [CAD Records](../cad/records/README.md) |
 | Header **JAIL** | Jail Command Center / jail ops shell — [Jail](../jail/README.md) |
-| Left-rail **Jail Intake** | Booking search and intake steps |
+| Left-rail **Jail Intake** | **Custody Search** and intake steps |
 
 ### Tips
 

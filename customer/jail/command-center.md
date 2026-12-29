@@ -18,13 +18,14 @@ Day-to-day use of the **Jail Command Center** (header **JAIL**).
 
 | Area | Purpose |
 |------|---------|
-| **Heartbeat** | Metrics: **Active**, **Onsite**, **Offsite**, **Unassigned**, **Suicide Watch**, **Due Now**, **Overdue** — click to filter |
+| **Heartbeat** | Click **Active**, **Onsite**, **Offsite**, **Unassigned**, or **Suicide Watch** to filter the board. **Due Now** and **Overdue** are display-only. **Unassigned** appears in the heartbeat only when its count is above 0 |
 | Top actions | **Search by name**, **Notification sounds**, **Add Booking**, roster **View PDF** / **Download PDF**, **RMS Records** |
 | **Roster** / **Layout** | List vs location-oriented views; **Hide Empty Locations** on Layout |
-| Sections | **In Booking Process**, **Onsite**, **Offsite**, **Unassigned** |
+| Roster sections | **In Booking Process**, **Onsite**, **Offsite** |
+| Layout zone | **Unassigned** — people who have not been assigned a location |
 | Left panel | **Passes** (Start Pass) and **Medications** (due / upcoming) |
 | Location rail | Destinations for moves + **Live Feed** at the bottom |
-| Episode drawer | Selected person — flags, alerts, location, meds, Move / Release / Transfer out |
+| Episode drawer | Selected person — flags, alerts, location, meds, Move / Release / Transfer Out |
 | In-booking checklist rail | When a booking is in progress, shows person name, booking status, **Open Booking**, and **Custody Timeline** quick actions |
 
 **Transfer Log** is not currently shown on the board in the shipping UI — use search/history paths your agency documents instead.
@@ -34,7 +35,7 @@ Day-to-day use of the **Jail Command Center** (header **JAIL**).
 | View | Use when |
 |------|----------|
 | **Roster** | Scan who is in custody; open an episode quickly; **Sort: Name** / **Sort: Location** |
-| **Layout** | See occupancy by cell/location for housing |
+| **Layout** | See occupancy by cell/location for housing; people without a location appear in the **Unassigned** zone |
 
 ## In Booking Process
 
@@ -46,12 +47,12 @@ Day-to-day use of the **Jail Command Center** (header **JAIL**).
 
 | Panel | Actions |
 |-------|---------|
-| **Passes** | **Start Pass** → choose **Pass type** (**CELL CHECK** / **SUICIDE CHECK**), **Group**, **Start** — see [Cell checks](observation-and-cell-checks.md) |
-| **Medications** | **Next scheduled** / **Upcoming (next 90 minutes)** — see [Flags, alerts, and medication](flags-alerts-medication.md) |
+| **Passes** | **Next scheduled**; **Start Pass** → choose **Pass type** (**CELL CHECK** / **SUICIDE CHECK**), **Group**, **Start** — see [Cell checks](observation-and-cell-checks.md) |
+| **Medications** | **Upcoming (next 90 minutes)** — see [Flags, alerts, and medication](flags-alerts-medication.md) |
 
 ## Filters
 
-Heartbeat chips and banners such as **Filtering: Suicide Watch Only**. Use **Clear filters** when you need the full board.
+Click **Active**, **Onsite**, **Offsite**, **Unassigned**, or **Suicide Watch** in the heartbeat to filter the board. A banner such as **Filtering: Suicide Watch Only** shows the active filter. Use **Clear filters** when you need the full board. **Due Now** and **Overdue** show counts only and do not filter the board.
 
 ## Live updates
 

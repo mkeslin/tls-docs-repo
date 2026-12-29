@@ -16,7 +16,7 @@
 | Block | Minutes | Guide | Exercise |
 |-------|--------:|-------|----------|
 | Overview | 10 | [Jail](../jail/README.md) | Intake vs **JAIL** Command Center |
-| Getting around | 15 | [Getting around](../jail/getting-around.md) | Open board + Booking Search |
+| Getting around | 15 | [Getting around](../jail/getting-around.md) | Open board + **Custody Search** |
 | Start booking | 20 | [Start a booking](../jail/start-a-booking.md) | Wizard through **Create Booking** |
 | Intake steps | 40 | [Complete intake steps](../jail/intake-steps.md) | Mark Complete; defer one conditional |
 | Accept | 20 | [Accept into Custody](../jail/accept-into-custody.md) | Accept; find episode |

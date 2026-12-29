@@ -10,11 +10,11 @@ Move a person to an offsite holding arrangement with a transfer packet.
 
 ## When to use
 
-Use **Transfer out** / the **Offsite Transfer** wizard when policy requires a documented packet (not only a casual [housing move](housing-and-moves.md) to an offsite location type).
+Use **Transfer Out** / the **Offsite Transfer** wizard when policy requires a documented packet (not only a casual [housing move](housing-and-moves.md) to an offsite location type).
 
 ## Wizard
 
-1. Open the episode → **Transfer out** (dialog **Offsite Transfer**).
+1. Open the episode → **Transfer Out** (dialog **Offsite Transfer**).
 2. **Offsite Details & Location**
    - **Offsite holding location** (required)
    - **Offsite / receiving facility name** (required)

@@ -194,7 +194,7 @@
   * [Start a booking](jail/start-a-booking.md)
   * [Complete intake steps](jail/intake-steps.md)
   * [Custody episode charges and property](jail/custody-episode-work.md)
-  * [Accept Into Custody](jail/accept-into-custody.md)
+  * [Accept into Custody](jail/accept-into-custody.md)
   * [Command Center basics](jail/command-center.md)
   * [Housing and moves](jail/housing-and-moves.md)
   * [Manage locations](jail/manage-locations.md)

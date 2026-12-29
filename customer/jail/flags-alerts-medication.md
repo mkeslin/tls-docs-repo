@@ -16,6 +16,7 @@ On the episode drawer:
 |------|-----|
 | **Suicide Watch** | Heightened observation; drives suicide-check scope |
 | **Escape Risk** | Heightened security attention |
+| **MEDICAL EMERGENCY** | Alerts staff to a medical emergency |
 
 Changing a critical flag may require **Confirm Critical Flag Change**. Follow facility policy for who may set or clear these flags.
 
@@ -33,7 +34,7 @@ Changing a critical flag may require **Confirm Critical Flag Change**. Follow fa
 
 ## Log administration (Command Center)
 
-1. Open **Medications** on the left panel (**Next scheduled** / **Upcoming (next 90 minutes)**).
+1. Open **Medications** on the left panel (**Upcoming (next 90 minutes)**).
 2. Open the due item → dialog **Log medication administration**.
 3. Set status **ADMINISTERED** or **UNABLE TO ADMINISTER**.
 4. Confirm **Administration date/time**.

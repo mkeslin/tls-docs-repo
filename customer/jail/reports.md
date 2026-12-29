@@ -13,6 +13,9 @@ Common Jail prints and PDFs.
 | Output | Where |
 |--------|-------|
 | **Booking detail** PDF | Booking header — **View PDF** / **Download PDF** |
+| **Custody details — View PDF** / **Custody details — Download** | After **Accept into Custody** — **Print** menu in the custody episode header |
+| **Booking details — View PDF** / **Booking details — Download** | After **Accept into Custody** — **Print** menu in the custody episode header |
+| Custody Search PDF | **Custody Search** grid — **View PDF** / **Download PDF** |
 | Step / packet PDFs | From intake steps when your agency uses paper packets |
 
 ## Command Center

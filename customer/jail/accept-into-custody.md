@@ -29,7 +29,7 @@ Required intake steps are complete. Conditional steps are completed, deferred, s
 
 ## Accept
 
-1. Open the booking (**In Booking Process** → **Open booking**, or Booking Search).
+1. Open the booking (**In Booking Process** → **Open booking**, or **Custody Search**).
 2. Confirm person, charges, and custody details.
 3. Choose **Accept into Custody**.
 4. Confirm any final prompt.

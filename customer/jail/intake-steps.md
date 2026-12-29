@@ -47,6 +47,7 @@ Booking details show a **sidebar step list** and a panel for the selected step. 
 | **Defer** (status) | Screening cannot finish; capture a **reason** when required |
 | **Skip** / NOT APPLICABLE | Step does not apply |
 | **Re-open for Edit** | Fix a completed step |
+| **Re-open to enter data** | Shown on the banner of a skipped or deferred step; select it to reopen the step and enter data |
 
 Incomplete **required** steps block **Accept into Custody**. Conditional steps may also block depending on readiness rules — resolve banners before accepting.
 

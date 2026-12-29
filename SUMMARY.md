@@ -435,7 +435,7 @@
   * [Getting around](customer/jail/getting-around.md)
   * [Start a booking](customer/jail/start-a-booking.md)
   * [Complete intake steps](customer/jail/intake-steps.md)
-  * [Accept Into Custody](customer/jail/accept-into-custody.md)
+  * [Accept into Custody](customer/jail/accept-into-custody.md)
   * [Command Center basics](customer/jail/command-center.md)
   * [Housing and moves](customer/jail/housing-and-moves.md)
   * [Manage locations](customer/jail/manage-locations.md)
