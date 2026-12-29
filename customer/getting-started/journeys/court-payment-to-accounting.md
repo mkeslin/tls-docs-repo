@@ -53,6 +53,8 @@ See [From Court payments](../../accounting/from-court-payments.md).
 
 ### 5. Accounting close-out (finance)
 
+![Accounting Dashboard Processing tab showing deposit and revenue allocation drafts ready to post](../../.gitbook/assets/accounting-dashboard-processing.png)
+
 1. Open [Accounting](../../accounting/README.md) (court agency + access).
 2. **Create & Post Batches** from the [dashboard](../../accounting/dashboard.md) or [Deposit batches](../../accounting/deposit-batches.md). That posts the deposit and its matching [revenue allocation](../../accounting/revenue-allocation.md) together. If allocation fails, the deposit is rolled back too.
 3. For online card payments, use [Payment Ledger / Payouts](../../accounting/online-payments-and-payouts.md) and [Reconciliation](../../accounting/reconciliation-and-disputes.md).

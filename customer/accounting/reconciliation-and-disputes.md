@@ -1,14 +1,10 @@
 # Reconciliation and disputes
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Deposit batches / reconciliation](images/accounting-deposit-batches.png)
-
 Verify Thin Line settlement data against the card processor, and track chargebacks.
 
 ## Payment Reconciliation
+
+![Payment Reconciliation Runs showing Verify Only mode and scheduled verification results](../.gitbook/assets/accounting-payment-reconciliation.png)
 
 1. Open **Accounting** → **Payment Reconciliation**.
 2. Review verify runs (daily job and/or **Run Now**).
@@ -19,12 +15,16 @@ Verify Thin Line settlement data against the card processor, and track chargebac
 
 ## Payout Reconciliation
 
+![Payout Reconciliation Runs showing Verify & Heal mode, filters, and scheduled results](../.gitbook/assets/accounting-payout-reconciliation.png)
+
 1. Open **Accounting** → **Payout Reconciliation**.
 2. Run or review verifies against payout / settlement batches.
 3. Check the **Run Mode**. **Payout Reconciliation** defaults to **VERIFY & HEAL**; switch to **VERIFY ONLY** if you want to check without correcting mismatches.
 4. Use the same caution with **VERIFY & HEAL** — it may create or update batches.
 
 ## Charge Disputes
+
+![Charge Disputes page with the Sync Charge Disputes from Stripe panel and dispute columns](../.gitbook/assets/accounting-charge-disputes.png)
 
 1. Open **Accounting** → **Charge Disputes**.
 2. Search synced chargeback / dispute rows.

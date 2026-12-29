@@ -1,14 +1,10 @@
 # Online payments and payouts
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Accounting transactions](images/accounting-transactions.png)
-
 Track card/online payments (Stripe) from intent through bank payout.
 
 ## Payment Ledger
+
+![Payment Ledger Search showing payment, processing fee, Stripe fee, platform fee, and court amount columns](../.gitbook/assets/accounting-payment-ledger.png)
 
 1. Open **Accounting** → **Payment Ledger**.
 2. Search online payments (amount, fees, transaction set, payment intent, dates).
@@ -17,6 +13,8 @@ Track card/online payments (Stripe) from intent through bank payout.
 Ledger rows are typically created automatically when online payments flow through the system.
 
 ## Payout Batch
+
+![Payout Batch Search with Sync Stripe Payouts and Sync Transfer Reversals panels](../.gitbook/assets/accounting-payout-batches.png)
 
 1. Open **Accounting** → **Payout Batch**.
 2. Search payout batches that represent Stripe payouts to the agency bank.

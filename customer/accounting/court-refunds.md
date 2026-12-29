@@ -1,9 +1,5 @@
 # Court refund disbursement
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Pay refund dues owed back to violators after fee corrections or payment overpayments.
 
 ## When to use refunds
@@ -27,9 +23,13 @@ Refund events also appear on the case **History** / timeline.
 
 ## Court Refund Disbursement Batches
 
+![Court Refund Disbursement Batches page with search filters and the New Batch button](../.gitbook/assets/accounting-court-refund-batches.png)
+
 Court refunds are paid by check.
 
 ### Create a batch
+
+![New Court Refund Disbursement Batch dialog with four eligible refund dues selected](../.gitbook/assets/accounting-court-refund-new-batch-eligible.png)
 
 1. Open **Accounting** → **Court Refund Disbursement Batches**.
 2. Choose **New Batch**.

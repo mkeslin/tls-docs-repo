@@ -1,10 +1,6 @@
 # Accounting dashboard
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Accounting dashboard](images/accounting-dashboard.png)
+![Accounting Dashboard Processing tab showing deposit and revenue allocation drafts ready to post](../.gitbook/assets/accounting-dashboard-processing.png)
 
 1. Open **Accounting** from the left rail (court agency + accounting access).
 2. Choose **Dashboard**.
@@ -21,6 +17,8 @@ At the top of **Processing**, the **Status** chip and its accompanying message s
 On **Deposit Payments**, **Deposit Batch** and **Revenue Allocation** also show their own status chips.
 
 The dashboard is an overview. **Create & Post Batches** from here (or from Deposit / Revenue Allocation search) posts the deposit and its matching revenue allocation as one step. If the allocation cannot post, the deposit is rolled back too — you will not be left with a posted deposit and no allocation.
+
+![Create & Post Batches dialog with a selected cash payment transaction set](../.gitbook/assets/accounting-create-post-batches-dialog.png)
 
 ## Credit Card Payments
 

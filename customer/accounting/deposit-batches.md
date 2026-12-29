@@ -1,10 +1,6 @@
 # Deposit batches
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Deposit batches](images/accounting-deposit-batches.png)
+![Deposit Batch Search showing a draft pending deposit and the Create & Post Batches button](../.gitbook/assets/accounting-deposit-batches.png)
 
 Group accepted payment transaction sets for bank deposit and post them.
 
@@ -45,6 +41,8 @@ Typical row actions on posted batches:
 When your city uses **City GL** exports, download the file from the batch row. Each City GL export downloads **one file** in the format selected in your agency's **City GL Export File Type** under **Admin → Agency Settings**: **TYLER ERP** or **CENTRALSQUARE ASYST**. The download name is `GL_Export_{Type}_{Id}_{Date}_{Amount}_{Tyler or CentralSquare}.txt` (for example `GL_Export_Deposit_1842_2026-09-15_1250_00_Tyler.txt` — dollars and cents are separated with an underscore). Payouts, refunds, collections, remittance, and State Quarterly remittance use the same pattern. A combined pending bundle uses `Bundle` and, when the rows span more than one day, a `{first}_to_{last}` date.
 
 ### GL Export Queue
+
+![GL Export Queue with source, export status, bank reconciliation, and posted date filters](../.gitbook/assets/accounting-gl-export-queue.png)
 
 Open **Accounting** → **GL Export Queue** to track City GL exports. After importing an export into the city ledger, mark it **complete** so finance staff can see what still needs city-side import. On this queue you can mark a handoff **reconciled** (or **unreconciled**) after the city bank/ledger match is confirmed, filter the list by bank-reconciliation status, and **print** the current filtered work list. Date filters include the entire last selected day in the agency’s time zone. From a queue row you can also open the matching **batch detail** PDF (payment/settlement report, refund, collections disbursement, remittance, or State Quarterly remittance, depending on the source).
 

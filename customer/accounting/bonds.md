@@ -1,10 +1,6 @@
 # Bonds
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Accounting bonds](images/accounting-bonds.png)
+![Bond Refund Disbursement Batches page with search filters and the New Batch button](../.gitbook/assets/accounting-bond-refund-batches.png)
 
 Bond refund disbursement and bond deposit export tools in Accounting.
 
@@ -13,6 +9,8 @@ Bond refund disbursement and bond deposit export tools in Accounting.
 Pay out exonerated cash bonds that are ready for refund.
 
 ### Create a batch
+
+![New Bond Refund Disbursement Batch dialog with two eligible exonerated cash bonds selected](../.gitbook/assets/accounting-bond-refund-new-batch-eligible.png)
 
 1. Open **Accounting** → **Bond Refund Disbursement Batches**.
 2. Choose **New Batch**.
@@ -34,6 +32,8 @@ Posted batches support CSV export (**Export CSV**), an accountant PDF (**Account
 **Void** is **Thin Line Support only**. It reverses GL and returns bonds toward exonerated / refund-pending. **Void Reason** is required. Clerks cannot void batches. If a posted batch must be voided, coordinate with the court and contact Thin Line Support.
 
 ## Bond Deposit Export
+
+![Bond Deposit Export page showing Bond Deposit Reconciliation results and the Export CSV button](../.gitbook/assets/accounting-bond-deposit-export.png)
 
 Reconcile bond deposits to deposit batches using the **Bond Deposit Reconciliation** card.
 
