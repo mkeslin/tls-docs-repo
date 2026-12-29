@@ -1,11 +1,5 @@
 # Refer and recall
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Collections portfolio](images/collections-portfolio.png)
-
 Move eligible court violations into (or out of) third-party collections from **Court**.
 
 ## When a case becomes eligible
@@ -31,6 +25,8 @@ Open **Violations → Accounting → Collections**. On the **Collections** card 
 
 The card also shows eligibility **basis**, **source date**, and **eligibility date** when available. Common blockers: indigency rules that suppress TPC, principal/balance rules, **unpaid TPC already on the case** (a second TPC is not assessed until the existing unpaid TPC is reversed), missing appearance or compliance due dates — follow your court policy and on-screen warnings.
 
+![Collections tab for an eligible court violation showing the ELIGIBLE status, prospective TPC fee, and Refer to Collections button](../.gitbook/assets/collections-case-eligible.png)
+
 Collections activity (referred, recalled, supplemental, adjusted, satisfied, and related events) also appears on the case timeline when those events occur.
 
 ## Refer a case
@@ -41,9 +37,13 @@ Collections activity (referred, recalled, supplemental, adjusted, satisfied, and
 4. Confirm the case shows **IN COLLECTIONS**.
 5. Find it under [Referred accounts](referred-accounts.md).
 
+![Refer to collections dialog showing a warning about the TPC fee, an optional note field, and Cancel and Refer buttons](../.gitbook/assets/collections-refer-dialog.png)
+
 ### Batch refer
 
 Use the **Collections - Eligible** Court work queue and **Refer to Collections** / **Batch Refer to Collections** when referring many eligible cases at once.
+
+![Collections - Eligible work queue listing 10 violations with selectable rows and the Batch Refer to Collections button](../.gitbook/assets/collections-eligible-work-queue.png)
 
 ### Refer additional amounts
 
@@ -51,10 +51,14 @@ The **Collections - Supplemental** work queue lists cases already in collections
 
 ## Recall a case
 
+![Collections tab for a case in collections showing vendor details, referred amounts, Apply Collections Payment, and Recall from Collections](../.gitbook/assets/collections-case-referred.png)
+
 1. Open **Violations → Accounting → Collections** for the violation that is **IN COLLECTIONS**.
 2. Choose **Recall from collections**.
 3. Enter the required **Reason**. You can also add an optional note.
 4. Confirm status updates and that portfolio filters no longer show it as active referred (or show **RECALLED**).
+
+![Recall from collections dialog showing the required Reason field, an optional note field, and Cancel and Recall buttons](../.gitbook/assets/collections-recall-dialog.png)
 
 ## Apply collections payment (Court)
 

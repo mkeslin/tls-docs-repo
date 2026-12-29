@@ -1,11 +1,5 @@
 # Disbursements
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Collections disbursement batches](images/collections-disbursements.png)
-
 Pay the collections vendor their share and document the outbound check.
 
 ## Disbursement Report
@@ -16,15 +10,21 @@ Shows court-collected activity where a vendor share is still owed. It is **not**
 2. Filter by **Period**, **Transaction #**, **Violation #**, or **Defendant**.
 3. Choose **Export PDF**, then **View PDF** or **Download PDF**, or choose **Export CSV** for finance review before cutting a check.
 
+![Disbursement Report with expanded filters, Export PDF and Export CSV buttons, and a message that no collections-eligible payments match](../.gitbook/assets/collections-disbursement-report.png)
+
 ## Disbursement Batches
 
 Requires Collections **modify**. Creates the outbound disbursement batch (check to vendor for TPC liability).
+
+![Disbursement Batches list with New Batch button and columns for disbursement date, check number, vendor, items, total, and status](../.gitbook/assets/collections-disbursement-batches.png)
 
 ### Create
 
 1. Open **Collections** → **Disbursement Batches**.
 2. **New Batch** — set **Period** and **Disbursement Date**, and optionally **Vendor (optional)**.
 3. **Find Eligible** → select lines → **Create Batch**.
+
+![New Collections Disbursement Batch dialog with period, disbursement date, optional vendor, and a message that no eligible payments were found](../.gitbook/assets/collections-disbursement-new-batch.png)
 
 ### Post
 

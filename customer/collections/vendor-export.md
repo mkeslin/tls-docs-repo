@@ -1,9 +1,5 @@
 # Vendor export
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
 Generate, preview, download, and transmit files for the collections vendor.
 
 ## When to use it
@@ -19,6 +15,8 @@ The exported files are pipe-delimited `.txt` files that follow the Perdue Brando
 1. Open **Collections** → **Vendor File Export**.
 2. Select a **Period**.
 3. Choose **Generate files** to create files from your agency’s data, or **Generate test** to create files with fictitious people and sample scenarios. Both actions create an archived run under **Export runs**.
+
+![Vendor File Export with the Period set to this month, Generate files and Generate test buttons, and an empty Export runs list](../.gitbook/assets/collections-vendor-file-export.png)
 
 ## Work with export runs
 

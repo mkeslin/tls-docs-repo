@@ -1,10 +1,6 @@
 # Payment entry
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Collections payment entry](images/collections-payment-entry.png)
+![Collections Payment Entry with agency reference, payment received date, two violation payment lines, and Post Payments button](../.gitbook/assets/collections-payment-entry.png)
 
 Manually post a remittance received from the collections vendor (requires Collections **modify**).
 

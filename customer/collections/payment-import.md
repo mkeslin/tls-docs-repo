@@ -1,10 +1,6 @@
 # Payment import
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Collections remittance / import](images/collections-payment-entry.png)
+![Collections Payment Import preview of pasted CSV content showing two matched rows and one unmatched row with an error](../.gitbook/assets/collections-payment-import-preview.png)
 
 Import a vendor remittance CSV (requires Collections **modify**).
 
