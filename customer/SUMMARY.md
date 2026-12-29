@@ -48,6 +48,7 @@
   * [Evidence workshop](training/evidence-workshop.md)
   * [Court clerk workshop](training/court-clerk-workshop.md)
   * [Jail operations workshop](training/jail-operations-workshop.md)
+* [Security & Compliance](security-and-compliance.md)
 * [FAQ](support/faq.md)
 * [Support](support/README.md)
   * [Contact Thin Line](support/contact.md)

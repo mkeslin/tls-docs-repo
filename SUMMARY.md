@@ -295,6 +295,7 @@
   * [Evidence workshop](customer/training/evidence-workshop.md)
   * [Court clerk workshop](customer/training/court-clerk-workshop.md)
   * [Jail operations workshop](customer/training/jail-operations-workshop.md)
+* [Security & Compliance](customer/security-and-compliance.md)
 * [FAQ](customer/support/faq.md)
 * [Support](customer/support/README.md)
   * [Contact Thin Line](customer/support/contact.md)
