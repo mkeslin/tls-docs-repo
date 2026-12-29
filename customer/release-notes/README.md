@@ -13,8 +13,6 @@ See [Version 6.6](v6-6.md) for the full 6.6.6 notes and earlier 6.6 releases.
 
 ## All releases
 
-Newest first.
-
 - [Version 6.6](v6-6.md) — 6.6.6 through 6.6.0
 - [Version 6.5](v6-5.md) — 6.5.3 through 6.5.0
 - [Version 6.4](v6-4.md) — 6.4.23 through 6.4.0
