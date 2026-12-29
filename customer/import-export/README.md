@@ -8,33 +8,35 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 Customer guides for **Import/Export** — IBRS, racial profiling, and court statutory transmission packs.
 
-## What Import/Export is
+## Open Import/Export
 
-Left-rail **Import/Export** is for authorized users who produce **compliance files** (not day-to-day case entry). Menu items appear only when you have the matching claims (and module access).
+**Import/Export** is for authorized users who produce **compliance files** (not day-to-day case entry).
 
-| Export | Typical owner |
-|--------|----------------|
+1. Open **Import/Export** from the left module rail.
+2. Choose the export you are authorized to run.
+
+Menu items appear only when you have the matching claims and module access. For access requirements, see [Opening Import/Export](opening-import-export.md).
+
+## Law Enforcement (RMS)
+
+See [LE Reporting & Exports](le-reporting-and-exports.md) for more information.
+
+| Guide | Typical owner |
+|-------|---------------|
 | [IBRS](ibrs.md) | Records / NIBRS clerk |
 | [Racial profiling](racial-profiling.md) | Records / supervisor |
-| [DPS Conviction Report](dps-conviction-report.md) | Court |
-| [OCA Report](oca-report.md) | Court |
-| [State Quarterly Report](state-quarterly-report.md) | Court |
-| [Child Safety Seat and Seat Belt Fines](seat-belt-fine-report.md) | Court |
+| [Data quality checklist](data-quality-checklist.md) | Staff preparing source records for export |
 
-Court also has in-module [Reports](../court/reports.md), including **preview** of OCA / DPS / State Quarterly totals without creating a filing. Agree one path per pack so staff do not generate conflicting files.
+## Court
 
-## Topics in this guide
+See [Court Statutory Reporting](court-statutory-reporting.md) for more information.
 
-| Topic | When to use it |
-|-------|----------------|
-| [Opening Import/Export](opening-import-export.md) | Who sees which menu item |
-| [IBRS](ibrs.md) | Monthly transmission lifecycle |
-| [Racial profiling](racial-profiling.md) | Search / grid / summary |
-| [DPS Conviction Report](dps-conviction-report.md) | Weekly DPS file (Sun–Sat) |
-| [OCA Report](oca-report.md) | Monthly OCA pack |
-| [State Quarterly Report](state-quarterly-report.md) | Quarterly court stats |
-| [Child Safety Seat and Seat Belt Fines](seat-belt-fine-report.md) | Annual Comptroller form 40-138 |
-| [Data quality checklist](data-quality-checklist.md) | Fix source records before export |
+- [DPS Conviction Report](dps-conviction-report.md)
+- [OCA Report](oca-report.md)
+- [State Quarterly Report](state-quarterly-report.md)
+- [Child Safety Seat and Seat Belt Fines](seat-belt-fine-report.md)
+
+All four reports above are typically owned by the Court. Court also has in-module [Reports](../court/reports.md), including **preview** of OCA / DPS / State Quarterly totals without creating a filing. Agree one path per pack so staff do not generate conflicting files.
 
 ## Related
 

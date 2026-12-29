@@ -16,6 +16,7 @@ How to get help with Thin Line Software products.
 | [In-app Feedback](feedback.md) | Product comments from inside the application |
 | [FAQ](faq.md) | Access, masters, court/finance, CAD, jail, exports |
 | [Troubleshooting](troubleshooting.md) | Symptom → check tables before opening a ticket |
+| [Help menu and Document Vault](help-menu-and-document-vault.md) | Finding help, agency documents, and product information inside Thin Line |
 
 ## Before you contact Thin Line
 

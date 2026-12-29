@@ -310,6 +310,7 @@
   * [In-app Feedback](customer/support/feedback.md)
   * [FAQ](customer/support/faq.md)
   * [Troubleshooting](customer/support/troubleshooting.md)
+  * [Help menu and Document Vault](customer/support/help-menu-and-document-vault.md)
 
 ### CAD
 
@@ -390,8 +391,6 @@
   * [IBRS](customer/import-export/ibrs.md)
   * [Racial profiling](customer/import-export/racial-profiling.md)
   * [Data quality checklist](customer/import-export/data-quality-checklist.md)
-  * [Import/Export](customer/import-export/README.md)
-    * [Opening Import/Export](customer/import-export/opening-import-export.md)
 
 ### Court
 
@@ -464,6 +463,8 @@
   * [Opening Analytics](customer/analytics/opening-analytics.md)
   * [Charts](customer/analytics/charts.md)
   * [Analytics reports](customer/analytics/analytics-reports.md)
+* [Import/Export](customer/import-export/README.md)
+  * [Opening Import/Export](customer/import-export/opening-import-export.md)
 
 ### Release Notes
 

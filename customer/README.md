@@ -28,7 +28,6 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 |---------|----------------|
 | [RMS](rms/README.md) | Citations, Incidents, Warrants, Evidence, Close Patrol, Notepad, Code Enforcement, and Criminal Trespass |
 | [LE Reporting & Exports](import-export/le-reporting-and-exports.md) | IBRS, racial profiling, and data quality checks before export |
-| [Import/Export](import-export/README.md) | Overview of all compliance exports and [opening Import/Export](import-export/opening-import-export.md), including access requirements |
 
 ## Court
 
@@ -51,6 +50,7 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 |---------|----------------|
 | [TLETS](tlets/README.md) | Direct driver and vehicle queries, TAC device and operator administration, manual LETS logging, and agency onboarding |
 | [Analytics](analytics/README.md) | Dashboards, charts, and agency reports |
+| [Import/Export](import-export/README.md) | Opening compliance exports for law enforcement and court |
 
 ## Release Notes
 
