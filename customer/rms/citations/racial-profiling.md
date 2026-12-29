@@ -25,7 +25,7 @@ A user who can modify citations can still edit these questions after the citatio
 
 ## Texas 2027 racial profiling rules
 
-Starting with version 6.6.6, Texas 2027 rules apply to motor vehicle stops and arrests in traffic-related incidents on or after January 1, 2027, based on your agency's time zone. Earlier events keep the 2026 rules on both desktop and mobile.
+Starting with version 6.6.7, Texas 2027 rules apply to motor vehicle stops and arrests in traffic-related incidents on or after January 1, 2027, based on your agency's time zone. Earlier events keep the 2026 rules on both desktop and mobile.
 
 1. Answer **Was the violator the driver?**
    - **Yes:** Make sure the violator's person details include race, ethnicity, and gender.

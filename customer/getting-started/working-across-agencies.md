@@ -37,7 +37,7 @@ Your administrator and Thin Line implementation team decide which agencies your 
 | Accounting dashboard / deposits | **Court** agency with accounting |
 | Accept into Custody / housing / meds | **Jail facility** agency |
 | Create Incident from a CAD call | Agency that has a **unit on the call** |
-| Dashboard Tasks | Filter by agency when you have more than one — see [Dashboard](dashboard.md#tasks-across-modules-and-agencies) |
+| Dashboard Tasks | Filter by agency when you have more than one — see [Dashboard](dashboard.md#tasks-across-modules-and-agencies). In version 6.6.7, Tasks opens on your active agency; see [Tasks in version 6.6.7](dashboard.md#tasks) |
 
 ## Wrong agency — common symptoms
 

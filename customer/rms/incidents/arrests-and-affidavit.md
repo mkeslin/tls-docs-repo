@@ -23,7 +23,7 @@ Exact labels follow your agency codes. Incomplete arrest data often fails IBRS o
 
 ## Racial profiling for traffic-related arrests
 
-Starting with version 6.6.6, an arrestee in a traffic-related incident on or after January 1, 2027 (in your agency's time zone) uses the Texas 2027 racial profiling rules. Complete the arrestee's racial profiling section and answer **Was the arrestee the driver?** If the stop was already recorded, select **RP already recorded on another citation/arrest from this stop**.
+Starting with version 6.6.7, an arrestee in a traffic-related incident on or after January 1, 2027 (in your agency's time zone) uses the Texas 2027 racial profiling rules. Complete the arrestee's racial profiling section and answer **Was the arrestee the driver?** If the stop was already recorded, select **RP already recorded on another citation/arrest from this stop**.
 
 See [Texas 2027 racial profiling rules](../citations/racial-profiling.md#texas-2027-racial-profiling-rules) for the required driver details and available choices.
 

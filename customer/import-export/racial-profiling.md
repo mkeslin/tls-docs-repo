@@ -13,7 +13,7 @@ Search and print racial profiling data collected on stops.
 
 ## Event dates and filters
 
-Starting with version 6.6.6, the **Event Date** range determines which filters are available, based on your agency's time zone.
+Starting with version 6.6.7, the **Event Date** range determines which filters are available, based on your agency's time zone.
 
 | Event Date range | Available filters |
 |------------------|-------------------|

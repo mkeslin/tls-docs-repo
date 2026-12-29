@@ -145,7 +145,7 @@ To change agency (when allowed), open the **user menu** (avatar, upper right), u
 
 | Control | Purpose |
 |---------|---------|
-| **Tasks** | Badge showing your task count. Select it to open **Tasks** on the Dashboard |
+| **Tasks** | Badge showing your task count. Select it to open **Tasks** on the Dashboard. In version 6.6.7, the count is for your active agency; hover over the badge to see whether other agencies have tasks |
 | **Offense Search** | Look up offense codes without opening a module first, when shown |
 | **Help** | Opens the Help pages, starting with **Support** |
 | **Admin** | Agency administration tools (administrators only) — see [Admin](../admin/README.md) |
@@ -164,6 +164,8 @@ To change agency (when allowed), open the **user menu** (avatar, upper right), u
 - **About**
 
 These customer guides add step-by-step training for each module alongside the in-app User Guide and Release Notes.
+
+In version 6.6.7, the Help side menu has three groups: **Support**, **User Guide**, and **Release Notes**; then **Document Vault** (when you have access); then **CJIS Compliance**, **NIBRS Information**, and **About**. **User Guide** and **Release Notes** open [docs.thinline.app](https://docs.thinline.app) in a new tab. See [Help menu and Document Vault](../support/help-menu-and-document-vault.md).
 
 ### User menu
 

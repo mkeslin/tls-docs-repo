@@ -7,12 +7,14 @@ Select **Help** on the right side of the application header. Help opens on **Sup
 | Help menu item | What it contains |
 |---|---|
 | **Support** | Thin Line Software contact information and office hours, plus the **Remote Assistance** button. See [Contact Thin Line](contact.md) and [Remote assistance](remote-assistance.md). |
-| **User Guide** | The in-app user guide. Select a topic from the list to read it. |
-| **Release Notes** | Changes in each release. Select a version from the list. You can also read the [Release Notes](../release-notes/README.md) on this site. |
+| **User Guide** | The in-app user guide. Select a topic from the list to read it. In version 6.6.7, opens [the online user guide](https://docs.thinline.app) in a new tab. |
+| **Release Notes** | Changes in each release. Select a version from the list. In version 6.6.7, opens the online [Release Notes](../release-notes/README.md) in a new tab. You can also read them directly on this site. |
 | **CJIS Compliance** | Criminal Justice Information Services (CJIS) compliance overview and policy areas. |
 | **Document Vault** | Agency and global documents that you can view or download. Appears only if you have Document Vault access (`Rms.DocumentVault.Access`). |
 | **NIBRS Information** | Thin Line RMS details for the National Incident-Based Reporting System (NIBRS), including the technical specification version and supported state-specific segments. |
 | **About** | The company name, your current RMS/CAD version, and the deployment date and time. |
+
+In version 6.6.7, the Help menu is grouped as follows: **Support**, **User Guide**, and **Release Notes**; **Document Vault** (when you have access); then **CJIS Compliance**, **NIBRS Information**, and **About**.
 
 ## Document Vault
 

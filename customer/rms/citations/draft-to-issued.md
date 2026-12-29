@@ -34,7 +34,7 @@ When the citation is complete:
 
 Issuing typically enables official printouts and allows court handoff paths that require an issued citation.
 
-Before issuing, make sure the person, offenses, and required racial profiling and location data meet your agency’s checklist. Starting with version 6.6.6, these checks run before the certification prompt, so you can fix problems before certifying the citation.
+Before issuing, make sure the person, offenses, and required racial profiling and location data meet your agency’s checklist. Starting with version 6.6.7, these checks run before the certification prompt, so you can fix problems before certifying the citation.
 
 ### Citing officer rule
 

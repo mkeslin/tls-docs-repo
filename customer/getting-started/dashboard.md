@@ -16,7 +16,7 @@ Bookmark your agency URL ending in `/dashboard` (or the landing page Thin Line g
 
 | Destination | Purpose | Who typically sees it |
 |-------------|---------|------------------------|
-| **What's New** | Release notes for the current product version | Until you hide it for this version |
+| **What's New** | Release notes for the current product version | Until you hide it for this version. In version 6.6.7, always at the bottom of the menu |
 | **Tasks** | Work assigned to you / your queues (badge shows count) | Everyone with Dashboard access |
 | **Self-Dispatch** | Officer-initiated CAD from the Dashboard | When CAD mobile + self-dispatch are enabled for you |
 | **Mobile Citations** | Write citations from the Dashboard | When mobile citations are enabled and you can modify citations |
@@ -73,6 +73,13 @@ Tasks send you into the owning module (incidents awaiting approval, court work, 
 
 Common task themes (labels vary by agency): incident / report approval, court review queues, **court reporting deadlines** (OCA, DPS conviction, State Quarterly, collections submission when past due), citation or mobile sync follow-up, jail intake readiness. Your go-live training names the exact groups your site uses.
 
+### Tasks in version 6.6.7
+
+- **Dashboard → Tasks** opens filtered to your active agency. If you switch the active agency in the header, Tasks switches to that agency too.
+- When other agencies have open tasks, up to four agency chips show each agency and its number of open tasks, with **+N more** if there are additional agencies. Select an agency chip to see only that agency's tasks. This does not change your active agency. To return, select the chip with the home icon for your active agency. Clear the **Agency** filter to see tasks from all agencies.
+- If the selected agency has no open tasks but another agency does, Tasks shows *“You're all caught up for {Agency Name}.”* It shows *“You're all caught up.”* when no agency has open tasks.
+- The **Tasks** badges in the header and the Dashboard menu count tasks for your active agency, even while you view another agency's tasks. Hover over a badge to see whether other agencies have tasks.
+
 ## What's New
 
 ![What's New for the current version, with the View All Release Notes button](../.gitbook/assets/gs-whats-new.png)
@@ -80,6 +87,8 @@ Common task themes (labels vary by agency): incident / report approval, court re
 1. Open **What's New** when it appears (often highlighted after an upgrade).
 2. Read the release notes for the version shown. Select **View All Release Notes** to see earlier versions.
 3. To hide What’s New until the next version, select the **X** (**Hide**) on the **What's New** entry in the Dashboard menu. It returns after the next upgrade. To bring it back sooner, use **Unhide "What's New"** in [Profile & Settings](logging-in.md#profile-settings).
+
+In version 6.6.7, **What's New** stays at the bottom of the Dashboard menu and cannot be hidden. It is highlighted after an upgrade, and opening it clears the highlight. It shows the current version's highlights and a **Feature Spotlight** carousel. Use the previous and next controls to move between slides, or select a slide's screenshot to enlarge it. The carousel shows features for the modules your agency uses. If your version is up to date, the page shows **Up to date** with your version number.
 
 Release notes are also available from **Help** → **Release Notes**.
 

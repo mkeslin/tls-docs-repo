@@ -151,7 +151,7 @@ User-visible change shipped?
 2. **Build & verify** — Engineering; smoke check affected modules.  
 3. **Product decisions & screen walks** — Before packaging the release, sync the internal [product decisions summary](../../product/decisions/README.md) with the release branch (diff `DECISIONS.md` since the last-synced commit, fold in big-picture product decisions, update the stamp) and check `C:\TLS2\_ScreenWalks\INDEX.md` for new **Current** walks to pull verified steps and screenshots into `customer/`, then push `tls-docs-repo` `main`. See [Finalize a release](../../documentation/README.md#finalize-a-release).  
 4. **Deploy** — Production per current pipeline practice.  
-5. **In-app New features** — Replace ticket-speak with short benefit bullets (what / why it matters).  
+5. **In-app New features** — Replace ticket-speak with short benefit bullets (what / why it matters). For version 6.6.7, **What's New** is included in the application itself; update the bundled content and rotate the **Feature Spotlight** slides before building the release, as described in the product repo's `Docs/RELEASE-FINALIZATION.md`.  
 6. **Email decision** — Use [Customer release email](../../templates/customer-release-email.md) checklist; send only if warranted.  
 7. **Support brief** — Tell Gibson (and Fugate if hypercare agencies affected) what customers might ask.  
 8. **Watch** — First hours/day: watch Quo/email for fallout; hot-fix if needed.
