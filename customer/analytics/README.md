@@ -10,7 +10,7 @@ Customer guides for **Analytics** — charts and analytics reports across CAD, R
 
 ## What Analytics is
 
-Analytics is a **read-only insight** area. It does not replace entering incidents, citations, or court cases. Use it for volume trends, activity pictures, and scheduled analytics reports your claims allow.
+Analytics is a **read-only insight** area. It does not replace entering incidents, citations, or court cases. Use it for volume trends, activity pictures, and on-demand analytics reports your claims allow. Run reports with **Print Report**; finished reports appear in **Dashboard → Report History**.
 
 ## Who this guide is for
 

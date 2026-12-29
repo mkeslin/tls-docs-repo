@@ -14,8 +14,8 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 | Menu item | Needs |
 |-----------|--------|
-| **IBRS** | IBRS / NIBRS report access (+ incidents context) |
-| **Racial Profiling** | Racial profiling report access |
+| **IBRS** | Incident access plus IBRS access. **Cancel** is Thin Line Support only. |
+| **Racial Profiling** | Incident or citation access, plus the racial profiling report permission |
 | [**DPS Conviction Report**](dps-conviction-report.md) | Court enabled + **Rms.CourtViolation.Report** |
 | [**OCA Report**](oca-report.md) | Court enabled + **Rms.CourtViolation.Report** |
 | [**State Quarterly Report**](state-quarterly-report.md) | Court enabled + **Rms.CourtViolation.Report** |

@@ -14,9 +14,9 @@ Interactive analytics views (labels match the product menu).
 | **Incident Analytics** | Incident activity trends |
 | **Citation Analytics** | Citation activity trends |
 | **Code Enforcement Analytics** | Code enforcement case trends |
-| **Court Violation Analytics** | Court case / violation trends |
+| **Court Violation Analytics** | Court case / violation trends, with **Charts** and **Programs** tabs |
 | **Warrant Analytics** | Warrant volume and status trends (when enabled) |
-| **Accounting Analytics** | Court finance / accounting trends (when enabled) |
+| **Accounting** | Court finance / accounting trends (when enabled). The page title reads **Accounting Analytics**. |
 
 ## How to use a chart
 
@@ -24,6 +24,8 @@ Interactive analytics views (labels match the product menu).
 2. Set the date range and any filters shown.
 3. Read the chart for trends; drill into underlying modules when you need a specific record.
 4. Do not treat charts as the system of record for case decisions.
+
+Each chart page offers **Print**, **Reset Options**, and **Refresh**.
 
 ## Related
 

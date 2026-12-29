@@ -6,9 +6,14 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ![Analytics reports](images/analytics-reports.png)
 
-1. Open **Analytics** → **Reports** (shown when you have incident access in the current product wiring).
-2. Choose the analytics report and parameters.
-3. Run the report and retrieve output from the report flow your agency uses (including **Report History** on the Dashboard when applicable).
+1. Open **Analytics** → **Reports** (shown when you have incident access).
+2. Choose one of the following from the **Reports** dropdown:
+   - **Incidents (Police Blotter HTML)**
+   - **Incidents (Police Blotter PDF)**
+   - **Incidents (Activity Report)**
+   - **Incidents (Synopsis Report)**
+3. Set **Date From**, or use one of its presets: **All**, **Today**, **Week**, **Month**, or **Year**.
+4. Click **Print Report**. Finished reports appear in **Dashboard → Report History**.
 
 The **Police Blotter** report includes arrests for the selected agency and calls that a unit from that agency responded to.
 

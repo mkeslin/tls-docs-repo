@@ -11,7 +11,7 @@ Search and print racial profiling data collected on stops.
 ## Run a search
 
 1. Open **Import/Export** → **Racial Profiling**.
-2. Set event date range (often defaults to the current year) and other filters (officer, citation/incident #, type, gender, race/ethnicity fields).
+2. Set event date range (often defaults to the current year) and other filters (officer, citation/incident #, type, gender, race/ethnicity fields). Turn on **Find Error(s) Only** to show only records with missing, unknown, or inconsistent racial profiling data.
 3. Search.
 4. Print **Grid** or **Summary** as your agency submits.
 
@@ -24,6 +24,8 @@ Starting with version 6.6.6, the **Event Date** range determines which filters a
 | Entirely before 2027 | The 2026 **Reason for Search** choices. The 2027-only filters are hidden. |
 | Entirely in 2027 or later | The 2027 **Reason for Search** choices, plus **Violator/Arrestee Was Driver** and **RP Already Recorded**. |
 | Spans December 31, 2026 and January 1, 2027 | The choices and filters for both years. Reasons whose names changed show a year, such as **PROBABLE CAUSE OR REASONABLE SUSPICION (2026)** and **PROBABLE CAUSE (2027)**. |
+
+**Result of Stop** also adjusts for the date range. For a range entirely in 2027 or later, **Result of Stop** drops the retired 2026 choice. Ranges before 2027, and ranges that span the end of 2026, still include that choice.
 
 If you change the date range, any selected filter values that are no longer available are cleared.
 

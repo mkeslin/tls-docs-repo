@@ -24,6 +24,8 @@ Create, validate, download, and complete a monthly IBRS / NIBRS transmission.
 
 You generally cannot finish a clean download while blocking errors remain.
 
+If the month had no incidents to report, the transmission displays a notice that it is a zero report for that month. The notice may also say that the transmission includes a zero report in addition to other incident records (updates from previous months).
+
 ## Download and submit
 
 1. When validation is clean, **Download IBRS File**.
@@ -32,6 +34,8 @@ You generally cannot finish a clean download while blocking errors remain.
 4. Use **View History** for prior months.
 
 Exclude selected incidents from a transmission only when your agency process allows it.
+
+**Cancel** on an IBRS transmission is **Thin Line Support only**. Contact Thin Line Support if a transmission needs to be canceled.
 
 ## Tips
 
