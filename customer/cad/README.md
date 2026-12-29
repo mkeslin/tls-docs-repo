@@ -27,7 +27,8 @@ Open live CAD from the header **CAD** product mode.
 | Page | Use it to |
 |------|-----------|
 | [Unit status and officer check-up timers — Agency setup](unit-status.md#agency-setup-officer-check-up-reminders) | Turn officer check-up reminders on for an agency and set the check-up interval |
-| [Unit status — Manage Units](unit-status.md#manage-units) | Maintain the unit roster |
+| [Unit status — CAD Settings → Units](unit-status.md#cad-settings-units) | Select the **CAD Settings** gear icon to open **CAD Settings**, with **Agencies**, **Units**, and **Call Templates** tabs, and maintain the unit roster on the **Units** tab |
+| [Unit status — Call Templates](unit-status.md#call-templates) | Create and manage call templates for dispatchers and self-dispatch officers |
 | [Admin](../admin/README.md) | Manage users, roles, and agency settings |
 
 ## Records and reporting

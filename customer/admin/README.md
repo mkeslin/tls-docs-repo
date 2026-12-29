@@ -47,7 +47,7 @@ Opening **Users, Roles, & Claims** asks you to verify your identity again before
 | Setup | Guide |
 |-------|-------|
 | **TLETS operators and devices** | [TAC administration](../tlets/tac-admin.md) |
-| **CAD** | [CAD](../cad/README.md) and [Unit status — Manage Units](../cad/unit-status.md#manage-units) |
+| **CAD** | [CAD](../cad/README.md) and [Unit status — CAD Settings → Units](../cad/unit-status.md#cad-settings-units) |
 | **Court** | [Agency & Module Settings](agency-settings.md) and [Court documents and forms](../court/documents.md) |
 | **Merge duplicate master records** | [Master records — Duplicates and merge](../getting-started/master-records/duplicates-and-merge.md) |
 

@@ -23,6 +23,8 @@ Self-dispatch is not the three-panel dispatcher workspace. Dispatchers use heade
 | **Clear From Call** | Clears your unit from the call it is on |
 | Unit notes | Add and review notes for your unit |
 
+To start a call from a template, select the dropdown arrow next to **Add Call**. The menu offers the call templates your administrator marked for self-dispatch.
+
 You do not assign or clear other units from self-dispatch.
 
 ## Officer check-up timers

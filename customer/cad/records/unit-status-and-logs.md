@@ -10,8 +10,6 @@ CAD Records has two views of unit history: **Unit Status & Duty Logs** and **Uni
 4. Filter by **Unit** or **Created Date**. In **Unit Status** mode you can also filter by **Status**; in **Unit Duty** mode you can filter by **Duty Assignment**.
 5. Review **Started On**, **Unit #**, **Note**, **Call #**, and **Duration**, plus **Status** in Unit Status mode or **Duty** in Unit Duty mode.
 
-![CAD Records, Unit Status and Duty Logs](images/cad-unit-status.png)
-
 ## Unit Logs
 
 1. Open **CAD Records** from the left rail.
@@ -25,6 +23,8 @@ CAD Records has two views of unit history: **Unit Status & Duty Logs** and **Uni
 6. Review **Created On**, **Created By**, **Unit #**, **Note**, **Call #**, **Status**, and **Duty**.
 
 By default, only **Include Text Notes** is on, so Unit Logs can show **No Records** until you also turn on **Include Call Status Notes** and **Include Unit Status Notes**.
+
+![CAD Records, Unit Logs with the default search filters](../../.gitbook/assets/cad-records-unit-logs-search-filters.png)
 
 ![Unit Logs filtered to MC-1 for today, with text, call status, and unit status notes included](../../.gitbook/assets/cad-records-unit-logs-mc1-filtered.png)
 

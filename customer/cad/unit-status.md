@@ -21,9 +21,22 @@ Statuses such as **Dispatched**, **En Route**, **Arrived**, and **Cleared** desc
 
 When your agency maintains duty assignment codes, a unit can also carry a **Duty Assignment**.
 
-## Manage Units
+## CAD Settings → Units
 
-CAD administrators can open **Manage Units** from the Units panel to maintain the unit roster, including creating and editing units. Day-to-day dispatchers usually do not need this.
+CAD administrators can select the **CAD Settings** gear icon on the Units panel to open the **CAD Settings** dialog, which has **Agencies**, **Units**, and **Call Templates** tabs. Open **CAD Settings → Units** to maintain the unit roster, including creating and editing units. Day-to-day dispatchers usually do not need this.
+
+## Call Templates
+
+CAD administrators can manage call templates in the **CAD Settings → Call Templates** tab or under **Admin → CAD → Call Templates**.
+
+1. Select **Add template**, or select **Edit template** next to an existing template.
+2. Enter a **Template name** and choose a **Call type**.
+3. Under **Where should this appear?**, use **Self-dispatch quick action** to offer the template in [self-dispatch](self-dispatch.md), and **Full CAD unit menu** to offer it in the unit menu on live CAD. Dispatchers can use any active template from **Add Call** on the call board.
+4. Under **Ask when the call is created**, choose whether to prompt for a **License plate**, **Note**, or **Location**.
+5. Optionally expand **Preset call details (optional)** to fill in call details or set the template's **Sort order**.
+6. Select **Save**.
+
+Turn off **Active** to hide a template from officers and dispatch quick lists without affecting existing calls. Use **Show only active** to filter the template list. To use a template on live CAD, see [Create a call from a template](handle-a-call.md#create-a-call-from-a-template).
 
 ## Officer check-up reminders (version 6.7)
 
@@ -52,7 +65,7 @@ The countdown starts automatically when a unit is assigned to a call. It appears
 |---------|---------|
 | **CHK mm:ss** | Time remaining until the next check-up is due. The chip is neutral while more than 2 minutes remain. |
 | **CHK mm:ss** in amber | 2 minutes or less remain |
-| **OVERDUE (Nm)** in red | The check-up is overdue by N minutes. The row is highlighted, and the **OFFICER CHECK-UP** notification sound plays if sounds are on. |
+| **OVERDUE** in red, for example **OVERDUE (15m)** or **OVERDUE (2h 15m)** | The check-up is overdue. The chip shows minutes for less than an hour, for example **OVERDUE (15m)**, and hours and minutes from 60 minutes onward, for example **OVERDUE (2h 15m)**. The row is highlighted, and the **OFFICER CHECK-UP** notification sound plays if sounds are on. |
 | **CHK PAUSED** in gray | Check-up reminders are paused for this unit on this call |
 
 ![Unit on a call with a neutral CHK countdown and the Reset check-up timer tooltip](../.gitbook/assets/cad-checkup-neutral.png)
