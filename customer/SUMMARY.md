@@ -210,6 +210,7 @@
   * [Offsite transfer](jail/offsite-transfer.md)
   * [Reports and printouts](jail/reports.md)
 
+## Release notes
 
 * [Release Notes](release-notes/README.md)
   * [Version 6.6](release-notes/v6-6.md)

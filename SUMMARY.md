@@ -451,6 +451,7 @@
   * [Offsite transfer](customer/jail/offsite-transfer.md)
   * [Reports and printouts](customer/jail/reports.md)
 
+### Release notes
 
 * [Release Notes](customer/release-notes/README.md)
   * [Version 6.6](customer/release-notes/v6-6.md)
