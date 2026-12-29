@@ -21,7 +21,7 @@ Later-assessed fees can age on their own clock. Referring may place only the amo
 
 ## Eligibility indicators
 
-On the court violation **Collections** / **Third-Party Collections** card you typically see:
+Open **Violations → Accounting → Collections**. On the **Collections** card you typically see:
 
 | Chip | Meaning |
 |------|---------|
@@ -35,31 +35,34 @@ Collections activity (referred, recalled, supplemental, adjusted, satisfied, and
 
 ## Refer a case
 
-1. Open the court violation.
-2. Confirm **ELIGIBLE** (or your agency’s batch queue — **Collections — eligible** / CV|13).
+1. Open **Violations → Accounting → Collections** for the court violation.
+2. Confirm **ELIGIBLE** (or find the case in the **Collections - Eligible** / CV|13 work queue).
 3. Choose **Refer to collections** (add a note when prompted).
 4. Confirm the case shows **IN COLLECTIONS**.
 5. Find it under [Referred accounts](referred-accounts.md).
 
 ### Batch refer
 
-Use Court work queues **Refer to Collections** / **Batch Refer to Collections** when referring many eligible cases at once.
+Use the **Collections - Eligible** Court work queue and **Refer to Collections** / **Batch Refer to Collections** when referring many eligible cases at once.
 
-After this release, membership in the eligible queue may change (appearance / compliance due instead of CPF warrant timing). Rebuild court violation health for the agency after deploy so health issues stay accurate.
+### Refer additional amounts
+
+The **Collections - Supplemental** work queue lists cases already in collections that have additional amounts ready to refer. To refer the additional amount for one case, open **Violations → Accounting → Collections** and choose **Refer additional**. To refer additional amounts for multiple cases, use **Batch Refer Additional** from the **Collections - Supplemental** queue.
 
 ## Recall a case
 
-1. Open the violation that is **IN COLLECTIONS**.
+1. Open **Violations → Accounting → Collections** for the violation that is **IN COLLECTIONS**.
 2. Choose **Recall from collections**.
-3. Confirm status updates and that portfolio filters no longer show it as active referred (or show **RECALLED**).
+3. Enter the required **Reason**. You can also add an optional note.
+4. Confirm status updates and that portfolio filters no longer show it as active referred (or show **RECALLED**).
 
 ## Apply collections payment (Court)
 
-Some builds offer **Apply collections payment** on the case. Prefer the Collections module [Payment entry](payment-entry.md) / [Payment import](payment-import.md) for vendor remittance so portfolio and disbursements stay consistent — follow your agency SOP if both exist.
+**Apply collections payment** is available in version 6.7 under **Violations → Accounting → Collections** for users with Collections **modify** permission. Prefer the Collections module [Payment entry](payment-entry.md) / [Payment import](payment-import.md) for vendor remittance so portfolio and disbursements stay consistent — follow your agency SOP.
 
 ## Admin setup (context)
 
-Agency collections vendor name/contact and auto-refer days (minimum 60) are maintained with Thin Line / Admin during implementation — not every clerk should change them.
+Only **Thin Line Support** can configure agency collections vendor name/contact and auto-refer days (minimum 60) under **Admin → Agency & Module Settings → General → Third-Party Collections**. The Collections module is enabled under **Modules**.
 
 ## Related
 

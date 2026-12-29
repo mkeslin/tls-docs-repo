@@ -37,6 +37,10 @@ When a case has an active payment plan, the search row also shows a payment-plan
 
 ![Reports Payment Plans listing active plans](../.gitbook/assets/court-report-payment-plans.png)
 
+Court clerks, judges, and other users with Court Violation access can open **View Payment Plan** in read-only mode. **Create Payment Plan** and **Cancel Payment Plan** require Accounting modify permission and are hidden for users without it.
+
+![View Payment Plan dialog showing the read-only plan](../.gitbook/assets/court-view-payment-plan-read-only.png)
+
 ## Paying amounts outside the plan (off-plan)
 
 While a payment plan is open, the case balance can still include amounts that are **not** covered by remaining installments (for example fees assessed after the plan was created). On in-person citation payment and online citation payment, those **off-plan** amounts can be paid **without** applying the money to installments.
@@ -60,7 +64,7 @@ Some agencies assess a time-payment (or similar) fee for installment plans. **Pa
 ## Cancel or change a plan
 
 - Review active plans in **Reports** → **Payment Plans**.
-- Cancel a plan when the court voids the arrangement or the case disposition changes (for example dismissal paths that require plan cleanup).
+- Use **Cancel Payment Plan** (requires Accounting modify permission) when the court voids the arrangement or the case disposition changes (for example dismissal paths that require plan cleanup).
 - Do not leave active plans on disposed cases. Health checks flag these situations.
 
 ## Closing cases with plans

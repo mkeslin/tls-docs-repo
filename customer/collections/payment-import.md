@@ -19,19 +19,19 @@ Provide a CSV with (headers as the import screen documents):
 | ViolationNumber | Violation number or ID |
 | CourtCash | Court cash portion |
 | VendorTpc | Collections fee withheld (TPC) — not court cash |
+| Note | Optional |
 
 **Court cash** on each row cannot exceed the outstanding **non-TPC** balance for that case. Put TPC in **VendorTpc** / agency fee withheld — the product rejects court cash that overstates the principal balance.
-| Note | Optional |
 
 ## Steps
 
 1. Open **Collections** → **Payment Import**.
 2. Enter **Vendor reference number** and **Payment received date**.
 3. Optional batch note.
-4. Paste or upload CSV content as the screen allows.
+4. Copy the CSV content from your file and paste it into the **CSV content** box. File upload is not available on this screen.
 5. **Preview** — review matched / unmatched chips and line errors.
-6. Fix source CSV for unmatched critical lines (unmatched lines may appear in preview but post needs at least one match).
-7. **Post payments** when matches and header fields are valid.
+6. Fix unmatched rows in the source CSV and paste the corrected content into **CSV content**, then choose **Preview** again.
+7. **Post payments** when matches and header fields are valid. Only matched rows are posted; unmatched rows are not posted.
 
 ## Tips
 

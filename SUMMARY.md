@@ -398,6 +398,7 @@
   * [Payments](customer/court/payments.md)
   * [Payment plans](customer/court/payment-plans.md)
   * [Work queues](customer/court/work-queues.md)
+  * [Documents and forms](customer/court/documents.md)
   * [Reports](customer/court/reports.md)
   * [How-tos](customer/court/how-tos/README.md)
     * [Activate a new case](customer/court/how-tos/activate-a-new-case.md)
@@ -424,11 +425,13 @@
   * [Payment entry](customer/collections/payment-entry.md)
   * [Payment import](customer/collections/payment-import.md)
   * [Payment history](customer/collections/payment-history.md)
+  * [Vendor export](customer/collections/vendor-export.md)
   * [Disbursements](customer/collections/disbursements.md)
 * [Court Statutory Reporting](customer/import-export/court-statutory-reporting.md)
   * [DPS Conviction Report](customer/import-export/dps-conviction-report.md)
   * [OCA Report](customer/import-export/oca-report.md)
   * [State Quarterly Report](customer/import-export/state-quarterly-report.md)
+  * [Child Safety Seat and Seat Belt Fines](customer/import-export/seat-belt-fine-report.md)
 
 ### Jail
 

@@ -10,7 +10,7 @@ Create an installment payment plan on a convicted court violation and confirm it
 
 - Case eligible for a plan, often **CONVICTED** with a balance. Follow local policy.
 - Court authorization for installments
-- Modify rights, and awareness of time-payment fees if your court assesses them
+- Accounting modify permission, and awareness of time-payment fees if your court assesses them
 
 ## Steps
 

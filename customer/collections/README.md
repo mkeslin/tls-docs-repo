@@ -29,8 +29,10 @@ Eligibility uses the statutory appearance / paid-in-full (compliance due) clocks
 
 | Claim level | Menu items |
 |-------------|------------|
-| **Access** | Referred Accounts, Payment History, Disbursement Report |
-| **Modify** | Payment Entry, Payment Import, Disbursement Batches |
+| **Access** | Referred Accounts, Payment History, Vendor File Export (view), Disbursement Report |
+| **Modify** | Payment Entry, Payment Import, Vendor File Export (generate and transmit), Disbursement Batches |
+
+Collections access lets you view **Vendor File Export**. Collections modify is required to generate and transmit vendor files.
 
 ## Topics in this guide
 
@@ -41,7 +43,7 @@ Eligibility uses the statutory appearance / paid-in-full (compliance due) clocks
 | [Payment entry](payment-entry.md) | Manual vendor remittance |
 | [Payment import](payment-import.md) | CSV remittance import |
 | [Payment history](payment-history.md) | Find posted remittances |
-| [Vendor export](vendor-export.md) | Preview / download vendor export files |
+| [Vendor export](vendor-export.md) | Generate, preview, download, and transmit vendor export files |
 | [Disbursements](disbursements.md) | Report + batches to pay the vendor |
 
 **Collections Activity** (referral audit) may be routed in the product but is **hidden from the nav** until ready — do not expect it in day-to-day menus.

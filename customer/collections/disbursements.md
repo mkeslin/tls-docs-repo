@@ -13,8 +13,8 @@ Pay the collections vendor their share and document the outbound check.
 Shows court-collected activity where a vendor share is still owed. It is **not** the same as vendor remittances entered on [Payment entry](payment-entry.md) (those are money the vendor already collected).
 
 1. Open **Collections** → **Disbursement Report**.
-2. Set period / filters.
-3. Export **PDF** / **CSV** for finance review before cutting a check.
+2. Filter by **Period**, **Transaction #**, **Violation #**, or **Defendant**.
+3. Choose **Export PDF**, then **View PDF** or **Download PDF**, or choose **Export CSV** for finance review before cutting a check.
 
 ## Disbursement Batches
 
@@ -23,21 +23,21 @@ Requires Collections **modify**. Creates the outbound disbursement batch (check 
 ### Create
 
 1. Open **Collections** → **Disbursement Batches**.
-2. **New Batch** — set period, disbursement date, optional vendor.
-3. **Find Eligible** → select lines → **Create**.
+2. **New Batch** — set **Period** and **Disbursement Date**, and optionally **Vendor (optional)**.
+3. **Find Eligible** → select lines → **Create Batch**.
 
 ### Post
 
 1. Open the batch detail.
-2. Enter **Check #** and post.
-3. Print disbursement **PDF** / **CSV** as needed.
-4. Export GL to **Tyler ERP** / **CentralSquare Asyst** when your city uses those paths.
+2. Choose **Post** → enter **Check #** → choose **Post Batch**.
+3. Download **Disbursement PDF** or **Disbursement CSV** as needed.
+4. After posting, use **Export journal entries** to export the general ledger entries in the format set by the agency’s **City GL Export File Type** (**Tyler ERP** or **CentralSquare Asyst**).
 
 Posting narrative (conceptually): due-to-collections liability decreases; operating bank decreases.
 
 ### Void
 
-Void requires a **Void Reason** (saved uppercase) when the check must be reversed — coordinate with finance.
+**Void** on draft or posted batches is **Thin Line Support only**. Clerks cannot void batches. Contact Thin Line Support and coordinate with finance when a batch must be voided. **Void** requires a **Void Reason** (saved uppercase).
 
 ## Tips
 
