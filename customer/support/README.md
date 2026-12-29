@@ -14,7 +14,6 @@ How to get help with Thin Line Software products.
 | [What to include in a support request](support-request.md) | Faster, clearer tickets |
 | [Remote assistance](remote-assistance.md) | Screen-sharing sessions with Thin Line |
 | [In-app Feedback](feedback.md) | Product comments from inside the application |
-| [FAQ](faq.md) | Access, masters, court/finance, CAD, jail, exports |
 | [Troubleshooting](troubleshooting.md) | Symptom → check tables before opening a ticket |
 | [Help menu and Document Vault](help-menu-and-document-vault.md) | Finding help, agency documents, and product information inside Thin Line |
 

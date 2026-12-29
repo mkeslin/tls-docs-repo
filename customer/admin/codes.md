@@ -1,8 +1,6 @@
 # Codes
 
-{% hint style="info" %}
-**Codes** requires the **Super Admin** role, which includes the `Admin.Codes.Modify` permission. It is not shown to standard agency administrators.
-{% endhint %}
+Only users with the **Codes** admin permission (`Admin.Codes.Modify`) can access **Codes**; an agency administrator needs this permission assigned separately.
 
 ![Codes categories NIBRS, NCIC, and Thin Line, with an empty area on the right before a code type is selected](../.gitbook/assets/admin-codes-categories.png)
 
@@ -13,7 +11,7 @@ Maintain the **code lists** used in dropdowns across Thin Line.
 1. Open **Admin**.
 2. Choose **Codes**.
 
-You need Super Admin access.
+You need the **Codes** admin permission.
 
 ## Code groups
 

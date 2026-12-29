@@ -104,7 +104,7 @@ Agency-wide settings live under [Admin](../admin/README.md), not Profile.
 ![Report History with the Created By and Created On columns](../.gitbook/assets/gs-report-history.png)
 
 1. Open **Dashboard** → **Report History**.
-2. Filter by **Created By** and **Created On**, or use the search.
+2. Filter by **Created By** and **Created Date**, or use the search.
 3. Open or re-download a past report.
 
 The list shows **Name**, **Created By**, **Created On**, **Module**, and **Type**. Users with elevated report permissions may see other users’ report history — see [FAQ](../support/faq.md).

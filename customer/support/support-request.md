@@ -11,7 +11,7 @@ Clear requests get faster answers. Include as much of the following as you can.
 | Item | Why it helps |
 |------|----------------|
 | **Agency name** | Multi-tenant systems need the correct tenant |
-| **Your username** (not password) | Reproduce permissions and audit |
+| **Your username or sign-in email** (not password) | Reproduce permissions and audit |
 | **What you were trying to do** | Expected outcome in one or two sentences |
 | **What happened instead** | Error text, unexpected blank screen, wrong data |
 | **When it happened** | Date/time and time zone (Central if unsure) |

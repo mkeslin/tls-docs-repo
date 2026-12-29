@@ -11,8 +11,10 @@ Guides, walkthroughs, and reference material for agencies using Thin Line Softwa
 | Section | What you'll find |
 |---------|------------------|
 | [Getting started](getting-started/README.md) | Logging in, navigating the application, Dashboard, and shared master records |
-| [Training](training/README.md) | Role-based onboarding paths and module workshops |
 | [Admin](admin/README.md) | Users, officers, agencies, codes, offenses, and agency settings |
+| [Training](training/README.md) | Role-based onboarding paths and module workshops |
+| [Security & Compliance](security-and-compliance.md) | CJIS compliance, data protection, sign-in security, access controls, and state reporting |
+| [FAQ](support/faq.md) | Answers to common questions about access, master records, court and finance, CAD, jail, and exports |
 | [Support](support/README.md) | Contacting support, submitting tickets, remote assistance, and troubleshooting |
 
 ## CAD

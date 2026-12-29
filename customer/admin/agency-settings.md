@@ -11,7 +11,7 @@ Configure your agency's identity, notifications, patrol stop settings, and print
 
 The page has six tabs: **General**, **Modules**, **Notifications & Workflow**, **Patrol**, **Reports**, and **Documents**.
 
-All fields are read-only until you choose **EDIT** on the tab. Make your changes, then save.
+All fields are read-only until you choose **Edit** on the tab. Make your changes, then save.
 
 ## General
 

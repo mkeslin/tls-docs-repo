@@ -11,7 +11,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 
 ## Prerequisites
 
-- User account created; temporary password available
+- User account created; invitation email available if the user has not registered yet
 - Agency URL known
 - Projector or shared screen for demo
 

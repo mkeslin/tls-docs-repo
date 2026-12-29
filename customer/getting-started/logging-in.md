@@ -78,7 +78,7 @@ Agency-wide settings live under [Admin](../admin/README.md), not in your profile
 - Passwords must be **at least 8 characters**. Prefer a unique password you do not reuse elsewhere.
 - Passwords expire every **12 weeks**.
 - You cannot reuse any of your **last 10 passwords**.
-- After **5 failed sign-in attempts**, the account is locked. Contact your agency administrator if this happens.
+- After **5 failed sign-in attempts**, the account is locked. The screen states *“You must change your password to continue”*. Select **Change My Password** to change your password, or use **Forgot Password?** to reset it.
 - For security, Thin Line asks you to sign in again after **12 hours**. A banner appears first: *“For security reasons, you will be signed out in N minutes…”* with a **Re-Authenticate** button. Select **Re-Authenticate** to keep working without losing your place.
 
 ## Sign out

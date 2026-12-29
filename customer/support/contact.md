@@ -29,8 +29,8 @@ If you already work with a named Thin Line contact from your project, you may co
 
 | Issue | Start with |
 |-------|------------|
-| Forgotten password, locked account, wrong username | Your **agency administrator** |
-| Missing module or dropdown codes for your agency | Your **agency administrator** |
+| Forgotten password, locked account, incorrect sign-in email | Select **Forgot Password?**, or **Change My Password** if prompted, as described in [Sign in and sign out](../getting-started/logging-in.md). Contact your **agency administrator** if you still need help or need to confirm your sign-in email |
+| Missing module or dropdown codes for your agency | Your **agency administrator**. Only users with the **Codes** or **Offenses** admin permission can maintain [Codes](../admin/codes.md) or [Offenses](../admin/offenses.md), respectively |
 | Product defects, unclear product behavior, outages | **Thin Line** (after agency checks above) |
 | Training “how do I…” after go-live | Thin Line and/or your agency trainer — see [Training](../training/README.md) |
 

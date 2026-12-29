@@ -37,8 +37,6 @@ Structured curricula for go-live and ongoing adoption. Prefer **[Training by rol
 4. Capture gaps and send them to Thin Line for doc updates.
 5. Confirm readiness against your go-live training sign-off (implementation team).
 
-Staff delivery process: internal Deliver training SOP (Thin Line staff only).
-
 ## Related
 
 - [Getting started](../getting-started/README.md) · [Common workflows](../getting-started/journeys/README.md)

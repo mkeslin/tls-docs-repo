@@ -64,7 +64,7 @@ Open the **Actions** menu on a user's row. Available actions depend on the user'
 
 In the user's details, use **Change Sign-In Settings** to update the email address or phone number used for sign-in.
 
-Password resets and account management follow your agency's sign-in configuration. See [Sign in and sign out](../getting-started/logging-in.md). If Thin Line displays a temporary password, save it securely and share it through a secure channel; it cannot be viewed again.
+Password resets and account management follow your agency's sign-in configuration. See [Sign in and sign out](../getting-started/logging-in.md).
 
 ## Officers
 

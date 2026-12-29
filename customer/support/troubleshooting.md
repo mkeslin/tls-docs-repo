@@ -8,12 +8,12 @@ Quick checks before escalating to Thin Line. Gather [support request](support-re
 
 ## Login
 
-### “Username or password is incorrect”
+### Log-In: Unsuccessful
 
 1. Caps Lock off; use **Show password** if available.
-2. Confirm username with your administrator.
+2. Confirm your sign-in email with your administrator.
 3. Ask whether the account is locked, inactive, or terminated.
-4. Request a temporary password → [first-time login](../getting-started/logging-in.md#first-time-login).
+4. Select **Forgot Password?** to reset your password. If the screen says you must change your password, select **Change My Password**. See [Sign in and sign out](../getting-started/logging-in.md#password-and-session-security).
 
 ### Login succeeds but the app errors or spins
 

@@ -1,8 +1,6 @@
 # Offenses
 
-{% hint style="info" %}
-**Offenses** requires the **Super Admin** role, which includes the `Admin.Offenses.Modify` permission. It is not shown to standard agency administrators.
-{% endhint %}
+Only users with the **Offenses** admin permission (`Admin.Offenses.Modify`) can access **Offenses**; an agency administrator needs this permission assigned separately.
 
 ![Offenses, All Offenses tab, showing the search bar and the list of offenses](../.gitbook/assets/admin-offenses-all-list.png)
 
@@ -13,7 +11,7 @@ Maintain the offense and ordinance catalog used on citations, incidents, warrant
 1. Open **Admin**.
 2. Choose **Offenses**.
 
-You need Super Admin access.
+You need the **Offenses** admin permission.
 
 ## Tabs
 

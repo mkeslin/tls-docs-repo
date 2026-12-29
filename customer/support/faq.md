@@ -20,7 +20,7 @@ Common questions. Answers often depend on local permissions, codes, and agency t
 
 ### Why don’t some dropdowns have the values I need?
 
-Agency codes are maintained under [Admin — Codes](../admin/codes.md). Descriptions should be ALL UPPERCASE. Locked (system) lists cannot be edited locally — contact Thin Line.
+Users with the **Codes** admin permission maintain agency codes under [Admin — Codes](../admin/codes.md). If you cannot open **Codes**, ask your agency administrator. Descriptions should be ALL UPPERCASE. Locked (system) lists cannot be edited locally — contact Thin Line.
 
 ## Dashboard and reports
 

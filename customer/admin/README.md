@@ -8,7 +8,7 @@
 
 1. Confirm you are in the correct **agency** by checking the name or logo in the header.
 2. In the top header, choose **Admin** (the gear icon).
-3. Thin Line opens **Agency & Module Settings**.
+3. Thin Line opens the first **Admin** screen you have permission to access.
 
 If you do not see **Admin**, ask an existing administrator or Thin Line Support to review your access.
 
@@ -16,18 +16,21 @@ If you do not see **Admin**, ask an existing administrator or Thin Line Support 
 
 The left Admin menu lists the screens your account can open. Two people at the same agency may see different menus. The selected screen opens in the main content area.
 
-For an agency administrator, the menu shows these six screens, in this order:
+Depending on your permissions, the menu shows these screens, in this order:
 
 | Screen | What you can do | Guide |
 |--------|-----------------|-------|
 | **Agency & Module Settings** | Maintain agency identity, review enabled modules, and set notifications, patrol stop settings, and report and document headers | [Agency & Module Settings](agency-settings.md) |
+| **Codes** | Maintain the code lists used in dropdowns across Thin Line | [Codes](codes.md) |
+| **Offenses** | Maintain offenses and ordinances used on citations, incidents, warrants, and court cases | [Offenses](offenses.md) |
 | **Users, Roles, & Claims** | Create accounts, manage access, and assign permissions | [Users, roles, and claims](users-roles-claims.md) |
 | **Officers** | Maintain the officer roster, badge numbers, and photos | [Officers](users-roles-claims.md#officers) |
+| **CAD** | Configure CAD settings, including officer check-up reminders | [CAD](../cad/README.md) |
 | **Audit History** | Review who changed what and when | [Audit History and Security Log](audit-security-jobs.md) |
 | **Security Log** | Review sign-in and access activity | [Audit History and Security Log](audit-security-jobs.md) |
 | **TLETS** | Manage TLETS operators and devices | [TAC administration](../tlets/tac-admin.md) |
 
-**Codes** and **Offenses** are available to Super Admins. They are not shown in the menu for a standard agency administrator. See [Codes](codes.md) and [Offenses](offenses.md).
+**Codes** is shown only to users with the **Codes** admin permission, and **Offenses** is shown only to users with the **Offenses** admin permission. An agency administrator needs these permissions assigned separately to access either screen. See [Codes](codes.md) and [Offenses](offenses.md).
 
 Your agency decides who holds administrative access. Give Admin access to a small set of trained administrators.
 

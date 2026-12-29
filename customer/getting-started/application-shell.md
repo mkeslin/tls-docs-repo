@@ -66,35 +66,35 @@ Court, Jail, Accounting, Collections, Evidence, Analytics, and Import/Export add
 
 ### Modules you may see
 
-Labels match the product UI. Abbreviations in parentheses are the short codes shown on the rail icons. Links go to customer guides when published.
+Labels match the product UI. Links go to customer guides when published.
 
-| Module | Code | Guide |
-|--------|------|-------|
-| **Dashboard** | — | [Dashboard](dashboard.md) |
-| **Analytics** | — | [Analytics](../analytics/README.md) |
-| **CAD Records** | — | [CAD Records](../cad/records/README.md) |
-| **Import/Export** | — | [Import/Export](../import-export/README.md) |
-| **Incidents** | INC | [Incidents](../rms/incidents/README.md) |
-| **Fire Incidents** | FIR | Enabled for some agencies; dedicated customer guide not published yet |
-| **Citations** | CIT | [Citations](../rms/citations/README.md) |
-| **Court Violation** | CRT | [Court](../court/README.md) |
-| **Court Civil** | CVC | Enabled for some agencies |
-| **Civil Process** | CVP | Enabled for some agencies |
-| **Cases** | CAS | Enabled for some agencies |
-| **Warrants** | WAR | [Warrants](../rms/warrants/README.md) |
-| **Collections** | COL | [Collections](../collections/README.md) |
-| **Close Patrol** | CLO | [Close Patrol](../rms/close-patrol/README.md) |
-| **Notepad** | PAD | [Notepad](../rms/notepad/README.md) |
-| **Code Enforcement** | COD | [Code Enforcement](../rms/code-enforcement/README.md) |
-| **Trespass** | TRP | [Criminal Trespass](../rms/criminal-trespass/README.md) (enabled per agency) |
-| **Jail Intake** | JLI | [Jail](../jail/README.md) |
-| **Accounting** | ACC | [Accounting](../accounting/README.md) (court agencies) |
-| **Evidence** | EVI | [Evidence](../rms/evidence/README.md) |
-| **Equipment** | EQP | Enabled for some agencies |
-| **Fleet** | FLM | Enabled for some agencies |
-| **K9** | K9M | Enabled for some agencies |
-| **Vehicle Custody** | VCS | Enabled for some agencies |
-| **Admin** (header) | — | [Admin](../admin/README.md) |
+| Module | Guide |
+|--------|-------|
+| **Dashboard** | [Dashboard](dashboard.md) |
+| **Analytics** | [Analytics](../analytics/README.md) |
+| **CAD Records** | [CAD Records](../cad/records/README.md) |
+| **Import/Export** | [Import/Export](../import-export/README.md) |
+| **Incidents** | [Incidents](../rms/incidents/README.md) |
+| **Fire Incidents** | Enabled for some agencies; dedicated customer guide not published yet |
+| **Citations** | [Citations](../rms/citations/README.md) |
+| **Court Violation** | [Court](../court/README.md) |
+| **Court Civil** | Enabled for some agencies |
+| **Civil Process** | Enabled for some agencies |
+| **Cases** | Enabled for some agencies |
+| **Warrants** | [Warrants](../rms/warrants/README.md) |
+| **Collections** | [Collections](../collections/README.md) |
+| **Close Patrol** | [Close Patrol](../rms/close-patrol/README.md) |
+| **Notepad** | [Notepad](../rms/notepad/README.md) |
+| **Code Enforcement** | [Code Enforcement](../rms/code-enforcement/README.md) |
+| **Trespass** | [Criminal Trespass](../rms/criminal-trespass/README.md) (enabled per agency) |
+| **Jail Intake** | [Jail](../jail/README.md) |
+| **Accounting** | [Accounting](../accounting/README.md) (court agencies) |
+| **Evidence** | [Evidence](../rms/evidence/README.md) |
+| **Equipment** | Enabled for some agencies |
+| **Fleet** | Enabled for some agencies |
+| **K9** | Enabled for some agencies |
+| **Vehicle Custody** | Enabled for some agencies |
+| **Admin** (header) | [Admin](../admin/README.md) |
 
 ### Right rail
 

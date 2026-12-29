@@ -4,13 +4,13 @@
 We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
 {% endhint %}
 
-**Audience:** Agency admins / IT liaisons who maintain users, codes, and settings  
+**Audience:** Agency admins / IT liaisons who maintain users and settings, and who maintain codes or offenses if they have the corresponding admin permission  
 **Typical length:** Orientation + Admin workshop (+ module overviews as needed)
 
 ## Goals
 
 - Open Admin and manage users with least privilege
-- Maintain codes and offenses (ALL UPPERCASE descriptions)
+- Maintain codes and offenses if you have the **Codes** or **Offenses** admin permission, respectively (ALL UPPERCASE descriptions)
 - Know Modules tab is usually support-owned
 - Point staff to the correct [role plan](README.md)
 
@@ -31,7 +31,7 @@ We're currently updating this guide with refreshed steps and screenshots for ver
 ## Exit checklist
 
 - [ ] Create/edit a training user and assign a minimal role
-- [ ] Add or activate a non-locked code (UPPERCASE)
+- [ ] If you have the **Codes** admin permission, add or activate a non-locked code (UPPERCASE)
 - [ ] Explain master merge is from Masters search, not customer Admin Master Merge
 - [ ] Know how to read [FAQ](../../support/faq.md) / [Troubleshooting](../../support/troubleshooting.md) with end users
 
