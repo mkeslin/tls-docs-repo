@@ -1,10 +1,6 @@
 # Opening Analytics
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Analytics](images/analytics-reports.png)
+![Incident Analytics with the Analytics menu, incidents over time, and breakdowns by case status, workflow, and officer](../.gitbook/assets/analytics-incidents.png)
 
 1. Open **Analytics** from the left module rail (requires the **Analytics access** permission).
 2. Choose a destination from the Analytics menu.

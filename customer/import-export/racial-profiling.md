@@ -1,10 +1,6 @@
 # Racial profiling
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export reports](images/import-export-ibrs.png)
+![Racial Profiling search results for this year, 2026, listing citations with event date, officer, demographic, and stop details](../.gitbook/assets/import-export-rp-2026.png)
 
 Search and print racial profiling data collected on stops.
 
@@ -24,6 +20,10 @@ Starting with version 6.6.6, the **Event Date** range determines which filters a
 | Entirely before 2027 | The 2026 **Reason for Search** choices. The 2027-only filters are hidden. |
 | Entirely in 2027 or later | The 2027 **Reason for Search** choices, plus **Violator/Arrestee Was Driver** and **RP Already Recorded**. |
 | Spans December 31, 2026 and January 1, 2027 | The choices and filters for both years. Reasons whose names changed show a year, such as **PROBABLE CAUSE OR REASONABLE SUSPICION (2026)** and **PROBABLE CAUSE (2027)**. |
+
+![Racial Profiling filters for 2027, including Reason for Search, Violator/Arrestee Was Driver, RP Already Recorded, and Find Error(s) Only](../.gitbook/assets/import-export-rp-2027-filters.png)
+
+![Racial Profiling search spanning December 2026 and January 2027, with Reason for Search open showing 2026 and 2027 year labels](../.gitbook/assets/import-export-rp-cross-year.png)
 
 **Result of Stop** also adjusts for the date range. For a range entirely in 2027 or later, **Result of Stop** drops the retired 2026 choice. Ranges before 2027, and ranges that span the end of 2026, still include that choice.
 

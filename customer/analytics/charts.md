@@ -1,11 +1,5 @@
 # Charts
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Analytics charts context](images/analytics-reports.png)
-
 Interactive analytics views (labels match the product menu).
 
 | Menu item | Typical use |
@@ -26,6 +20,26 @@ Interactive analytics views (labels match the product menu).
 4. Do not treat charts as the system of record for case decisions.
 
 Each chart page offers **Print**, **Reset Options**, and **Refresh**.
+
+## Call Analytics
+
+![Call Analytics showing calls over time and breakdowns by type, how reported, and disposition](../.gitbook/assets/analytics-calls.png)
+
+## Incident Analytics
+
+![Incident Analytics with the Analytics menu, incidents over time, and breakdowns by case status, workflow, and officer](../.gitbook/assets/analytics-incidents.png)
+
+## Citation Analytics
+
+![Citation Analytics showing citations over time and breakdowns by type, workflow, and officer](../.gitbook/assets/analytics-citations.png)
+
+## Warrant Analytics
+
+![Warrant Analytics showing warrant status totals, warrants issued over time, and breakdowns by status, type, and jurisdiction](../.gitbook/assets/analytics-warrants.png)
+
+## Accounting Analytics
+
+![Accounting Analytics with the date range expanded and summary cards for assessed, collected, and outstanding amounts](../.gitbook/assets/analytics-accounting.png)
 
 ## Related
 

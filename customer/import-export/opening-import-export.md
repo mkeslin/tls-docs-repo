@@ -1,10 +1,6 @@
 # Opening Import/Export
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export](images/import-export-ibrs.png)
+![IBRS page with the Import/Export menu and the Create IBRS Transmission form showing Agency, Report Year, Report Month, Create, and View History](../.gitbook/assets/import-export-ibrs-create.png)
 
 1. Open **Import/Export** from the left module rail.
 2. Choose the export you are authorized to run.

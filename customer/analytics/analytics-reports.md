@@ -1,10 +1,6 @@
 # Analytics reports
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Analytics reports](images/analytics-reports.png)
+![Analytics Reports page with the Reports dropdown open showing four incident reports, alongside Date From and Print Report](../.gitbook/assets/analytics-reports.png)
 
 1. Open **Analytics** → **Reports** (shown when you have incident access).
 2. Choose one of the following from the **Reports** dropdown:

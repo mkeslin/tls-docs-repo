@@ -1,10 +1,6 @@
 # Import/Export
 
-{% hint style="info" %}
-We're currently updating this guide with refreshed steps and screenshots for version 6.7. Contact Thin Line Software support if you have questions in the meantime.
-{% endhint %}
-
-![Import/Export — IBRS](images/import-export-ibrs.png)
+![IBRS page with the Import/Export menu and the Create IBRS Transmission form showing Agency, Report Year, Report Month, Create, and View History](../.gitbook/assets/import-export-ibrs-create.png)
 
 Customer guides for **Import/Export** — IBRS, racial profiling, and court statutory transmission packs.
 
